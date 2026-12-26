@@ -1,0 +1,297 @@
+{
+  "files": {
+    "my_manifest/build.prop": {
+      "bytes": 4924,
+      "sha256": "5d8134164a67fcb8d05ba324925155bd2a6cd18446ebe92708fd6b547f30acba"
+    },
+    "my_product/app/AudioEffectCenter/AudioEffectCenter.apk": {
+      "bytes": 1022063,
+      "sha256": "cc239bfcdfc8ba6d47fde8bd7e004d5697ad94910ca8790ed59c88765e395744"
+    },
+    "my_product/app/DeviceSettings/DeviceSettings.apk": {
+      "bytes": 7407843,
+      "sha256": "93183f77a2c0b2610228f3c4140239d987ef7accdd786d76c751b7b93b9ba26f"
+    },
+    "my_product/build.prop": {
+      "bytes": 7909,
+      "sha256": "9b2c02b832e03539c64a1dbd9155ca176d690480c27ebee7b3d43114d089e53a"
+    },
+    "my_product/etc/fan_configs/fan_configs.xml": {
+      "bytes": 6363,
+      "sha256": "2f6852fe2bf630ed8275eea529047c9ef1ad9d72c0796fe9da9ba1ce828197be"
+    },
+    "my_product/etc/permissions/oplus.product.feature_audio_route.xml": {
+      "bytes": 136,
+      "sha256": "36514e3e546401e4fb8370467454006fc056f2afaed5f56590f87dbd0969123f"
+    },
+    "my_product/etc/permissions/oplus.product.feature_multimedia_unique.xml": {
+      "bytes": 1657,
+      "sha256": "ed4b2209fbabcd756e34c89f5b062610271339c04a3affc4f06b1c191e592f52"
+    },
+    "my_product/etc/permissions/oplus.product.features_audiox.xml": {
+      "bytes": 205,
+      "sha256": "3c5fd225fbe4ad4f6445214fad9cb889d3464f3081c64b15644c633852cb9cae"
+    },
+    "my_product/etc/permissions/oplus.product.features_multimedia_common.xml": {
+      "bytes": 498,
+      "sha256": "e04ca2bbc9ac788892f2372cccfcf46fd7c44c14a89e8efa4b8cfb45afe250f5"
+    },
+    "odm/build.prop": {
+      "bytes": 4736,
+      "sha256": "89291f74aed7283f142cbf73640e506714a74509ae9d5d3c6289fb29700ec0b8"
+    },
+    "odm/etc/ThermalServiceConfig/sys_thermal_config.xml": {
+      "bytes": 1221,
+      "sha256": "39db8672d03af393ef7406e9e8d48ab90c3169a7df3f57cf16eb274bd4e0911b"
+    },
+    "odm/etc/acdbdata/Audio_Parameter_Version.txt": {
+      "bytes": 21,
+      "sha256": "e447529dcab14f9c79628de9501074e794df3193195738071de7e94d7f6f3043"
+    },
+    "odm/etc/audio/audio_module_config_primary.xml": {
+      "bytes": 34011,
+      "sha256": "c6e66e1f8c8f6c1ac5696d59bb794793c8b642888dd498d4008a65bd232721ec"
+    },
+    "odm/etc/audio/audio_policy_configuration.xml": {
+      "bytes": 13619,
+      "sha256": "5bf3b63ea5fae16316fb3a94d6823fd72f83d76abefddbe21e2db4998ef55e9b"
+    },
+    "odm/etc/audio/audio_policy_volumes.xml": {
+      "bytes": 30054,
+      "sha256": "69564a4c32b2385ef47a93d1051b2f19b469adceca7ea3367b71cd2d70fa6584"
+    },
+    "odm/etc/audio/default_volume_tables.xml": {
+      "bytes": 9710,
+      "sha256": "122f7e10b356727faa918a295fbd9301336d9c4eae912ef2f3849aabf1c83441"
+    },
+    "odm/etc/audio_effects_config.xml": {
+      "bytes": 6607,
+      "sha256": "6086143d1f4cfbd369175e4b983839543a08f6f79b10a186463734f4111775fb"
+    },
+    "odm/etc/init/vendor-oplus-hardware-misc-V1-service.rc": {
+      "bytes": 3558,
+      "sha256": "d609d898dafd5d9963e56a152770fac2c1df29657ec48f2d3122fa6a0dbeba46"
+    },
+    "odm/etc/mixer_paths.xml": {
+      "bytes": 48956,
+      "sha256": "863f4da083ab65ebeb0d9eadef0ee54694a32815d9d6be346581597ebfe2a9de"
+    },
+    "odm/etc/permissions/vendor-oplus-hardware-misc-V1.xml": {
+      "bytes": 206,
+      "sha256": "44706ba0ec700cfa6cf94d889dc91ddcba1d3a3fd3f7f973fa9772ec767dbc19"
+    },
+    "odm/etc/resourcemanager.xml": {
+      "bytes": 102489,
+      "sha256": "d9335c702c6a5897a762367292a1655b5f27f93ce929dabebb60777d53e7d984"
+    },
+    "odm/etc/temperature_profile/sys_high_temp_protect_OPPO_24067.xml": {
+      "bytes": 2242,
+      "sha256": "1acae3af04ede6e33eb43a8816a1792c82b32a34507dd854ae269a49162c46fd"
+    },
+    "odm/etc/temperature_profile/sys_thermal_control_config.xml": {
+      "bytes": 114288,
+      "sha256": "49aac8a8c3745f562bb25ac0489e8061c2e05b72caff08eb801308bba0773c1d"
+    },
+    "odm/etc/vintf/manifest/binaural_record.xml": {
+      "bytes": 239,
+      "sha256": "b41698598f32c1ac98353076abf500e62e4224bccf760aae9416fde71191fe17"
+    },
+    "odm/etc/vintf/manifest/manifest_misc_aidl.xml": {
+      "bytes": 821,
+      "sha256": "2863c4ff0605bce2ef03571554fece7ac81bdb55a5e23347fe6d215cc6d89ec6"
+    },
+    "odm/etc/vintf/manifest/manifest_module_binaural_record.xml": {
+      "bytes": 213,
+      "sha256": "ebf7ee5aeb115efbd738221d62db47f1a88e0150c1a54725acb218a8d031ba8d"
+    },
+    "odm/etc/vintf/manifest/manifest_module_virtual_audio.xml": {
+      "bytes": 205,
+      "sha256": "1daf971a898814bf23035db08727dfe47dd97d4e05202efd57b68bcb8f06dfa1"
+    },
+    "odm/etc/vintf/manifest/manifest_oplus_virtualdevice_audio_aidl.xml": {
+      "bytes": 312,
+      "sha256": "6babb3e54ebaea942fc75412056187690f338dc733fd22e6bb0406e25ab36643"
+    },
+    "odm/etc/virtual_audio_policy_configuration.xml": {
+      "bytes": 4401,
+      "sha256": "32bf32eb4230db9bfc616356b87cfc3bf01164cddd328d1a14c816654d2b5afc"
+    },
+    "system/build.prop": {
+      "bytes": 10762,
+      "sha256": "dc84f4b6650f5bfe0916c886355e35109dd58d881c9911e90c99492a274f93ef"
+    },
+    "system/etc/init/audioserver.rc": {
+      "bytes": 4776,
+      "sha256": "7d57e31ac8680be7f807be1235197cefa1ef83a7e736f419d7eb6e6f74c29883"
+    },
+    "system_ext/etc/build.prop": {
+      "bytes": 7489,
+      "sha256": "7bc7e841295dcac850199df6cda6834fa86dbb2a76bb1bc4f7c0dfeeed11da95"
+    },
+    "system_ext/etc/permissions/audiosphere.xml": {
+      "bytes": 352,
+      "sha256": "29da8a24c50a0087f3fec99a7f7fddc6377b02c049dcca044b8fd04e94efab47"
+    },
+    "system_ext/etc/permissions/privapp-permissions-oplus-common.xml": {
+      "bytes": 62903,
+      "sha256": "d677ca55d5798bc9e3b60fa2bf81f42bba0c09f6092c492a9b38302009ed2b67"
+    },
+    "system_ext/etc/permissions/vendor-oplus-hardware-misc.xml": {
+      "bytes": 206,
+      "sha256": "44706ba0ec700cfa6cf94d889dc91ddcba1d3a3fd3f7f973fa9772ec767dbc19"
+    },
+    "system_ext/etc/selinux/system_ext_property_contexts": {
+      "bytes": 84838,
+      "sha256": "ee169ebb4a183fd21adbf556343ac112272e8e4e4bb1f4fab355433161200c0b"
+    },
+    "system_ext/etc/selinux/system_ext_service_contexts": {
+      "bytes": 14590,
+      "sha256": "a98734f15a76e038959471b8689ee27a84595443da28e1ac9d7be832f058f7d5"
+    },
+    "system_ext/priv-app/OplusExSystemService/OplusExSystemService.apk": {
+      "bytes": 19472136,
+      "sha256": "9e317d4d8a8cb98a3655f4d7d151d35d1e19826fbeb5ba2099a74d9a93552c2e"
+    },
+    "vendor/bin/init.qti.qcv.sh": {
+      "bytes": 2619,
+      "sha256": "15f901992f1acccde31b20aa275c9e8e5506fe1b99ccbe533551d637a75940e0"
+    },
+    "vendor/build.prop": {
+      "bytes": 12153,
+      "sha256": "8c6f01a1d4fb19e6c31e85d7071a48243c9e5073f61dbdab46a75b3b44a18dc5"
+    },
+    "vendor/etc/audio/audio_module_config_primary.xml": {
+      "bytes": 28672,
+      "sha256": "ca691bb824c9fb3544c0d5f571468e7398762e26a4860cc1366b1ffac0e048d1"
+    },
+    "vendor/etc/audio/sku_tuna/audio_effects_config.xml": {
+      "bytes": 5298,
+      "sha256": "a3c2b8719949d64008c42655a5464fea096c6dd7d6b4d919b491f418681b73c8"
+    },
+    "vendor/etc/audio/sku_tuna/audio_policy_configuration.xml": {
+      "bytes": 7251,
+      "sha256": "aac26d360e98ff29273624a9beb7045eaa2fa3fb8619bdc571e1e1090ccdce23"
+    },
+    "vendor/etc/audio/sku_tuna/mixer_paths_tuna7_mtp.xml": {
+      "bytes": 48132,
+      "sha256": "2157a71b7d2b48bab408333c83e34d5cd44dfc63289a353f46a876faf007e209"
+    },
+    "vendor/etc/audio/sku_tuna/mixer_paths_tuna_mtp.xml": {
+      "bytes": 49452,
+      "sha256": "7327e6f1be3ed4f8602236ace551e50168ecfa483252b0fce17fcdd02e799509"
+    },
+    "vendor/etc/audio/sku_tuna/resourcemanager_tuna7_mtp.xml": {
+      "bytes": 91736,
+      "sha256": "c7d651cae67cf223d653999b7b2acb9fefdef3fcdc4969775c357fb5a73b0e80"
+    },
+    "vendor/etc/audio/sku_tuna/resourcemanager_tuna_mtp.xml": {
+      "bytes": 91736,
+      "sha256": "c7d651cae67cf223d653999b7b2acb9fefdef3fcdc4969775c357fb5a73b0e80"
+    },
+    "vendor/etc/audio/sku_tuna_qssi/audio_policy_configuration.xml": {
+      "bytes": 7251,
+      "sha256": "aac26d360e98ff29273624a9beb7045eaa2fa3fb8619bdc571e1e1090ccdce23"
+    },
+    "vendor/etc/audio_policy_configuration.xml": {
+      "bytes": 16971,
+      "sha256": "7f2c3e34832c325900a9cb89f3c7ceb20d9f5bf20e54bae60f87ff685083c055"
+    },
+    "vendor/etc/audio_policy_volumes.xml": {
+      "bytes": 13561,
+      "sha256": "6732440a6237e80159e71cd4b861d94b9aed6908070a43786f9e216bfbb3f2c7"
+    },
+    "vendor/etc/bluetooth_qti_hearing_aid_audio_policy_configuration.xml": {
+      "bytes": 1748,
+      "sha256": "904d8d3f3f8aaaa412a4f4e4d83c1174a320db5dcd90bb8fafa3a6b8570ee36e"
+    },
+    "vendor/etc/default_volume_tables.xml": {
+      "bytes": 5133,
+      "sha256": "700b3e3979801bc09875e948bfae489d4c488e8b17911e8dcc2eebbfd17bb4ec"
+    },
+    "vendor/etc/init/android.hardware.thermal-service.qti.rc": {
+      "bytes": 1977,
+      "sha256": "8dc8ab6db50edb80aec5f6ea9396970edecbfb2a9fcbc033169d88d1386b66b5"
+    },
+    "vendor/etc/init/audiohalservice_qti.rc": {
+      "bytes": 1606,
+      "sha256": "3affc281c6f1f5aff995113a8357d8cda92734354072ebdac2f986e41b6f3be8"
+    },
+    "vendor/etc/init/init.qti.qcv.rc": {
+      "bytes": 647,
+      "sha256": "178c45079b5d57eb19d92454345206cac0307ed15580d109297d6f27dd8ff52b"
+    },
+    "vendor/etc/init/init_fan_service.rc": {
+      "bytes": 384,
+      "sha256": "6ec640d9597d1a1ee15f355294398165af8349e8926e96dc95b2e5d4bc893815"
+    },
+    "vendor/etc/init/init_thermal-engine-v2.rc": {
+      "bytes": 563,
+      "sha256": "26c067796a0d14481850317d1702c2406fd10d5d0ea642f10fbf8cf641d247af"
+    },
+    "vendor/etc/microphone_characteristics.xml": {
+      "bytes": 7462,
+      "sha256": "68f1796e33137edea2752743cd548ca6df05b0a9bda2e48279794198ed334060"
+    },
+    "vendor/etc/permissions/android.hardware.audio.low_latency.xml": {
+      "bytes": 924,
+      "sha256": "a69f0fe9eb506442ef9e74900acaae0ec6ca183f395d263d029e62eceba10c09"
+    },
+    "vendor/etc/permissions/android.hardware.audio.pro.xml": {
+      "bytes": 917,
+      "sha256": "e874740627eda9ce5bec095deb574134523a4a2d7a91040e8830f2b907bd1f3d"
+    },
+    "vendor/etc/r_submix_audio_policy_configuration.xml": {
+      "bytes": 2105,
+      "sha256": "44aa04e6a3fe674bf22e1e87fee602ca4d42e701740bf96f0101fe6c3b2abe09"
+    },
+    "vendor/etc/selinux/vendor_file_contexts": {
+      "bytes": 246386,
+      "sha256": "4b568ac78238e4b381ccd77f2ea7098db4fa5c07fd2ff8ed8358ede4eec55218"
+    },
+    "vendor/etc/selinux/vendor_sepolicy.cil": {
+      "bytes": 1993499,
+      "sha256": "b66b652624b1e29cbaf3d1131daea311d9678164532d203415411ec99ffe3721"
+    },
+    "vendor/etc/stub_audio_policy_configuration.xml": {
+      "bytes": 1708,
+      "sha256": "164b257372c76a4f817ab9bf5fd5ce84047ecb38cc957f21aa20058be269b159"
+    },
+    "vendor/etc/thermal-engine.conf": {
+      "bytes": 84,
+      "sha256": "c32b39af7a19759a7db7f8b2d92d069a0534848aa7a195ca2cec24aa6c317cb3"
+    },
+    "vendor/etc/vintf/manifest/android.hardware.thermal-service.qti.xml": {
+      "bytes": 307,
+      "sha256": "f1c4ab662ee69467e75f11ac453b140b55234f38c76b4723c1d8b817fbda0505"
+    },
+    "vendor/etc/vintf/manifest/audioeffectservice_qti.xml": {
+      "bytes": 320,
+      "sha256": "81a9b7edd284a0ac4ec8129fc7e77d3e413381bfc1ac2121121e0b6abe99d1aa"
+    },
+    "vendor/etc/vintf/manifest/bluetooth_audio.xml": {
+      "bytes": 348,
+      "sha256": "af5befd5d9afa99ec23a51874f1b89082c8a318281478e567fc72f47248cdacd"
+    },
+    "vendor/etc/vintf/manifest/manifest_audio_qti_services.xml": {
+      "bytes": 740,
+      "sha256": "d30332087d50fdb38ff3280d2e2b242586f581d391e93c3de6532e057a50257a"
+    },
+    "vendor/etc/vintf/manifest/manifest_audiocorehal_default.xml": {
+      "bytes": 783,
+      "sha256": "ecfbdbfba6b45c84796e6056c93698c22bd3370c69552174ca2207a2031d1104"
+    },
+    "vendor/etc/vintf/manifest/manifest_btaudiocoreservices_qti.xml": {
+      "bytes": 329,
+      "sha256": "1faafff9a89f57c9a5f9cab59c2a549eecdcee2ad6b4f07ec34f049cbc452e0f"
+    },
+    "vendor/etc/vintf/manifest/vendor.qti.hardware.lights.service.xml": {
+      "bytes": 297,
+      "sha256": "6cc3ac211ef4c3563514eb30b3023bdac7f2f3a445b6084797e6ab18da1bc02a"
+    },
+    "vendor/etc/vintf/manifest_tuna.xml": {
+      "bytes": 329,
+      "sha256": "f7a4f09eb74df9b08b9e07f4465aa204b3b3bc61e284cae8121c94a75bdbd77d"
+    }
+  },
+  "schema": "ple110.hw.c58.v1"
+}

@@ -1,0 +1,16 @@
+// SPDX-License-Identifier: BSD-3-Clause
+// PLE110 (project 24067) only. Inserted by the local compiler before
+// the existing gauge limit, smart-charge flags and PLC strategy entries.
+// Inserts five interface properties. No current or voltage limit changes.
+#if defined(PLE110_GAUGE_PROFILE)
+        oplus,fcl_support;
+        oplus,fcl_index = <1>;
+        oplus,vb_offset = <0>;
+#elif defined(PLE110_SOH_PROFILE)
+        oplus,smart_chg_soh_support;
+#elif defined(PLE110_PLC_PROFILE)
+        // C.58 compatibility flag. No consumer confirmed in 16.0.1.303.
+        oplus,plc_support_timeout;
+#else
+#error "Use the PLE110 charger layout from compiler.py"
+#endif

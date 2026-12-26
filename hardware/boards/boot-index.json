@@ -1,0 +1,321 @@
+{
+  "build": "PLE110_16.0.10.600(CN01)",
+  "dtbo": {
+    "entries": [
+      {
+        "bytes": 965387,
+        "index": 0,
+        "offset": 96,
+        "selectors": {
+          "oplus,hw-id": [
+            40,
+            24,
+            8,
+            33,
+            16,
+            25,
+            32
+          ],
+          "oplus,project-id": [
+            24067
+          ],
+          "qcom,board-id": [
+            8,
+            0
+          ],
+          "qcom,msm-id": [
+            694,
+            65536,
+            681,
+            65536,
+            655,
+            65536
+          ],
+          "qcom,pmic-id": [
+            0,
+            0,
+            0,
+            0,
+            87,
+            0,
+            0,
+            76
+          ],
+          "qcom,pmic-id-size": [
+            8
+          ]
+        },
+        "sha256": "0cc905de200388ccb0b04ef765566f54206f3781090b039a6e9e7c6eb3747e7c",
+        "table_selectors": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "bytes": 965303,
+        "index": 1,
+        "offset": 965483,
+        "selectors": {
+          "oplus,hw-id": [
+            40,
+            24,
+            8,
+            33,
+            16,
+            25,
+            32
+          ],
+          "oplus,project-id": [
+            24295
+          ],
+          "qcom,board-id": [
+            8,
+            0
+          ],
+          "qcom,msm-id": [
+            694,
+            65536,
+            681,
+            65536,
+            655,
+            65536
+          ],
+          "qcom,pmic-id": [
+            0,
+            0,
+            0,
+            0,
+            87,
+            0,
+            0,
+            76
+          ],
+          "qcom,pmic-id-size": [
+            8
+          ]
+        },
+        "sha256": "2e945fc8065bacd1c93494702f0c137a0ca945c597ff057a7f27372d90077d09",
+        "table_selectors": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "page_bytes": 4096,
+    "table_bytes": 1930786,
+    "version": 0
+  },
+  "images": {
+    "dtbo.img": {
+      "bytes": 25165824,
+      "sha256": "2ac7036810307dd5b14b3dd88952f4d9fe98af81d5a9773428d8f2f87c54dd89"
+    },
+    "vendor_boot.img": {
+      "bytes": 100663296,
+      "sha256": "56c2a171b7e705721e7772c3a8f8c17c4e9b6fe1ec13b300b80fd70ebafdaaa7"
+    }
+  },
+  "schema": "ple110.boot-index.v1",
+  "vendor_boot": {
+    "bootconfig_bytes": 232,
+    "bootconfig_lists_indices": false,
+    "dtb_bytes": 6821771,
+    "dtb_offset": 18522112,
+    "entries": [
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 445734,
+        "index": 0,
+        "msm": [
+          659,
+          65536
+        ],
+        "offset": 18522112,
+        "sha256": "1e021b73be698cce463b646efc0b45bc95ff9defd1c22c100e75a2f1bb2094ef"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 445454,
+        "index": 1,
+        "msm": [
+          686,
+          65536
+        ],
+        "offset": 18967846,
+        "sha256": "bf28cf78e740f0fa841f117b4926b0897073b2e8c53c4c94902c0359437b0ae8"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 557275,
+        "index": 2,
+        "msm": [
+          16777834,
+          131072
+        ],
+        "offset": 19413300,
+        "sha256": "d9c725364aa9c5eb4da16835dc70ca2ff17e02455cb969768d33c71e2f263e94"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 549414,
+        "index": 3,
+        "msm": [
+          16777834,
+          65536
+        ],
+        "offset": 19970575,
+        "sha256": "708fefbe125bfda09c8c3550b19f93f98eb299ed1c52da685e578365c824e70e"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 558086,
+        "index": 4,
+        "msm": [
+          618,
+          131072
+        ],
+        "offset": 20519989,
+        "sha256": "5286dd423b108ddd20d326ba59d0c7eb89877c87aaa22a7e0f51c1c508ebfdf3"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 550221,
+        "index": 5,
+        "msm": [
+          618,
+          65536
+        ],
+        "offset": 21078075,
+        "sha256": "baa85dfe04c4037bc5237b4be1ce223765a8ea3c6944fbd185508536ac78f99f"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 552879,
+        "index": 6,
+        "msm": [
+          16777855,
+          131072
+        ],
+        "offset": 21628296,
+        "sha256": "eef0e1db6beb18d0273f6a363f63f9f1732e358717b229057600ada9618c60e7"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 545014,
+        "index": 7,
+        "msm": [
+          16777855,
+          65536
+        ],
+        "offset": 22181175,
+        "sha256": "f8c6c970ee4148faf4f7a81ff332b61d684b5667eb0894bea89a2fb8654002a0"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 553686,
+        "index": 8,
+        "msm": [
+          639,
+          131072
+        ],
+        "offset": 22726189,
+        "sha256": "cf9a819b40864320003146acbd7d57e8a8be1a7adf27374f159b20b2dc768b41"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 545825,
+        "index": 9,
+        "msm": [
+          639,
+          65536
+        ],
+        "offset": 23279875,
+        "sha256": "813e22708d2d38fc7dafb42aa13fb3de488604b9553cbfdf80ec1cf265b5164e"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 507529,
+        "index": 10,
+        "msm": [
+          655,
+          65536
+        ],
+        "offset": 23825700,
+        "sha256": "fba7da650705881dacaa4a4332484eeb55ec37314017bc6c01fd8c78cb01e268"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 507369,
+        "index": 11,
+        "msm": [
+          681,
+          65536
+        ],
+        "offset": 24333229,
+        "sha256": "5f96daaee10052eb0b8140aac6ee129997e268c9aad5d67f4aea1df83d11dba0"
+      },
+      {
+        "board": [
+          0,
+          0
+        ],
+        "bytes": 503285,
+        "index": 12,
+        "msm": [
+          694,
+          65536
+        ],
+        "offset": 24840598,
+        "sha256": "0bb23d24530e4710e6906cf4f6f5beac5e8d82c4fbe6283e3d38e9fb9ad6ff69"
+      }
+    ],
+    "header_bytes": 2128,
+    "page_bytes": 4096,
+    "ramdisk_bytes": 18514601,
+    "version": 4
+  }
+}
