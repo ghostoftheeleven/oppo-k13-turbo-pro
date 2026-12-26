@@ -189,12 +189,15 @@ def main(argv=None):
     try:
         if args.stock:
             inputs = [p.resolve() for p in (args.stock, args.sdk, args.lineage) if p]
-            if args.work:
-                require(
-                    not any(args.work.resolve().is_relative_to(p) for p in inputs),
-                    "Временная папка внутри входного дерева",
-                )
-            result = fresh(inputs[0], inputs[1], inputs[2] if args.native else None, args.work)
+            protected = [*inputs]
+            if args.product_out:
+                protected.append(args.product_out.resolve())
+            workspace = (args.work or Path(tempfile.gettempdir())).resolve()
+            require(
+                not any(workspace.is_relative_to(p) for p in protected),
+                "Временная папка внутри входного дерева",
+            )
+            result = fresh(inputs[0], inputs[1], inputs[2] if args.native else None, workspace)
         else:
             result = read_json("report.json")
         verify(result)

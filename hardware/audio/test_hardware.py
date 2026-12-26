@@ -57,6 +57,25 @@ class Reference(unittest.TestCase):
             self.assertEqual(check.main(["--stock", name, "--sdk", name, "--work", str(target)]), 2)
             self.assertFalse(target.exists())
 
+    def test_product_out_is_also_protected(self):
+        with tempfile.TemporaryDirectory() as name, contextlib.redirect_stderr(io.StringIO()):
+            root = Path(name)
+            product = root / "product-out"
+            product.mkdir()
+            alias = root / "link"
+            alias.symlink_to(product)
+            args = [
+                "--stock", str(root / "stock"),
+                "--sdk", str(root / "sdk"),
+                "--product-out", str(product),
+            ]
+            with patch.object(check, "fresh", side_effect=AssertionError):
+                for target in (product, product / "temp", alias / "temp"):
+                    self.assertEqual(check.main([*args, "--work", str(target)]), 2)
+                with patch("tempfile.gettempdir", return_value=str(product)):
+                    self.assertEqual(check.main(args), 2)
+            self.assertEqual(list(product.iterdir()), [])
+
     def test_locks(self):
         for fname, group, n in (
             ("c58", "files", stock.PINNED_FILES),
