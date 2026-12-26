@@ -1,0 +1,286 @@
+{
+  "apex": {
+    "capex": 0,
+    "module_index_sha256": "cf1b57d9b6b7a641290a169dda4dbe36881b81821c2c76634c3407d27a0fc9d2",
+    "modules": 37,
+    "modules_with_vintf": 4,
+    "payload_filesystems": {
+      "ext4": 37
+    },
+    "vintf": {
+      "manifest": 4,
+      "matrix": 0
+    }
+  },
+  "build": "a28",
+  "interface": "IOemLock/default",
+  "links": {
+    "odm/etc/vintf/manifest/network_manifest.xml": "//proc/oplusManifest/network_manifest",
+    "odm/etc/vintf/network_manifest_dsds.xml": "telephony_manifest_dsds.xml",
+    "odm/etc/vintf/network_manifest_ssss.xml": "telephony_manifest_ssss.xml"
+  },
+  "manifest": {
+    "evidence": [],
+    "hal_records": 0,
+    "literal_default_records": {
+      "aidl": 0,
+      "hidl": 0
+    },
+    "package_xml": 0
+  },
+  "matrix": {
+    "evidence": [
+      {
+        "format": "aidl",
+        "level": 202404,
+        "literal_default": true,
+        "override": false,
+        "regex_instance": false,
+        "sha256": "21528b13a84a244fc94590a13504e52e6c863e57d8df8892d96e9b3a15ccae58",
+        "type": "framework",
+        "versions": [],
+        "xml": "system/etc/vintf/compatibility_matrix.202404.xml"
+      },
+      {
+        "format": "hidl",
+        "level": 5,
+        "literal_default": true,
+        "override": false,
+        "regex_instance": false,
+        "sha256": "30602468545098ef5baa57a709531077452ce172ccf6dbee40ec8ce47b214986",
+        "type": "framework",
+        "versions": [
+          "1.0"
+        ],
+        "xml": "system/etc/vintf/compatibility_matrix.5.xml"
+      },
+      {
+        "format": "aidl",
+        "level": 6,
+        "literal_default": true,
+        "override": false,
+        "regex_instance": false,
+        "sha256": "1be5886e9e99a12de90eb7398c1e86d81bfa95a74eb4837b6bad99cf8515ddd3",
+        "type": "framework",
+        "versions": [],
+        "xml": "system/etc/vintf/compatibility_matrix.6.xml"
+      },
+      {
+        "format": "hidl",
+        "level": 6,
+        "literal_default": true,
+        "override": false,
+        "regex_instance": false,
+        "sha256": "1be5886e9e99a12de90eb7398c1e86d81bfa95a74eb4837b6bad99cf8515ddd3",
+        "type": "framework",
+        "versions": [
+          "1.0"
+        ],
+        "xml": "system/etc/vintf/compatibility_matrix.6.xml"
+      },
+      {
+        "format": "aidl",
+        "level": 7,
+        "literal_default": true,
+        "override": false,
+        "regex_instance": false,
+        "sha256": "07a99d2001cf9c7bf1b5c2a5da44bb48626a5dd4d861b0825f2504530ca7d64c",
+        "type": "framework",
+        "versions": [],
+        "xml": "system/etc/vintf/compatibility_matrix.7.xml"
+      },
+      {
+        "format": "hidl",
+        "level": 7,
+        "literal_default": true,
+        "override": false,
+        "regex_instance": false,
+        "sha256": "07a99d2001cf9c7bf1b5c2a5da44bb48626a5dd4d861b0825f2504530ca7d64c",
+        "type": "framework",
+        "versions": [
+          "1.0"
+        ],
+        "xml": "system/etc/vintf/compatibility_matrix.7.xml"
+      },
+      {
+        "format": "aidl",
+        "level": 8,
+        "literal_default": true,
+        "override": false,
+        "regex_instance": false,
+        "sha256": "336b9d20e11bea0f417db54f901b15e25ff9c6221e385ffca230e4ddbdc11071",
+        "type": "framework",
+        "versions": [],
+        "xml": "system/etc/vintf/compatibility_matrix.8.xml"
+      }
+    ],
+    "hal_records": 7,
+    "literal_default_records": {
+      "aidl": 4,
+      "hidl": 3
+    },
+    "package_xml": 5
+  },
+  "odm_manifest_23": false,
+  "package": "android.hardware.oemlock",
+  "partitions": {
+    "odm": {
+      "apex_modules": 0,
+      "apex_vintf": {
+        "manifest": 0,
+        "matrix": 0
+      },
+      "image_bytes": 1595097088,
+      "image_sha256": "f66c6080397922a24ecb6ed275c7f4ecbbb2d455acf871392d68d3fdb035d253",
+      "vintf": {
+        "manifest": 54,
+        "matrix": 0
+      }
+    },
+    "product": {
+      "apex_modules": 0,
+      "apex_vintf": {
+        "manifest": 0,
+        "matrix": 0
+      },
+      "image_bytes": 8118272,
+      "image_sha256": "55676b165e0e6d6e8708536946ec215742caa72e1ecfbdbe26fd3a60bf62a7fc",
+      "vintf": {
+        "manifest": 0,
+        "matrix": 0
+      }
+    },
+    "system": {
+      "apex_modules": 32,
+      "apex_vintf": {
+        "manifest": 0,
+        "matrix": 0
+      },
+      "image_bytes": 827908096,
+      "image_sha256": "11cca5fa8cb0fba617fc7e9f3bd50bbc0eddb4f05902dbe5338e57f79bc609ef",
+      "vintf": {
+        "manifest": 8,
+        "matrix": 6
+      }
+    },
+    "system_ext": {
+      "apex_modules": 1,
+      "apex_vintf": {
+        "manifest": 0,
+        "matrix": 0
+      },
+      "image_bytes": 916635648,
+      "image_sha256": "4662dde2a447bbd272e9298db68adc3a77ac65d87fafd4cbd115e155ffdc3bad",
+      "vintf": {
+        "manifest": 7,
+        "matrix": 0
+      }
+    },
+    "vendor": {
+      "apex_modules": 4,
+      "apex_vintf": {
+        "manifest": 4,
+        "matrix": 0
+      },
+      "image_bytes": 771457024,
+      "image_sha256": "b0c1444d5c8094e6acf1e321968d4921aa160e5ae2e6df4cc1e8d6019d600f60",
+      "vintf": {
+        "manifest": 87,
+        "matrix": 1
+      }
+    }
+  },
+  "schema": "ple110.oemlock.vintf.v1",
+  "scope": {
+    "apex_activation_checked": false,
+    "binder_or_service_checked": false,
+    "bootloader_state_inferred": false,
+    "c30p01_verified": false,
+    "compatibility_checked": false,
+    "factory_only": true,
+    "live_proc_link_read": false,
+    "oem_permission_inferred": false,
+    "sku_or_sim_observed": false
+  },
+  "vendor_skus": {
+    "kera": {
+      "main_sha256": "b5b5608d09aa21a68649df550c89e5f540e6db0702888649fde40295d2c1add7",
+      "profiles": {
+        "dsds": {
+          "default_in_manifest": {
+            "aidl": 0,
+            "hidl": 0
+          },
+          "manifest": 156,
+          "matrix": 7,
+          "xml_index_sha256": "1083868445d447ef8930c2937124355748424dd6529251fffdeb0117e4771571"
+        },
+        "ssss": {
+          "default_in_manifest": {
+            "aidl": 0,
+            "hidl": 0
+          },
+          "manifest": 156,
+          "matrix": 7,
+          "xml_index_sha256": "56f47751bb017d229fe720f5ac62984d29a0372ad0dc2d7477ad05b08d8dfb00"
+        }
+      },
+      "target_level": 202404
+    },
+    "sun": {
+      "main_sha256": "59d9634cdb90b0d5558ecaa337a04c35e48037903a6633e6ffcdb21c52932487",
+      "profiles": {
+        "dsds": {
+          "default_in_manifest": {
+            "aidl": 0,
+            "hidl": 0
+          },
+          "manifest": 156,
+          "matrix": 7,
+          "xml_index_sha256": "25858f498d4861ff38c490ee119e30fb7015a903876a62c4328e9008a7f4515e"
+        },
+        "ssss": {
+          "default_in_manifest": {
+            "aidl": 0,
+            "hidl": 0
+          },
+          "manifest": 156,
+          "matrix": 7,
+          "xml_index_sha256": "e5d6181c0ed5104c69c34c53d9641f2a157b0f144c22a2af2bb7cd03c7f9d0ed"
+        }
+      },
+      "target_level": 202404
+    },
+    "tuna": {
+      "main_sha256": "f7a4f09eb74df9b08b9e07f4465aa204b3b3bc61e284cae8121c94a75bdbd77d",
+      "profiles": {
+        "dsds": {
+          "default_in_manifest": {
+            "aidl": 0,
+            "hidl": 0
+          },
+          "manifest": 156,
+          "matrix": 7,
+          "xml_index_sha256": "e7b69b9ee49c628dfc22f61a7deaeafda7a182af4a0d32f8b8ffbb8d9dcd9b71"
+        },
+        "ssss": {
+          "default_in_manifest": {
+            "aidl": 0,
+            "hidl": 0
+          },
+          "manifest": 156,
+          "matrix": 7,
+          "xml_index_sha256": "917a8d93f5b3a588a3f7ac00999aed33ff96045f92fb7a4f0f16181953738dc9"
+        }
+      },
+      "target_level": 202404
+    }
+  },
+  "xml": {
+    "manifest": 160,
+    "matrix": 7,
+    "nested_below_fragments": 1,
+    "total": 167,
+    "xml_index_sha256": "a1001b069ab7eba8d868786a933c3df991aef58ec697c16f73c4b647ec4e171b"
+  }
+}

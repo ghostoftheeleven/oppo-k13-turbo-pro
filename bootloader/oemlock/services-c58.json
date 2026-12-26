@@ -1,0 +1,67 @@
+{
+  "analysis": "offline-static",
+  "bootloader_ability": null,
+  "build": "c58",
+  "framework_check_calls_persistent_state_sync": true,
+  "framework_check_includes": [
+    "carrier",
+    "device"
+  ],
+  "framework_sha256": "409553e89e1524c7d58c321c03cc4b4ec323ede2c127c21d7b240fc6ce069b89",
+  "implementation_at_runtime": null,
+  "interface_guards": {
+    "isDeviceOemUnlocked": {
+      "guard": "enforcePermissionAnyOf",
+      "permissions": [
+        "READ_OEM_UNLOCK_STATE",
+        "OEM_UNLOCK_STATE"
+      ]
+    },
+    "isOemUnlockAllowed": {
+      "guard": "enforcePermissionAnyOf",
+      "permissions": [
+        "READ_OEM_UNLOCK_STATE",
+        "OEM_UNLOCK_STATE"
+      ]
+    },
+    "isOemUnlockAllowedByCarrier": {
+      "guard": "enforcePermission",
+      "permissions": [
+        "MANAGE_CARRIER_OEM_UNLOCK_STATE"
+      ]
+    },
+    "isOemUnlockAllowedByUser": {
+      "guard": "enforcePermission",
+      "permissions": [
+        "MANAGE_USER_OEM_UNLOCK_STATE"
+      ]
+    }
+  },
+  "lock_state_property": "ro.boot.flash.locked",
+  "methods_sha256": {
+    "OemLockService$2.isDeviceOemUnlocked": "68c2ca1a9fe2f28bad23cf795140bca43c6bf585152dc5b7e04671ecd6d51e63",
+    "OemLockService$2.isOemUnlockAllowed": "fbfbafe2977f3049c6cf554d20ac4f29808d1573dbc82f7222aaeaf9f41498c3",
+    "OemLockService$2.isOemUnlockAllowedByCarrier": "1de9d3c9d6cb008bcbcecd715dc8d0a8c186b0ca0c1d2e19a2dcff9fa9bfc414",
+    "OemLockService$2.isOemUnlockAllowedByUser": "7cea47b99a3bc8831fbcdae94930bed079528cb352c83aed92c5205f9b3549e3",
+    "OemLockService.getOemLock": "9ce45832dcd0f11424dfd0c779359080e0e0171ab3d868b7993e8153a895786c",
+    "OemLockService.onStart": "5499c0eb0528d82247f8d52f2ea37d6aefa74aaeba95c3b6d57046ea677b07b6",
+    "PersistentDataBlockLock.isOemUnlockAllowedByCarrier": "849f9abb4a502d14ed0c103d13e550449a69dbb3611bb101664cb55dc4075b00",
+    "PersistentDataBlockLock.isOemUnlockAllowedByDevice": "8acc1d137056feecdb1c2c14fdf08175e1bc87d84df85fb8db192531f13ee806",
+    "SystemServer.startOtherServices": "af4970f3e64a308e546a5f845099f164e7daa43f7894cae28cdc3dc35788eda2",
+    "VendorLockAidl.getOemLockHalService": "d3a0858970ee48b91a7744f8816e7b0f498b672e5a5ad32a61898fa1a9f3507d",
+    "VendorLockHidl.getOemLockHalService": "1270033f361f205dcb3e7fef495c39d52598b7b5bbaf177c986d0b00a99cb315"
+  },
+  "oppo_approval": null,
+  "permission_guards_seen": true,
+  "schema": "ple110.oemlock.framework.v1",
+  "sdk_dexdump_sha256": "0944161e1e453ac40a16362ab42f4b1ee5e60eccf503cd87f4a6040c78247d02",
+  "selection_order": [
+    "VendorLockAidl",
+    "VendorLockHidl",
+    "PersistentDataBlockLock"
+  ],
+  "service": "oem_lock",
+  "services_sha256": "7f0a3a8fcaff818c2655f27256b6ab5657c27be1556312830b2dabc77c1488e3",
+  "tested_on_phone": false,
+  "user_setting": null
+}
