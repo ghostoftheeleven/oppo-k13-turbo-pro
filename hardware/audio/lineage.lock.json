@@ -1,0 +1,1023 @@
+{
+  "adapter_dependencies": {
+    "files": 967,
+    "tree_sha256": "cff31c4a5e9f1bcc0bab169e1a460f72a448f6b2dcf0c81237a670fbb984895a"
+  },
+  "aidl": [
+    "frameworks/av/media/aidl/android/media/MicrophoneInfoFw.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioClient.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioDirectMode.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioGainSys.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioHwModule.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioIoConfigEvent.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioIoDescriptor.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPatchFw.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPolicyConfig.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigFw.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigSys.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortDeviceExtSys.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortExtSys.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortFw.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortMixExtSys.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortRole.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortSys.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortType.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioProfileSys.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioRoute.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioTimestampInternal.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioUniqueIdUse.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/EffectDescriptor.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/SurroundSoundConfig.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/TimerQueueHandle.aidl",
+    "frameworks/av/media/libaudioclient/aidl/android/media/TrackSecondaryOutputInfo.aidl",
+    "frameworks/av/media/libshmem/aidl/android/media/SharedFileRegion.aidl",
+    "frameworks/native/libs/permission/aidl/android/content/AttributionSourceState.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioAttributes.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioChannelLayout.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioConfig.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioConfigBase.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioContentType.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioDevice.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioDeviceAddress.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioDeviceDescription.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioDeviceType.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioDualMonoMode.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioEncapsulationMetadataType.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioEncapsulationMode.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioEncapsulationType.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioFlag.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioFormatDescription.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioFormatType.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioGain.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioGainConfig.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioGainMode.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalAttributesGroup.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapConfiguration.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapCriterion.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapCriterionType.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapCriterionV2.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapDomain.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapParameter.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapRule.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalEngineConfig.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalProductStrategy.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalVolumeCurve.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalVolumeGroup.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioInputFlags.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioIoFlags.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioLatencyMode.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioMode.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioOffloadInfo.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioOutputFlags.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPlaybackRate.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPolicyForceUse.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPort.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPortConfig.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPortDeviceExt.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPortExt.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPortMixExt.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPortMixExtUseCase.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioProductStrategyType.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioProfile.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioSource.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioStandard.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioStreamType.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioUsage.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioUuid.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/ExtraAudioDescriptor.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/Int.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/MicrophoneDynamicInfo.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/MicrophoneInfo.aidl",
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/PcmType.aidl"
+  ],
+  "files": {
+    "bionic/libc/arch-common/bionic/crtbegin.c": {
+      "bytes": 4894,
+      "sha256": "500f8552566897e26d93cd126252cd90f794db674620739588c96d173a27c785"
+    },
+    "build/soong/cc/config/global.go": {
+      "bytes": 24452,
+      "sha256": "4f480f21059dc067823e5cec0d3cc19acced992f0d34233e17ed4d81d0259881"
+    },
+    "device/qcom/sepolicy/generic/prebuilts/api/202404/private/service_contexts": {
+      "bytes": 4599,
+      "sha256": "d729b03a254dfe8743f640fdfdb1b1095fac1d9828341651261d93fdd8de91ba"
+    },
+    "device/qcom/sepolicy/generic/private/audioserver.te": {
+      "bytes": 1881,
+      "sha256": "d39ba32e59de14984507e6cad80ba63b6faee548071635e2f98bc8ae44fe194f"
+    },
+    "device/qcom/sepolicy/generic/private/domain.te": {
+      "bytes": 1703,
+      "sha256": "195149603b38894f990a22d1333266850f04cdbaae20d8a5b446b75595427620"
+    },
+    "device/qcom/sepolicy/generic/private/file_contexts": {
+      "bytes": 5575,
+      "sha256": "61a726984fa97e065917af2ee69f1cb25ff27331602210569472a95ec02b80d1"
+    },
+    "device/qcom/sepolicy/generic/private/property.te": {
+      "bytes": 2844,
+      "sha256": "79c689d9e22e2b1738cbb8eb3e62f87e1ab360446a3a061b662d363b1d09938d"
+    },
+    "device/qcom/sepolicy/generic/private/property_contexts": {
+      "bytes": 7144,
+      "sha256": "7298629a895165e54f66b2c54378b20015577a376ccceccc348192a7adef8d93"
+    },
+    "device/qcom/sepolicy/generic/private/qtiaudiohalvendorextn.te": {
+      "bytes": 320,
+      "sha256": "e743c6f7a115b29921408e10d962d7b2a18055331e0b3a0fb09fe6aeaa5f1690"
+    },
+    "device/qcom/sepolicy/generic/private/service.te": {
+      "bytes": 3447,
+      "sha256": "8655734ca05ec87fd19867a45a83cf84957c86235660564a59d13b7da673ae90"
+    },
+    "device/qcom/sepolicy/generic/private/service_contexts": {
+      "bytes": 4797,
+      "sha256": "8575061173c77af96a75a84de57c10f09208062926a2aae1523cd1b391215a15"
+    },
+    "device/qcom/sepolicy/generic/private/vendor_init.te": {
+      "bytes": 2075,
+      "sha256": "4b3a9c565b7b76be3efebaf77dca562baf1aecd8046e76e00f29775c40707e3f"
+    },
+    "frameworks/av/media/aidl/android/media/MicrophoneInfoFw.aidl": {
+      "bytes": 874,
+      "sha256": "ec0abd35268229990e2f4298dd1135575ca41aa772e065090d02c02a240f866e"
+    },
+    "frameworks/av/media/aidl/android/media/audio/IHalAdapterVendorExtension.aidl": {
+      "bytes": 6751,
+      "sha256": "c9d288c3d7dbaca8aaf535438571dfa6a51c99eac2fd51a80e5ea8f5c1c26edf"
+    },
+    "frameworks/av/media/audioaidlconversion/AidlConversionCppNdk.cpp": {
+      "bytes": 152821,
+      "sha256": "dba74d3acb4e68b7b418ae4030f4dffd2fc83f790c3e1ddbefc6620435e84d46"
+    },
+    "frameworks/av/media/libaudioclient/AidlConversion.cpp": {
+      "bytes": 39700,
+      "sha256": "c7ae2aacf95b25802e206d7ab29e48d27ae727706d398f65f7225a55ed94fc7d"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioClient.aidl": {
+      "bytes": 835,
+      "sha256": "6dda0dbbf7908eb2460c7358382cff7df654785a80df18a0c347cb9ae2092dfc"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioDirectMode.aidl": {
+      "bytes": 765,
+      "sha256": "03e475834b82a5831c9ecf54abd6b284b5247fd7e21f221f22756ffce2c92d2b"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioGainSys.aidl": {
+      "bytes": 810,
+      "sha256": "8b4bc066897a8e64be8d07f0c3efd8a3070c28195067ea8627236a9d099eb11a"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioHwModule.aidl": {
+      "bytes": 940,
+      "sha256": "2478bb871d3060338b2352e6630731fae65f6af04f13a979ae8dc1cc12143675"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioIoConfigEvent.aidl": {
+      "bytes": 939,
+      "sha256": "cade478a8ec96337e2cf50f7e5090543754406e94952f5e206f771ad1fd24647"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioIoDescriptor.aidl": {
+      "bytes": 1260,
+      "sha256": "8d82ec0a0ea6f8fb865bb77b4d22844290bf0741ad97df35ef61cbd7c845d467"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPatchFw.aidl": {
+      "bytes": 1021,
+      "sha256": "e6e3aecc3a4cc48719e5c40a580c6411bb0a12b0da9e22e372af0268774d2702"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPolicyConfig.aidl": {
+      "bytes": 1090,
+      "sha256": "46f4d8083f6840712ca0a60987575af5f23b760cfc1693825a17e2ca74498b05"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigFw.aidl": {
+      "bytes": 900,
+      "sha256": "0995e6495fef9b3ab656486a33cc887c2650b8053aaf792e82a688f784aebf78"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigSys.aidl": {
+      "bytes": 934,
+      "sha256": "8376bc79fd624cd0a4d086865ab2f3a76c8fe66d3114fe3a97acbcb3b19ec22a"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortDeviceExtSys.aidl": {
+      "bytes": 800,
+      "sha256": "fa7dda8633275f1f527cfab4dbd11d0c619be38795905e96d8f75978bfa7121e"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortExtSys.aidl": {
+      "bytes": 1131,
+      "sha256": "fb63baa72b5356b5a6e6496084b6c8d27ef5f1be8654050e7151bb8904fb0d8f"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortFw.aidl": {
+      "bytes": 884,
+      "sha256": "74038c045be0178511b80cb0cf38c7972b40c6b8899a0d73bd6af11efdafd489"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortMixExtSys.aidl": {
+      "bytes": 797,
+      "sha256": "e07ecacc6149b73ebb87dc156b2da70733098591593e7ce8891745f333b31d38"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortRole.aidl": {
+      "bytes": 749,
+      "sha256": "ff3037283c62aec294c11fa4e5bad7b0b4ee8fae0210771a81fea94a87f27f0a"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortSys.aidl": {
+      "bytes": 1386,
+      "sha256": "8e65b313a6d1a74830ade04278d7b862282c86aeb948476be12e265fb728f717"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioPortType.aidl": {
+      "bytes": 765,
+      "sha256": "6a86644fbeb95ccf9d06fc0fc454a65cc52dca8d38a217a9dce3948fd987249f"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioProfileSys.aidl": {
+      "bytes": 963,
+      "sha256": "9b20781fe6a7d16e630e14651cc6a480ad87c729fb5a450e9f092a9d0e8c5761"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioRoute.aidl": {
+      "bytes": 1392,
+      "sha256": "c24ac46af9575aa0b6bfac8c54230940621844d5aed6c439279f546a344b60a0"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioTimestampInternal.aidl": {
+      "bytes": 1063,
+      "sha256": "b048fcdad355ebe95625e7d2c759844cb78f730a2d0599f699def077b036562e"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/AudioUniqueIdUse.aidl": {
+      "bytes": 1289,
+      "sha256": "e41e87c0df2778797dcc4b12e414b2a313ec56af4aeae31d641bba4f1d69ce1f"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/EffectDescriptor.aidl": {
+      "bytes": 1312,
+      "sha256": "56b5f5e3bd722b4b52181b200759ac407f18385ec28789d447f7091131d2d0f5"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/SurroundSoundConfig.aidl": {
+      "bytes": 1783,
+      "sha256": "76e3f839af20cb8f97f86f94de01f7629a4dc8e3cbe7be1d7a2735baf7c0cfc8"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/TimerQueueHandle.aidl": {
+      "bytes": 759,
+      "sha256": "43bf865e7d721f691ed7b35903886f5d51bb95779d5cdd1d919458581dfc4b22"
+    },
+    "frameworks/av/media/libaudioclient/aidl/android/media/TrackSecondaryOutputInfo.aidl": {
+      "bytes": 905,
+      "sha256": "2b7f2453f7dce4163178e3a7706d6a363dc7a075b91ddf20a32950b048a47d29"
+    },
+    "frameworks/av/media/libaudiohal/impl/ConversionHelperAidl.cpp": {
+      "bytes": 3392,
+      "sha256": "57bdadea98dba02fef600d6da35553d4ac2818926848206fbe6c787fbe466dbc"
+    },
+    "frameworks/av/media/libaudiohal/impl/DevicesFactoryHalAidl.cpp": {
+      "bytes": 9653,
+      "sha256": "fe6a6fd8f91ff313416255791e6ec706fbfbf6e2cb8d838dbdcda2875a477051"
+    },
+    "frameworks/av/media/libshmem/aidl/android/media/SharedFileRegion.aidl": {
+      "bytes": 1368,
+      "sha256": "53c650d5753ee856edb4040fee2dbffe732cc98595aee7f9c7ebae8531243be7"
+    },
+    "frameworks/av/services/audioflinger/AudioFlinger.cpp": {
+      "bytes": 203340,
+      "sha256": "9ade542793bcb534e53601657c35f0adbc592c5f6344d5d2468e931cb8f42fe1"
+    },
+    "frameworks/av/services/audioparameterparser/Android.bp": {
+      "bytes": 1889,
+      "sha256": "1fec7818799226b752658bd1211b1768b5d042883419fdfbc182d789c0067c16"
+    },
+    "frameworks/av/services/audioparameterparser/ParameterParser.cpp": {
+      "bytes": 3553,
+      "sha256": "d57f32b486b31769853c85e6f7adc4da4c222d585d93ee5cff6f74e43c83920c"
+    },
+    "frameworks/av/services/audioparameterparser/ParameterParser.h": {
+      "bytes": 2400,
+      "sha256": "d55e44cab4464d055d08e34b5f3b57d4446da2a23af1fd9375acf76ce8558261"
+    },
+    "frameworks/av/services/audioparameterparser/android.hardware.audio.parameter_parser.example_service.rc": {
+      "bytes": 235,
+      "sha256": "9d801c5560da485f53df2c2cbbe3b880fccee0c38cc471c963bde967764ced0a"
+    },
+    "frameworks/av/services/audioparameterparser/main.cpp": {
+      "bytes": 3411,
+      "sha256": "2128e1db305b5df61552334791cd5cfddee2129b103cb69c07f38d2abb4af1bf"
+    },
+    "frameworks/av/services/audiopolicy/common/managerdefinitions/Android.bp": {
+      "bytes": 2516,
+      "sha256": "84f60dd5508ed28cd9c4c0ac916ce3e417a943d6ecb03ce4a9bfa66d7f4d7648"
+    },
+    "frameworks/av/services/audiopolicy/common/managerdefinitions/include/AudioPolicyConfig.h": {
+      "bytes": 6818,
+      "sha256": "75865e343465795ae4aeb64dc62209ef340df9da182d86c5205eac24efce8a00"
+    },
+    "frameworks/av/services/audiopolicy/common/managerdefinitions/include/Serializer.h": {
+      "bytes": 1061,
+      "sha256": "c32ba5a1d66a9d72b08113b7774a73f644806a577e9fd110acea72da87a3c83b"
+    },
+    "frameworks/av/services/audiopolicy/common/managerdefinitions/src/AudioPolicyConfig.cpp": {
+      "bytes": 15032,
+      "sha256": "f5e91158f16597e5b31bc3ad208e910bc21cb126532c16189343000da82ecc38"
+    },
+    "frameworks/av/services/audiopolicy/common/managerdefinitions/src/Serializer.cpp": {
+      "bytes": 36398,
+      "sha256": "9c54966abd99224ea306c0dab3d205e06a958ff7062ca16a607b9a466ea1c1df"
+    },
+    "frameworks/av/services/audiopolicy/common/managerdefinitions/src/TypeConverter.cpp": {
+      "bytes": 2565,
+      "sha256": "cfad18523524f9062b0dc52b5e0369ccc937bf4ac471b87f949a976e7f7f787e"
+    },
+    "frameworks/av/services/audiopolicy/engine/common/src/EngineBase.cpp": {
+      "bytes": 38383,
+      "sha256": "2b213bc77eaf0a9690d39790e5e7261fc354c5e39dc726d0e81b91f1a0e3cbdd"
+    },
+    "frameworks/av/services/audiopolicy/engine/config/include/EngineConfig.h": {
+      "bytes": 3641,
+      "sha256": "8246bd92cdfcbfee402f88f1ddf60aacbc5ac44cde3abfad667149101a0910e9"
+    },
+    "frameworks/av/services/audiopolicy/engine/config/src/EngineConfig.cpp": {
+      "bytes": 38082,
+      "sha256": "2a611b673bf20a701500123fdfb36bd0c9d01c3f62bbb2f81be86906e5998448"
+    },
+    "frameworks/av/services/audiopolicy/managerdefault/AudioPolicyManager.cpp": {
+      "bytes": 443133,
+      "sha256": "fb5b4e2433379e28e3a26d18e1e621d8696454f3e498287b6d9eff812e3c80fe"
+    },
+    "frameworks/av/services/audiopolicy/service/AudioPolicyService.cpp": {
+      "bytes": 115663,
+      "sha256": "cd5eab09d4494e17afc0f0daee9028f37bd40288a8871f0c96872a87acf254f7"
+    },
+    "frameworks/base/core/java/android/os/CoolingDevice.java": {
+      "bytes": 6155,
+      "sha256": "3cf1fd7d2d7b3faabce9442d411ab0c52934407f300844be2bb40ae7dc5a2a20"
+    },
+    "frameworks/base/core/java/android/os/IThermalService.aidl": {
+      "bytes": 4644,
+      "sha256": "9c8c30bc9346a6e43b01c999071b91459257a99e31eb052195ec2eda6833b290"
+    },
+    "frameworks/base/services/core/java/com/android/server/power/thermal/ThermalManagerService.java": {
+      "bytes": 104272,
+      "sha256": "818b6b7fb4aed2cb3744be770cba35655496252bbbf9c9bed16b348e73a43f40"
+    },
+    "frameworks/native/libs/permission/aidl/android/content/AttributionSourceState.aidl": {
+      "bytes": 1821,
+      "sha256": "8006d78a4bbffdc46fe7b98d3e30335cb97243b97ff5aaed2dc63d8e0de89de7"
+    },
+    "hardware/interfaces/audio/7.0/config/audio_policy_configuration.xsd": {
+      "bytes": 44490,
+      "sha256": "499f50123e84f0b64b248af7a2827fa39a3c2fda2e9925d509316c191960cf5a"
+    },
+    "hardware/interfaces/audio/7.1/config/audio_policy_configuration.xsd": {
+      "bytes": 45236,
+      "sha256": "a0b3d1ff13c7ae70bf051458ca1fb2e69e81d6c7e6d997d6d2785db7a09be09b"
+    },
+    "hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.core/2/android/hardware/audio/core/VendorParameter.aidl": {
+      "bytes": 1878,
+      "sha256": "626b791eb32db5e6a51fd52f06ecf23eae0877a1bf1dad22094b300a51cb4077"
+    },
+    "hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.core/3/android/hardware/audio/core/VendorParameter.aidl": {
+      "bytes": 1878,
+      "sha256": "626b791eb32db5e6a51fd52f06ecf23eae0877a1bf1dad22094b300a51cb4077"
+    },
+    "hardware/interfaces/audio/aidl/default/AudioPolicyConfigXmlConverter.cpp": {
+      "bytes": 8511,
+      "sha256": "53915ab5930f1f68bdcc68f6b41f66265252200fc785ff6c1d721e3e3e2708fe"
+    },
+    "hardware/interfaces/audio/aidl/default/EffectConfig.cpp": {
+      "bytes": 15499,
+      "sha256": "1b1aa906b3523195dd3aa5ca1393130ca17127645e24aab6414495d68e392dc2"
+    },
+    "hardware/interfaces/audio/aidl/default/EffectMain.cpp": {
+      "bytes": 2875,
+      "sha256": "6134c5630a63bbc080637e594791323ff22a1650662b457076d0153f385c59f3"
+    },
+    "hardware/interfaces/audio/aidl/default/XsdcConversion.cpp": {
+      "bytes": 41722,
+      "sha256": "259dfdea2365fde2b285cb05976b49f913f5dd6d9eff115a46c48d17d0d2f01a"
+    },
+    "hardware/interfaces/audio/aidl/default/config/audioPolicy/audio_policy_configuration.xsd": {
+      "bytes": 42679,
+      "sha256": "1dd7fc4b64f7abd03eb1015b1bb82dd6608d573812532102f750771c51b0cd6a"
+    },
+    "hardware/interfaces/audio/aidl/default/include/effectFactory-impl/EffectConfig.h": {
+      "bytes": 4485,
+      "sha256": "e0e4a6f0e4cff4968428368f59b08f437ceb8a147e48ef02d6181cb714adfcab"
+    },
+    "hardware/interfaces/audio/aidl/default/main.cpp": {
+      "bytes": 3988,
+      "sha256": "3ebe26c1cf46f7d32c09e92038c78d938fdfacdaddc59f1c9c0416e3649f5eeb"
+    },
+    "hardware/interfaces/thermal/aidl/aidl_api/android.hardware.thermal/2/android/hardware/thermal/CoolingDevice.aidl": {
+      "bytes": 1957,
+      "sha256": "8d5e3a0726e3d1cae8dc8bd5f4ab0899826fbb6b6d8a0a773b41c86a9d3c1a8b"
+    },
+    "hardware/interfaces/thermal/aidl/aidl_api/android.hardware.thermal/2/android/hardware/thermal/CoolingType.aidl": {
+      "bytes": 1963,
+      "sha256": "55607fe2a285ee10fba5b014600d493cd09a15109b8b8a6ca75479ff5886b444"
+    },
+    "hardware/interfaces/thermal/aidl/aidl_api/android.hardware.thermal/2/android/hardware/thermal/IThermal.aidl": {
+      "bytes": 3004,
+      "sha256": "661ec6131b3d659242d2b39f6481728c66432fe77b04eadffc4d901ca660d78a"
+    },
+    "hardware/interfaces/thermal/aidl/android/hardware/thermal/CoolingDevice.aidl": {
+      "bytes": 1767,
+      "sha256": "92d18973d240b3c6b5af9ae67b38116f53b84084562581ea4fafb8fe2a175836"
+    },
+    "prebuilts/clang/host/linux-x86/clang-r563880c/bin/clang": {
+      "bytes": 3681711,
+      "sha256": "af0f25ca6818aed54c1cab03dc591acd549f385b8447148326a413e3e59c22b7"
+    },
+    "prebuilts/clang/host/linux-x86/clang-r563880c/bin/clang++": {
+      "bytes": 3681711,
+      "sha256": "af0f25ca6818aed54c1cab03dc591acd549f385b8447148326a413e3e59c22b7"
+    },
+    "prebuilts/clang/host/linux-x86/clang-r563880c/bin/clang-real": {
+      "bytes": 145094344,
+      "sha256": "7202556a0ecae7ab00c67c1221e502692c7a46cf1531262fc62f597820078eef"
+    },
+    "prebuilts/clang/host/linux-x86/clang-r563880c/bin/lld": {
+      "bytes": 68882328,
+      "sha256": "784146955ed87545385bf5c89b3b920ca7fe3ac83e034c3e6c53783ce544adf1"
+    },
+    "prebuilts/jdk/jdk21/linux-x86/bin/java": {
+      "bytes": 8528,
+      "sha256": "cfa21aeadd00925925c9e1287f5c08f3e04ee7f26a9e23d9dbfb16149153d842"
+    },
+    "prebuilts/jdk/jdk21/linux-x86/bin/javac": {
+      "bytes": 8824,
+      "sha256": "18351d7a271f6b8bd17f9e8fef6bb04baa7cf008cbc8a3a782a93a2f5c48ecfa"
+    },
+    "prebuilts/sdk/tools/jetifier/jetifier-standalone/lib/commons-cli-1.3.1.jar": {
+      "bytes": 52988,
+      "sha256": "3a2f057041aa6a8813f5b59b695f726c5e85014a703d208d7e1689098e92d8c0"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioAttributes.aidl": {
+      "bytes": 2141,
+      "sha256": "a2c496ff1760007b6c10594365cb0a7b251ed14470771bab9e6d6a8af605041f"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioChannelLayout.aidl": {
+      "bytes": 12262,
+      "sha256": "26ca13a6b9c3f9f42438149a9615087fef8219bd4292dd85aa0061c08451b968"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioConfig.aidl": {
+      "bytes": 1042,
+      "sha256": "6243a706a7c23db968c6a59cccd38012b4f6239d47ae539d912c46f1f87653a8"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioConfigBase.aidl": {
+      "bytes": 1039,
+      "sha256": "7361c9177a0085b5424173c87e87102aa7b578bffa50d12a1cefc3036a870d52"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioContentType.aidl": {
+      "bytes": 1914,
+      "sha256": "643dfaca1bc48f3ea8b38f2899e670beed0b7e137ccdb910d45a3fe9dade2930"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioDevice.aidl": {
+      "bytes": 1043,
+      "sha256": "2e62e82ce0ae296cdb7fe1d736ce376af61ab60be056304b52c75b4798494800"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioDeviceAddress.aidl": {
+      "bytes": 2081,
+      "sha256": "a373d2bec74f707f07282a81aac9123b6ea3c8ed7701fd365d88ec12d205c261"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioDeviceDescription.aidl": {
+      "bytes": 3841,
+      "sha256": "6cc9e4d5f2a359ad9280007c0df1c4425c64d7c4c02daee14e77d7bf3ffa4e92"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioDeviceType.aidl": {
+      "bytes": 5761,
+      "sha256": "53a1d8765cae75494ee5fdf3176c161045a73bbcd7b4a9ca9d3f2fc07eb892ca"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioDualMonoMode.aidl": {
+      "bytes": 2850,
+      "sha256": "dea62aec6828f2c65345fb228132c1f3264b6d532903b9f564cfd41e19701d36"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioEncapsulationMetadataType.aidl": {
+      "bytes": 1304,
+      "sha256": "79a2e45718d410fb2b8f6b19641efe4d57544d8cbc4310965039270013665c08"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioEncapsulationMode.aidl": {
+      "bytes": 1233,
+      "sha256": "b4fa6ad1bdb71f32e5e0b1be52e930abeac1e0ef92432e11a1eedea0a8ed3d31"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioEncapsulationType.aidl": {
+      "bytes": 1367,
+      "sha256": "e453cdab34d9062a7d4e495ad6b700472353bf32fcfc61d1136fea5d9d6745a7"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioFlag.aidl": {
+      "bytes": 4125,
+      "sha256": "fa36371d46dfd3fba7b102bfca94e4eddcf755f363e85bc42aba52fccc55c8d0"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioFormatDescription.aidl": {
+      "bytes": 3409,
+      "sha256": "53e44b2977efae8b336e661587bdacaf46728c31e551463033263714b48dc492"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioFormatType.aidl": {
+      "bytes": 1714,
+      "sha256": "9b636c3aa4293f68b3c590bfc509070e49ec4fa6fb6d779d4d78cd62779b79ae"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioGain.aidl": {
+      "bytes": 1566,
+      "sha256": "d956af2ce9a66256a7e42299b7a0c99264d54072dd2e5e050c4127c24a1c93f7"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioGainConfig.aidl": {
+      "bytes": 1476,
+      "sha256": "75538bcd80699f69aa7682ed5905b1b4d92c5c64d9d463b5f20c021ec258fa16"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioGainMode.aidl": {
+      "bytes": 1021,
+      "sha256": "a4f410451805ba1d0abdfc83b9c5760ce367bddcdb07bafc330ee18c5fe748be"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalAttributesGroup.aidl": {
+      "bytes": 1605,
+      "sha256": "ad099ab8362b4d748becffc12b22aadba94a1a6bcaf079b5859326a92c5a5163"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapConfiguration.aidl": {
+      "bytes": 5908,
+      "sha256": "c895d925e493c2c9ea9914e57c2ff21852188a762f1bc93b340eff30cd81266a"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapCriterion.aidl": {
+      "bytes": 1470,
+      "sha256": "89f9c761a8529ad03cd4252ae2ea0b7d470c8116a5aa40aa1ba2b0133a8f7af6"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapCriterionType.aidl": {
+      "bytes": 1728,
+      "sha256": "e0651a719b32c897081e1897eaa36b760008e4dd65eecfb30bcbe12aac4e693a"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapCriterionV2.aidl": {
+      "bytes": 4020,
+      "sha256": "9b54e666d4d856968cb3a0ac27ab6f38412d1d65bcfac9f1c9e2456296f2dded"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapDomain.aidl": {
+      "bytes": 1511,
+      "sha256": "e85da91ee308fc854ae18725d8eaa924d3300aff4285661beacf985dd34a734f"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapParameter.aidl": {
+      "bytes": 3051,
+      "sha256": "ff191e0fe476d4261a47945055b2022b736fdc9ec5e54cbcbd1a58f00b6573ec"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalCapRule.aidl": {
+      "bytes": 4093,
+      "sha256": "757d56267bb64190326f04dc1b39beea9b2a12735d8e6d875a6616d30aee352a"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalEngineConfig.aidl": {
+      "bytes": 3324,
+      "sha256": "c2251a218b8748f40d515ab95dda41f4b8f1b93f9d3f74c1764d66ecb11f1f48"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalProductStrategy.aidl": {
+      "bytes": 3153,
+      "sha256": "50977f341a9af642f66bc1ea70d95e9e29edb3a66bbd915ed2883e86bf9dad22"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalVolumeCurve.aidl": {
+      "bytes": 1753,
+      "sha256": "39a5ce16a1f01092424373158e5f5ebe50891533f43b3937dbbedc5ab1d59553"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioHalVolumeGroup.aidl": {
+      "bytes": 2456,
+      "sha256": "849484e974deeeedb4d1ac21639b76511d7c071ad2d13b66089a172dd2e9071e"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioInputFlags.aidl": {
+      "bytes": 2266,
+      "sha256": "deade9089a183405917963e7e5658700947836158d89a7ff5d757b8a915b482f"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioIoFlags.aidl": {
+      "bytes": 931,
+      "sha256": "9912f36abf1df1666567704e743eec5bc1b2e92f1d7c3f1f3c6b65d6b06d44b6"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioLatencyMode.aidl": {
+      "bytes": 1217,
+      "sha256": "0f9d8a3f51bf64fdf1472d51e70ca47f66b3945851f5f91f00f37f6ae36dc58a"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioMode.aidl": {
+      "bytes": 1754,
+      "sha256": "e5891e4f1a95682cd514d2422955029d998be261d32ffbecd022ae2e985b727f"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioOffloadInfo.aidl": {
+      "bytes": 2002,
+      "sha256": "478400ea5783823c18bf5503c4d903a8b9d8abbce4e318abdcac1519dd67fc47"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioOutputFlags.aidl": {
+      "bytes": 3372,
+      "sha256": "d7a7c9e013d170be52469912dc6f4364eed5cab40687548a19c3142f43d326c7"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPlaybackRate.aidl": {
+      "bytes": 3208,
+      "sha256": "64d69bdefe78d5330d72d195652ad5177d1e20757fc61a09e4e2fd947eda34b0"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPolicyForceUse.aidl": {
+      "bytes": 3372,
+      "sha256": "a9ea758ed7d923d75b82b052b1b11aa88834f2f2b8c2ae4549d0fe90c514a451"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPort.aidl": {
+      "bytes": 1972,
+      "sha256": "75df3876a757b3984f6bcc747ef4f8c9a8bcff18fb85bebc6196c5e81753f911"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPortConfig.aidl": {
+      "bytes": 1996,
+      "sha256": "3323c5858eb838620079310960ecc5cb7e927af6c3968a928061992f9923c8df"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPortDeviceExt.aidl": {
+      "bytes": 2942,
+      "sha256": "8356f8f18fc89614aeccf6d938c69d1c23e7bddd9de80c8026e5596c0ba09c96"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPortExt.aidl": {
+      "bytes": 1344,
+      "sha256": "ca33601367fc484ef1c868e09b1109b2498dc1a2543495b54f02ec95af260927"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPortMixExt.aidl": {
+      "bytes": 1520,
+      "sha256": "98eb78e3e8749cebf56c185bd4ca41dfb347bb54c1640adf51da9d1208d52800"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioPortMixExtUseCase.aidl": {
+      "bytes": 1383,
+      "sha256": "f4a3b311b153487ef9597b4722035c870b209004c5bcb683936fe4a2bb482c50"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioProductStrategyType.aidl": {
+      "bytes": 2744,
+      "sha256": "5b76dd3f78de1836bb7fd8086f5bce0875313219125aaaaefe3505c4a0a445b9"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioProfile.aidl": {
+      "bytes": 1801,
+      "sha256": "84fa4bd1a5d48bfc7b9adf6029207d38a1fcb8c733023b83f86b712ea103a6b5"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioSource.aidl": {
+      "bytes": 3513,
+      "sha256": "c565df337a052b8f7f0981fd81d7447c93ad0ad23d5907c633f24feac16cf024"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioStandard.aidl": {
+      "bytes": 868,
+      "sha256": "4662ac5b94971fce6a64389fa7dad1f83959e211ffbd8ca643e5223f9b359cf9"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioStreamType.aidl": {
+      "bytes": 3561,
+      "sha256": "e8f4d09f9a3d80645a9cbec7612013ba3c1eeac50a88dc5ba7b360f215e5d4da"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioUsage.aidl": {
+      "bytes": 4622,
+      "sha256": "9b9ef1f78a245c48e49ae6f3642a8c6ee90fb9fea78231c217c9da7f08c00940"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/AudioUuid.aidl": {
+      "bytes": 993,
+      "sha256": "10b3d69072f10b0a8aa288501b846b85eaaa7087129b5c7aa9b80a99f93ed3a0"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/ExtraAudioDescriptor.aidl": {
+      "bytes": 1141,
+      "sha256": "20ea24e65edc5a64defe0bbb0780a887d341750c8a515e4a9916989b70a7265a"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/Int.aidl": {
+      "bytes": 915,
+      "sha256": "b7413ec125996864b90f86d9b94bc58a2d7e0024df98ea33d89e0bcad486fe64"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/MicrophoneDynamicInfo.aidl": {
+      "bytes": 1676,
+      "sha256": "c95ca1ebcbbc3c8fb1c98adec2010630da5cf69cc98227098b5ced129d9d42e6"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/MicrophoneInfo.aidl": {
+      "bytes": 4910,
+      "sha256": "93e9f5baa7a4639b7949f371001c2ee1cd0b3d7c0d51b4a7537a43a79c160949"
+    },
+    "system/hardware/interfaces/media/aidl/android/media/audio/common/PcmType.aidl": {
+      "bytes": 1398,
+      "sha256": "bbe51e0fcc520d2e3068fb8d08d60d1d56f71b99a3569e37e662ad91474232c1"
+    },
+    "system/libvintf/VintfObject.cpp": {
+      "bytes": 58877,
+      "sha256": "400516d6679d96f102915dd7c0a14ddb0e45098b189ece42cb15136e220d04cb"
+    },
+    "system/media/audio/include/system/audio.h": {
+      "bytes": 101325,
+      "sha256": "1c220d00b543b9f7ab2492091531a8a95486b63a601f1bd82002d170eaec8903"
+    },
+    "system/media/audio/include/system/audio_config.h": {
+      "bytes": 5456,
+      "sha256": "ec633dea2e3f39957745efe5e23e6616589db69a8cd998ae67f8698b417a32c5"
+    },
+    "system/sepolicy/private/property_contexts": {
+      "bytes": 123510,
+      "sha256": "ddbbea0522d0d36880f3584c9eaeaf5e62179729155653a765c9e7712e5b1351"
+    },
+    "system/tools/xsdc/Android.bp": {
+      "bytes": 480,
+      "sha256": "61b9eb922923c1128d7d4cf762544436fc375208da6c1849cb4347e070334700"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/CodeWriter.java": {
+      "bytes": 2357,
+      "sha256": "8bf1b40998c17710a1ccbc773e87600c09d910401dc2a4a3cc36460903f4b22a"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/FileSystem.java": {
+      "bytes": 1461,
+      "sha256": "02790c13874f2efad23126a347b5e589b9a3c46ebb84a0b82f070074cd64e772"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/Main.java": {
+      "bytes": 9931,
+      "sha256": "4baf4ee439f418b4998f277e41653a556d7c0b055ae4093935efa69e740e3fd3"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/XmlSchema.java": {
+      "bytes": 2450,
+      "sha256": "6be1b2c62bf2dd14f26a2d6a75490b7a2c52a32cfe22e1184883b8215d9b7610"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/XsdConstants.java": {
+      "bytes": 756,
+      "sha256": "cdbdf016dbba0d91a532eb1ad77c3cec8db5e964bccfbfb7ff50e2fab20e5dab"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/XsdHandler.java": {
+      "bytes": 28945,
+      "sha256": "41493b36f088028e89a7c7d12ad3347afa8ff1800836f7b34fc4c010441529c4"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/XsdParserException.java": {
+      "bytes": 775,
+      "sha256": "ba1440b5aff82ee2342705a9646ad8231ee3567cdd9471eb683c2fb28e7f78b9"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/CppCodeGenerator.java": {
+      "bytes": 63439,
+      "sha256": "e6e21f394f2b18f0d6921f8038b66d1f53f01206dca82a91fd77f24380e993e4"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/CppCodeGeneratorException.java": {
+      "bytes": 779,
+      "sha256": "2c00aeb3beb16bc81d201ac3ae711513525cf3daba6296a8074abe079c69c08b"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/CppComplexType.java": {
+      "bytes": 1169,
+      "sha256": "45df1565cf1e2d03c9f7d742422101d6146e93db7e7c8b03fa0e4ccb2cbfcd7d"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/CppSimpleType.java": {
+      "bytes": 4253,
+      "sha256": "d0ee10b9e7a127e16daff08f3a7f41d1a5ac1e358857014e22c3baa73e43b802"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/CppType.java": {
+      "bytes": 1067,
+      "sha256": "8d0cdab1faf96c1b0218b700acb934a516128d53dca679cab9d997ae970565cd"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/Utils.java": {
+      "bytes": 4584,
+      "sha256": "6316dde7c46830631bae97a9e71f4b63c75ec4b418a4620af0c846c446aec352"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/JavaCodeGenerator.java": {
+      "bytes": 47197,
+      "sha256": "81902955188898fc37cb8d242f573851d5963d48f683f854a16ff6f37b1d1553"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/JavaCodeGeneratorException.java": {
+      "bytes": 782,
+      "sha256": "20326912de5f96c4f5ac58bcf7b7c4e583e03cd5f849c3ce63781cb5c3846281"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/JavaComplexType.java": {
+      "bytes": 1335,
+      "sha256": "bd9886ada33f19936c3bda4c243a47d0d5f5a90e3ec8363dbdbcba85e1de8f1d"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/JavaSimpleType.java": {
+      "bytes": 4007,
+      "sha256": "b9ad5b409b03b3a83254cd73a100b78d1436f975ecdd44eee3dbddefd0a2666a"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/JavaType.java": {
+      "bytes": 980,
+      "sha256": "32dcd8e984587ebf522d52d10af34c3db042978699383b0d00edcea1301e3a61"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/Utils.java": {
+      "bytes": 3628,
+      "sha256": "e2cddcf88473dfb30c183c67927308ce54ecccedcecd548cd5583f508dd7831b"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/Nullability.java": {
+      "bytes": 715,
+      "sha256": "ab071a661e293a9ede9bf194aef998828e1d2a8ac6520ae68990902bc67e4bde"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdAll.java": {
+      "bytes": 932,
+      "sha256": "43480213eaedca31b8e7e8c3d04d7021c61ae0db40f7041e3f3854e91dbd3fd9"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdAttribute.java": {
+      "bytes": 1436,
+      "sha256": "342304d42826bc2869d7c12aef80035bcff160c5cde72f57e130e999f220c08a"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdAttributeGroup.java": {
+      "bytes": 1604,
+      "sha256": "6048249ff9bf73d10b2b85d8ac5099b5ec368733fa3a02136e791d70b7f1d315"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdChoice.java": {
+      "bytes": 938,
+      "sha256": "79b3249d6dfeabdf324bbb2dd210956d8515905827bea119c1f4b58b4e52b7ba"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdComplexContent.java": {
+      "bytes": 994,
+      "sha256": "60ef9d70b2b10d56c13d3494de3842b0a9a1bbae9c718ddd98c674f1d8e1707d"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdComplexType.java": {
+      "bytes": 2043,
+      "sha256": "6710f96e78388de4af05e59a183fd7f16b3d9761338be5745add9575cbd1962b"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdElement.java": {
+      "bytes": 1575,
+      "sha256": "0fb801860af51fcfec759cbf06be972dfb46d643c0391cc9ba9e2ceb1af1ad78"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdEnumRestriction.java": {
+      "bytes": 1155,
+      "sha256": "c26f0be20844725a6f717d4bc2b913c40a9f432f5449bd60ab0912121cec3122"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdEnumeration.java": {
+      "bytes": 891,
+      "sha256": "962671103471377b4bb8e23836ed85feaa1ac5d550a6b9782b8b02ce9fbff2ba"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdGeneralExtension.java": {
+      "bytes": 1832,
+      "sha256": "8ace8d2eae9a1b30f162bbc1e3b3bc374b66e2dedaf2c2d17fc460c5727938a3"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdGeneralRestriction.java": {
+      "bytes": 1836,
+      "sha256": "4575f17c23099effc9de38b5d7efe263da441ca409056bf2083149897049a64b"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdGroup.java": {
+      "bytes": 1281,
+      "sha256": "c709820dcfc42fba0364562577ff316a5c46a515417f3e55e872eb17388aac71"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdList.java": {
+      "bytes": 1110,
+      "sha256": "e18498d269cd224f62ddc06c454f4cd01a3aeddd11a3e87e88f0091282b01d63"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdRestriction.java": {
+      "bytes": 1340,
+      "sha256": "d4c4327294e7fadb41a33542c4f41e3f12c6cc3fd0ba2cbd9242a9cadc5533d8"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdSimpleContent.java": {
+      "bytes": 879,
+      "sha256": "afa4c0210f59294007ab1904498052f5a8baf7d0325a3de65566d14d623652b1"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdSimpleType.java": {
+      "bytes": 769,
+      "sha256": "46fde61c1ebd0c907ed18ae734b9955c84614acf5b85285ade1c2d6487085cf2"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdTag.java": {
+      "bytes": 1713,
+      "sha256": "c830785ad9507dd32f2140784072dec2c4f5ec34013c6595fbe6204c88d85e5a"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdType.java": {
+      "bytes": 799,
+      "sha256": "15fb41e5483eb043a6903e3f47754bc72d2857186ac79d3e92e6efa8ac55660b"
+    },
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdUnion.java": {
+      "bytes": 1264,
+      "sha256": "7b9fc0e5b36695f2b8e6835a5e4d642d7ac277be0e1bbee31556b8e7632874d6"
+    },
+    "system/tools/xsdc/utils/include/xsdc/XsdcSupport.h": {
+      "bytes": 2014,
+      "sha256": "881d74bc75eabcfe1ddf1f2ddb0ae87057f75f744ba8451150b8043dff86b9b2"
+    },
+    "vendor/qcom/opensource/commonsys-intf/audio/hal_adapter/Android.bp": {
+      "bytes": 531,
+      "sha256": "9087e06fafbe4db408e86c965e9eed23f2621dcdf7d262f5bb1a6b67fab19a59"
+    },
+    "vendor/qcom/opensource/commonsys-intf/audio/hal_adapter/aidl_api/qti-audio-types-aidl/1/qti/audio/core/VString.aidl": {
+      "bytes": 1358,
+      "sha256": "7ba5a62813957934cc486221c6e122cbc2b41dff7d4ef03636a9066086b0313b"
+    },
+    "vendor/qcom/opensource/commonsys/audio/configs/qssi/audio_system_product.mk": {
+      "bytes": 1309,
+      "sha256": "372b6b2650f197b50f212a6784c56d63c8342bb4e769029475a2f3c903257534"
+    },
+    "vendor/qcom/opensource/commonsys/audio/hal_adapter/Android.bp": {
+      "bytes": 742,
+      "sha256": "200145ecc21880a75c76a4af506f4c98566bbb04ce74636c4279a72058cea893"
+    },
+    "vendor/qcom/opensource/commonsys/audio/hal_adapter/HalAdapterVendorExtension.cpp": {
+      "bytes": 8517,
+      "sha256": "811f18a4410f388cc3bd2be48fbf759879284398c64c3729efcc912cdfe68eb2"
+    },
+    "vendor/qcom/opensource/commonsys/audio/hal_adapter/include/qti-audio-core/HalAdapterVendorExtension.h": {
+      "bytes": 1927,
+      "sha256": "89dec4e253b22de88fa044139d1b1e1a582b54511fb9eca07e6742c1cfa29e82"
+    },
+    "vendor/qcom/opensource/commonsys/audio/hal_adapter/main.cpp": {
+      "bytes": 365,
+      "sha256": "7b254a03eabbc6a0ff4fd39adc35edd5658c00e7668a313e1f911fe5d930a101"
+    },
+    "vendor/qcom/opensource/commonsys/audio/hal_adapter/qtiaudiohalvendorextn.rc": {
+      "bytes": 189,
+      "sha256": "ce16627c22b58685ccf190a5279daab4ef09a9a3db7b759be8d0938e04471516"
+    }
+  },
+  "java": [
+    "system/tools/xsdc/src/main/java/com/android/xsdc/CodeWriter.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/FileSystem.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/Main.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/XmlSchema.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/XsdConstants.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/XsdHandler.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/XsdParserException.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/CppCodeGenerator.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/CppCodeGeneratorException.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/CppComplexType.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/CppSimpleType.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/CppType.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/cpp/Utils.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/JavaCodeGenerator.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/JavaCodeGeneratorException.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/JavaComplexType.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/JavaSimpleType.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/JavaType.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/java/Utils.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/Nullability.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdAll.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdAttribute.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdAttributeGroup.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdChoice.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdComplexContent.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdComplexType.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdElement.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdEnumRestriction.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdEnumeration.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdGeneralExtension.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdGeneralRestriction.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdGroup.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdList.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdRestriction.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdSimpleContent.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdSimpleType.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdTag.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdType.java",
+    "system/tools/xsdc/src/main/java/com/android/xsdc/tag/XsdUnion.java"
+  ],
+  "native_dependencies": {
+    "files": 1088,
+    "tree_sha256": "df207d6f5b0b195170ab8755de476a30524c819e5de8bf9d277836a1eccb9583"
+  },
+  "repositories": {
+    "bionic": {
+      "commit": "ff9fe01e7e1e81febaf32b15fa561aec480a112c",
+      "url": "https://github.com/LineageOS/android_bionic"
+    },
+    "build/soong": {
+      "commit": "9aa045a2aef10b8089e32e847fed26d9aa3d61be",
+      "url": "https://github.com/LineageOS/android_build_soong"
+    },
+    "device/qcom/sepolicy": {
+      "commit": "d903f8e1e0c47ef5a9df528ee98203cac6de6b43",
+      "url": "https://github.com/LineageOS/android_device_qcom_sepolicy"
+    },
+    "external/fmtlib": {
+      "commit": "d50695f04854e474766da7d713bf8242f4ceb4f8",
+      "url": "https://android.googlesource.com/platform/external/fmtlib"
+    },
+    "external/libxml2": {
+      "commit": "70aef28f676300c9c49c11a6922bb6a8d7701383",
+      "url": "https://android.googlesource.com/platform/external/libxml2"
+    },
+    "frameworks/av": {
+      "commit": "132526da922d3a8c0163f8b840ce00006bb149d3",
+      "url": "https://github.com/LineageOS/android_frameworks_av"
+    },
+    "frameworks/base": {
+      "commit": "9267ac4a5fd7a2480466c486f956b5c1698b147d",
+      "url": "https://github.com/LineageOS/android_frameworks_base"
+    },
+    "frameworks/native": {
+      "commit": "ac70bee677d41be737bfffb380a2a5b6e290324f",
+      "url": "https://github.com/LineageOS/android_frameworks_native"
+    },
+    "hardware/interfaces": {
+      "commit": "82c9b52a80f1a7bd9cd6797d52d586334bfa6a0d",
+      "url": "https://github.com/LineageOS/android_hardware_interfaces"
+    },
+    "hardware/libhardware": {
+      "commit": "0c3e9e0fe76d30d32282c7e8fcdbddc393dc297b",
+      "url": "https://github.com/LineageOS/android_hardware_libhardware"
+    },
+    "prebuilts/clang/host/linux-x86": {
+      "commit": "9916fb51ccb914d62d35ad9a7b9b21d2ef046928",
+      "url": "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86"
+    },
+    "prebuilts/jdk/jdk21": {
+      "commit": "ef5bcc92586b839ae3dbacc154127092fa4002ec",
+      "url": "https://android.googlesource.com/platform/prebuilts/jdk/jdk21"
+    },
+    "prebuilts/sdk": {
+      "commit": "8c36435476cbaea0a4170a327e55dd4775cd60b9",
+      "url": "https://android.googlesource.com/platform/prebuilts/sdk"
+    },
+    "system/core": {
+      "commit": "eb2de7321317226bbc1951382b3171fa59bb4d1d",
+      "url": "https://github.com/LineageOS/android_system_core"
+    },
+    "system/hardware/interfaces": {
+      "commit": "8266ce79ba801eb1cb71f123651ab083ad1c1044",
+      "url": "https://android.googlesource.com/platform/system/hardware/interfaces"
+    },
+    "system/libbase": {
+      "commit": "bdf0f4db82fae78492c92a55d473aacc4e963e79",
+      "url": "https://android.googlesource.com/platform/system/libbase"
+    },
+    "system/libvintf": {
+      "commit": "69c456ea4aa2f503a2904cfbc11f279a3b2efb09",
+      "url": "https://android.googlesource.com/platform/system/libvintf"
+    },
+    "system/logging": {
+      "commit": "e63321648d4f2cb7c437bd615366e8f8765ad2bc",
+      "url": "https://github.com/LineageOS/android_system_logging"
+    },
+    "system/media": {
+      "commit": "d00e4bb7148a13b1fc66c34f8161a3622b1905d2",
+      "url": "https://github.com/LineageOS/android_system_media"
+    },
+    "system/sepolicy": {
+      "commit": "885cc500f6078a766d1f6def5ce4c06c55841773",
+      "url": "https://github.com/LineageOS/android_system_sepolicy"
+    },
+    "system/tools/xsdc": {
+      "commit": "ef55c63066afcba5fd8781c2b056ccbe4c6ce687",
+      "url": "https://android.googlesource.com/platform/system/tools/xsdc"
+    },
+    "vendor/qcom/opensource/commonsys-intf/audio": {
+      "commit": "7d983f8254cb84c0460e2460bd4fca1cc10a0899",
+      "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_audio-commonsys-intf"
+    },
+    "vendor/qcom/opensource/commonsys/audio": {
+      "commit": "af06e9427170c7cf089a2f8306dec026d20aba0c",
+      "url": "https://github.com/LineageOS/android_vendor_qcom_opensource_audio"
+    }
+  },
+  "schema": "ple110.hw.lineage.v1"
+}

@@ -1,0 +1,1051 @@
+{
+  "native": {
+    "adapter": {
+      "compiler_inputs": {
+        "files": 967,
+        "tree_sha256": "cff31c4a5e9f1bcc0bab169e1a460f72a448f6b2dcf0c81237a670fbb984895a"
+      },
+      "example": {
+        "a2dp": 0,
+        "le": 0,
+        "pairs": 8,
+        "returned": 0,
+        "roundtrips": 0,
+        "scopes": 2
+      },
+      "ndk_sources": 3,
+      "qti": {
+        "a2dp": 0,
+        "le": 0,
+        "pairs": 8,
+        "returned": 8,
+        "roundtrips": 2,
+        "scopes": 2
+      },
+      "service_context": "u:object_r:vendor_audioserver_service:s0",
+      "va_contexts_match": true
+    },
+    "aidl_sources": 85,
+    "compiler_inputs": {
+      "files": 1088,
+      "tree_sha256": "df207d6f5b0b195170ab8755de476a30524c819e5de8bf9d277836a1eccb9583"
+    },
+    "policies": {
+      "generic": {
+        "attached_in": 4,
+        "attached_out": 4,
+        "converted": 1,
+        "convertible_groups": 14,
+        "curves": 70,
+        "default": "speaker",
+        "devices": 22,
+        "engine_groups": 14,
+        "legacy_groups": 14,
+        "legacy_known": 70,
+        "legacy_unknown": 0,
+        "mixes": 19,
+        "modules": "primary,a2dp,usb,r_submix",
+        "points": 250,
+        "refs": 15,
+        "routes": 22,
+        "status": 0,
+        "used_xml": 1,
+        "x_devices": 22,
+        "x_mixes": 19,
+        "x_modules": 4,
+        "x_routes": 22,
+        "x_unknown": 0,
+        "xsd_aidl": "profile_name",
+        "xsd_seven": "ok",
+        "xsd_seven_one": "ok",
+        "xsdc": 1
+      },
+      "odm": {
+        "attached_in": 1,
+        "attached_out": 0,
+        "converted": 0,
+        "convertible_groups": 0,
+        "curves": 98,
+        "default": "none",
+        "devices": 14,
+        "engine_groups": 14,
+        "legacy_groups": 14,
+        "legacy_known": 70,
+        "legacy_unknown": 28,
+        "mixes": 12,
+        "modules": "bluetooth_qti,usb,binaural_record,virtual,r_submix",
+        "points": 784,
+        "refs": 18,
+        "routes": 14,
+        "status": 0,
+        "used_xml": 1,
+        "x_devices": 14,
+        "x_mixes": 12,
+        "x_modules": 5,
+        "x_routes": 14,
+        "x_unknown": 28,
+        "xsd_aidl": "category,profile_name",
+        "xsd_seven": "category,mix_flags",
+        "xsd_seven_one": "category",
+        "xsdc": 1
+      },
+      "tuna": {
+        "attached_in": 2,
+        "attached_out": 1,
+        "converted": 1,
+        "convertible_groups": 14,
+        "curves": 70,
+        "default": "stub",
+        "devices": 12,
+        "engine_groups": 14,
+        "legacy_groups": 14,
+        "legacy_known": 70,
+        "legacy_unknown": 0,
+        "mixes": 12,
+        "modules": "usb,virtual,r_submix,bluetooth_qti,stub",
+        "points": 250,
+        "refs": 15,
+        "routes": 12,
+        "status": 0,
+        "used_xml": 1,
+        "x_devices": 12,
+        "x_mixes": 12,
+        "x_modules": 5,
+        "x_routes": 12,
+        "x_unknown": 0,
+        "xsd_aidl": "profile_name",
+        "xsd_seven": "ok",
+        "xsd_seven_one": "ok",
+        "xsdc": 1
+      },
+      "tuna_qssi": {
+        "attached_in": 2,
+        "attached_out": 1,
+        "converted": 1,
+        "convertible_groups": 14,
+        "curves": 70,
+        "default": "stub",
+        "devices": 12,
+        "engine_groups": 14,
+        "legacy_groups": 14,
+        "legacy_known": 70,
+        "legacy_unknown": 0,
+        "mixes": 12,
+        "modules": "usb,virtual,r_submix,bluetooth_qti,stub",
+        "points": 250,
+        "refs": 15,
+        "routes": 12,
+        "status": 0,
+        "used_xml": 1,
+        "x_devices": 12,
+        "x_mixes": 12,
+        "x_modules": 5,
+        "x_routes": 12,
+        "x_unknown": 0,
+        "xsd_aidl": "profile_name",
+        "xsd_seven": "ok",
+        "xsd_seven_one": "ok",
+        "xsdc": 1
+      }
+    },
+    "projection": {
+      "odm": {
+        "all": {
+          "attached_in": 4,
+          "attached_out": 3,
+          "default": "speaker",
+          "devices": 32,
+          "mixes": 20,
+          "modules": "primary",
+          "parcel": 1,
+          "posted_ports": 52,
+          "posted_profiles": 77,
+          "posted_routes": 29,
+          "rejected": 0,
+          "routes": 29,
+          "used_aidl": 1
+        },
+        "core": {
+          "attached_in": 2,
+          "attached_out": 2,
+          "default": "speaker",
+          "devices": 4,
+          "mixes": 2,
+          "modules": "primary",
+          "parcel": 1,
+          "posted_ports": 6,
+          "posted_profiles": 10,
+          "posted_routes": 3,
+          "rejected": 0,
+          "routes": 3,
+          "used_aidl": 1
+        },
+        "nodefault": {
+          "attached_in": 2,
+          "attached_out": 2,
+          "default": "none",
+          "devices": 4,
+          "mixes": 2,
+          "modules": "primary",
+          "parcel": 1,
+          "posted_ports": 6,
+          "posted_profiles": 10,
+          "posted_routes": 3,
+          "rejected": 0,
+          "routes": 3,
+          "used_aidl": 1
+        }
+      },
+      "vendor": {
+        "all": {
+          "attached_in": 5,
+          "attached_out": 4,
+          "default": "speaker",
+          "devices": 34,
+          "mixes": 21,
+          "modules": "primary",
+          "parcel": 1,
+          "posted_ports": 55,
+          "posted_profiles": 85,
+          "posted_routes": 30,
+          "rejected": 0,
+          "routes": 30,
+          "used_aidl": 1
+        },
+        "core": {
+          "attached_in": 2,
+          "attached_out": 2,
+          "default": "speaker",
+          "devices": 4,
+          "mixes": 2,
+          "modules": "primary",
+          "parcel": 1,
+          "posted_ports": 6,
+          "posted_profiles": 10,
+          "posted_routes": 3,
+          "rejected": 0,
+          "routes": 3,
+          "used_aidl": 1
+        },
+        "nodefault": {
+          "attached_in": 2,
+          "attached_out": 2,
+          "default": "none",
+          "devices": 4,
+          "mixes": 2,
+          "modules": "primary",
+          "parcel": 1,
+          "posted_ports": 6,
+          "posted_profiles": 10,
+          "posted_routes": 3,
+          "rejected": 0,
+          "routes": 3,
+          "used_aidl": 1
+        }
+      }
+    },
+    "sdk_files": 107,
+    "selection": [
+      {
+        "bluetooth_variants": 32,
+        "effects": "/odm/etc/audio_effects_config.xml",
+        "policy": "/vendor/etc/audio_policy_configuration.xml",
+        "primary": "-",
+        "sku": "",
+        "va_aosp": false
+      },
+      {
+        "bluetooth_variants": 32,
+        "effects": "/odm/etc/audio_effects_config.xml",
+        "policy": "/vendor/etc/audio/sku_tuna/audio_policy_configuration.xml",
+        "primary": "-",
+        "sku": "tuna",
+        "va_aosp": false
+      },
+      {
+        "bluetooth_variants": 32,
+        "effects": "/odm/etc/audio_effects_config.xml",
+        "policy": "/vendor/etc/audio_policy_configuration.xml",
+        "primary": "/vendor/etc/audio/audio_module_config_primary.xml",
+        "sku": "",
+        "va_aosp": true
+      },
+      {
+        "bluetooth_variants": 32,
+        "effects": "/odm/etc/audio_effects_config.xml",
+        "policy": "/vendor/etc/audio/sku_tuna_qssi/audio_policy_configuration.xml",
+        "primary": "/vendor/etc/audio/audio_module_config_primary.xml",
+        "sku": "tuna",
+        "va_aosp": true
+      }
+    ],
+    "source_files_pinned": 197,
+    "xsdc_sources": 39
+  },
+  "schema": "ple110.hardware.v1",
+  "stock": {
+    "audio": {
+      "effects": {
+        "odm": {
+          "direct_effects": 10,
+          "files_by_partition": {
+            "odm": 3,
+            "vendor": 10
+          },
+          "libraries": 14,
+          "proxies": 6,
+          "unresolved": [
+            {
+              "name": "libasphere.so",
+              "referenced": true
+            }
+          ]
+        },
+        "tuna": {
+          "direct_effects": 12,
+          "files_by_partition": {
+            "vendor": 11
+          },
+          "libraries": 11,
+          "proxies": 8,
+          "unresolved": []
+        }
+      },
+      "microphone_characteristics": 2,
+      "oplus_features_count": 19,
+      "pal": {
+        "odm": {
+          "config_params": {
+            "fan_support": "true",
+            "oplus_4ch_aec_enable": "true",
+            "oplus_check_speaker": "true",
+            "speaker_auto_calibration": "true",
+            "speaker_swap_channel_support": "true"
+          },
+          "controls": 511,
+          "mixer_paths": 225,
+          "none_placeholder": true,
+          "pal_links_to_mixer": 55,
+          "pal_snd_names_excluding_none": 55,
+          "path_refs": 159,
+          "rotation_entries": 5,
+          "speaker_protection_enabled": "1"
+        },
+        "odm_names_missing_in_mtp": {
+          "tuna7_mtp": 17,
+          "tuna_mtp": 17
+        },
+        "tuna7_mtp": {
+          "config_params": {
+            "fan_support": null,
+            "oplus_4ch_aec_enable": null,
+            "oplus_check_speaker": null,
+            "speaker_auto_calibration": null,
+            "speaker_swap_channel_support": null
+          },
+          "controls": 528,
+          "mixer_paths": 193,
+          "none_placeholder": true,
+          "pal_links_to_mixer": 41,
+          "pal_snd_names_excluding_none": 41,
+          "path_refs": 124,
+          "rotation_entries": 0,
+          "speaker_protection_enabled": "1"
+        },
+        "tuna_mtp": {
+          "config_params": {
+            "fan_support": null,
+            "oplus_4ch_aec_enable": null,
+            "oplus_check_speaker": null,
+            "speaker_auto_calibration": null,
+            "speaker_swap_channel_support": null
+          },
+          "controls": 551,
+          "mixer_paths": 196,
+          "none_placeholder": true,
+          "pal_links_to_mixer": 41,
+          "pal_snd_names_excluding_none": 41,
+          "path_refs": 126,
+          "rotation_entries": 0,
+          "speaker_protection_enabled": "1"
+        }
+      },
+      "parameter_file_version": "Knight-H_20250718_V18",
+      "primary": {
+        "odm": {
+          "attached_in": 4,
+          "attached_out": 3,
+          "default": "speaker",
+          "devices": 32,
+          "examples": {
+            "deep_buffer_out": [
+              {
+                "channels": [
+                  "LAYOUT_STEREO"
+                ],
+                "pcm": "INT_24_BIT",
+                "rate_hz": [
+                  48000
+                ]
+              }
+            ],
+            "earpiece": [
+              {
+                "channels": [
+                  "LAYOUT_MONO"
+                ],
+                "pcm": "INT_16_BIT",
+                "rate_hz": [
+                  48000
+                ]
+              }
+            ],
+            "low_latency_out": [
+              {
+                "channels": [
+                  "LAYOUT_STEREO"
+                ],
+                "pcm": "INT_24_BIT",
+                "rate_hz": [
+                  48000
+                ]
+              }
+            ],
+            "primary_in": [
+              {
+                "channels": [
+                  "LAYOUT_MONO",
+                  "LAYOUT_STEREO",
+                  "LAYOUT_FRONT_BACK"
+                ],
+                "pcm": "INT_16_BIT",
+                "rate_hz": [
+                  8000,
+                  11025,
+                  12000,
+                  16000,
+                  22050,
+                  24000,
+                  32000,
+                  44100,
+                  48000
+                ]
+              }
+            ],
+            "record_4ch_aec": [
+              {
+                "channels": [
+                  "LAYOUT_2POINT0POINT2"
+                ],
+                "pcm": "INT_16_BIT",
+                "rate_hz": [
+                  16000
+                ]
+              }
+            ],
+            "spatializer": [
+              {
+                "channels": [
+                  "LAYOUT_STEREO"
+                ],
+                "pcm": "INT_24_BIT",
+                "rate_hz": [
+                  48000
+                ]
+              }
+            ],
+            "speaker": [
+              {
+                "channels": [
+                  "LAYOUT_STEREO"
+                ],
+                "pcm": "INT_16_BIT",
+                "rate_hz": [
+                  48000
+                ]
+              }
+            ]
+          },
+          "links": 208,
+          "mixes": 20,
+          "primary_pcm_equals_speaker": false,
+          "profiles": 77,
+          "routes": 29,
+          "unused_ports": 0
+        },
+        "vendor": {
+          "attached_in": 5,
+          "attached_out": 4,
+          "default": "speaker",
+          "devices": 34,
+          "examples": {
+            "deep_buffer_out": [
+              {
+                "channels": [
+                  "LAYOUT_STEREO"
+                ],
+                "pcm": "INT_16_BIT",
+                "rate_hz": [
+                  48000
+                ]
+              },
+              {
+                "channels": [
+                  "LAYOUT_STEREO"
+                ],
+                "pcm": "FIXED_Q_8_24",
+                "rate_hz": [
+                  48000
+                ]
+              },
+              {
+                "channels": [
+                  "LAYOUT_STEREO"
+                ],
+                "pcm": "INT_24_BIT",
+                "rate_hz": [
+                  48000
+                ]
+              },
+              {
+                "channels": [
+                  "LAYOUT_STEREO"
+                ],
+                "pcm": "INT_32_BIT",
+                "rate_hz": [
+                  48000
+                ]
+              }
+            ],
+            "earpiece": [
+              {
+                "channels": [
+                  "LAYOUT_MONO"
+                ],
+                "pcm": "INT_16_BIT",
+                "rate_hz": [
+                  48000
+                ]
+              }
+            ],
+            "low_latency_out": [
+              {
+                "channels": [
+                  "LAYOUT_STEREO"
+                ],
+                "pcm": "INT_16_BIT",
+                "rate_hz": [
+                  48000
+                ]
+              }
+            ],
+            "primary_in": [
+              {
+                "channels": [
+                  "LAYOUT_MONO",
+                  "LAYOUT_STEREO",
+                  "LAYOUT_FRONT_BACK"
+                ],
+                "pcm": "INT_16_BIT",
+                "rate_hz": [
+                  8000,
+                  11025,
+                  12000,
+                  16000,
+                  22050,
+                  24000,
+                  32000,
+                  44100,
+                  48000
+                ]
+              }
+            ],
+            "speaker": [
+              {
+                "channels": [
+                  "LAYOUT_STEREO"
+                ],
+                "pcm": "INT_16_BIT",
+                "rate_hz": [
+                  48000
+                ]
+              }
+            ]
+          },
+          "links": 236,
+          "mixes": 21,
+          "primary_pcm_equals_speaker": true,
+          "profiles": 85,
+          "routes": 30,
+          "unused_ports": 0
+        }
+      },
+      "primary_only": {
+        "odm": {
+          "devices": [],
+          "mixes": [
+            "record_4ch_aec",
+            "spatializer"
+          ]
+        },
+        "vendor": {
+          "devices": [
+            "fm_out",
+            "fm_tuner_mic"
+          ],
+          "mixes": [
+            "compress_in",
+            "haptics_out",
+            "spatial_out"
+          ]
+        }
+      },
+      "selected_my_product_props": {
+        "ro.audio.spatializer_type": "oplus",
+        "ro.oplus.audio.4ch.aec.record": "true",
+        "ro.oplus.audio.aidl_volume": "true",
+        "ro.oplus.audio.effect.type": "audiox_merge",
+        "ro.oplus.audio.odm.para": "KnightH_20250403_V07",
+        "ro.oplus.audio.thermal_control": "1"
+      },
+      "settings": {
+        "adapter_context": "u:object_r:audioserver_service:s0",
+        "adapter_files": {
+          "system_ext/bin/qtiaudiohalvendorextn": false,
+          "system_ext/etc/init/qtiaudiohalvendorextn.rc": false,
+          "system_ext/lib64/libaudiohalvendorextn.so": true,
+          "system_ext/lib64/qti-audio-types-aidl-V1-ndk.so": true
+        },
+        "declarations": {
+          "my_product/build.prop": {
+            "ro.oplus.audio.odm.para": [
+              "KnightH_20250403_V07"
+            ]
+          },
+          "odm/build.prop": {
+            "ro.audio.monitorRotation": [
+              "1"
+            ],
+            "ro.oplus.audio.odm.para": [
+              "KnightH_20260528_V19"
+            ],
+            "ro.vendor.qti.va_odm.support": [
+              "1"
+            ]
+          },
+          "system/build.prop": {
+            "ro.vendor.qti.va_aosp.support": [
+              "1",
+              "1"
+            ]
+          },
+          "system_ext/etc/build.prop": {
+            "ro.audio.ihaladaptervendorextension_enabled": [
+              "true"
+            ],
+            "ro.bluetooth.leaudio_offload.supported": [
+              "true"
+            ]
+          },
+          "vendor/build.prop": {
+            "ro.bluetooth.a2dp_offload.supported": [
+              "true"
+            ]
+          }
+        },
+        "parser_references_in_audioserver_rc": 4,
+        "va_contexts": {
+          "ro.vendor.qti.va_aosp.support": "u:object_r:vendor_exported_system_prop:s0 exact bool",
+          "ro.vendor.qti.va_odm.support": "u:object_r:vendor_exported_odm_prop:s0 exact bool"
+        }
+      },
+      "tuna_and_qssi_identical": true,
+      "vendor_feature_xml": [
+        "android.hardware.audio.low_latency",
+        "android.hardware.audio.pro"
+      ],
+      "vendor_sets_sku_from_soc_name": true,
+      "xml": {
+        "generic": {
+          "file": "vendor/etc/audio_policy_configuration.xml",
+          "graph": {
+            "devices": 22,
+            "links": 83,
+            "mixes": 19,
+            "routes": 22,
+            "unused_ports": 0
+          },
+          "has_primary": true,
+          "includes": 3,
+          "modules": [
+            "primary",
+            "a2dp",
+            "usb",
+            "r_submix"
+          ],
+          "volume": {
+            "categories": 5,
+            "curves": 70,
+            "outside_standard": {},
+            "refs": 15,
+            "resolved_points": 250,
+            "streams": 14
+          }
+        },
+        "odm": {
+          "file": "odm/etc/audio/audio_policy_configuration.xml",
+          "graph": {
+            "devices": 14,
+            "links": 14,
+            "mixes": 12,
+            "routes": 14,
+            "unused_ports": 0
+          },
+          "has_primary": false,
+          "includes": 4,
+          "modules": [
+            "bluetooth_qti",
+            "usb",
+            "binaural_record",
+            "virtual",
+            "r_submix"
+          ],
+          "volume": {
+            "categories": 7,
+            "curves": 98,
+            "outside_standard": {
+              "DEVICE_CATEGORY_A2DP": 14,
+              "DEVICE_CATEGORY_USB_HEADSET": 14
+            },
+            "refs": 18,
+            "resolved_points": 784,
+            "streams": 14
+          }
+        },
+        "tuna": {
+          "file": "vendor/etc/audio/sku_tuna/audio_policy_configuration.xml",
+          "graph": {
+            "devices": 12,
+            "links": 12,
+            "mixes": 12,
+            "routes": 12,
+            "unused_ports": 0
+          },
+          "has_primary": false,
+          "includes": 6,
+          "modules": [
+            "usb",
+            "virtual",
+            "r_submix",
+            "bluetooth_qti",
+            "stub"
+          ],
+          "volume": {
+            "categories": 5,
+            "curves": 70,
+            "outside_standard": {},
+            "refs": 15,
+            "resolved_points": 250,
+            "streams": 14
+          }
+        },
+        "tuna_qssi": {
+          "file": "vendor/etc/audio/sku_tuna_qssi/audio_policy_configuration.xml",
+          "graph": {
+            "devices": 12,
+            "links": 12,
+            "mixes": 12,
+            "routes": 12,
+            "unused_ports": 0
+          },
+          "has_primary": false,
+          "includes": 6,
+          "modules": [
+            "usb",
+            "virtual",
+            "r_submix",
+            "bluetooth_qti",
+            "stub"
+          ],
+          "volume": {
+            "categories": 5,
+            "curves": 70,
+            "outside_standard": {},
+            "refs": 15,
+            "resolved_points": 250,
+            "streams": 14
+          }
+        }
+      }
+    },
+    "build": "PLE110_16.0.10.600(CN01)",
+    "cooling": {
+      "config_version": "20250912",
+      "explicit_cil_readers": [
+        "factory",
+        "hal_oplus_misc_aidl_default",
+        "system_app_202404"
+      ],
+      "misc_declared": true,
+      "misc_fan_node_phases": {
+        "check_period": "boot",
+        "device_id": "post-fs-data",
+        "level": "boot",
+        "rpm": "boot",
+        "rpm_table": "post-fs-data",
+        "speed": "boot",
+        "state": "boot"
+      },
+      "mode_count": 16,
+      "node_counts": {
+        "boot": 5,
+        "post-fs-data": 2
+      },
+      "qti_disabled": 2,
+      "qti_mentions_led_fan": false,
+      "qti_oneshot": 2,
+      "qti_services": 2,
+      "selected_levels": {
+        "FullSpeed": [
+          5
+        ],
+        "NoiseReduction": [
+          0
+        ],
+        "NoiseReductionInGame": [
+          5
+        ],
+        "RiderModeWithHBM": [
+          6
+        ]
+      },
+      "sysfs_context_entries": 2
+    },
+    "file_markers": {
+      "odm/etc/acdbdata/acdb_cal.acdb": true,
+      "system_ext/lib64/libaudiohalvendorextn.so": true,
+      "system_ext/lib64/libgameaudioeffects.so": true,
+      "system_ext/lib64/qti-audio-types-aidl-V1-ndk.so": true,
+      "vendor/bin/fan_service": true,
+      "vendor/lib64/libagm.so": true,
+      "vendor/lib64/libar-pal.so": true
+    },
+    "hal": {
+      "declarations": {
+        "android.hardware.audio.core.IConfig/default": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": 2
+        },
+        "android.hardware.audio.core.IModule/binaural_record": {
+          "format": "aidl",
+          "partition": "odm",
+          "version": 2
+        },
+        "android.hardware.audio.core.IModule/bluetooth": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": 2
+        },
+        "android.hardware.audio.core.IModule/default": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": 2
+        },
+        "android.hardware.audio.core.IModule/r_submix": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": 2
+        },
+        "android.hardware.audio.core.IModule/usb": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": 2
+        },
+        "android.hardware.audio.core.IModule/virtual": {
+          "format": "aidl",
+          "partition": "odm",
+          "version": 2
+        },
+        "android.hardware.audio.effect.IFactory/default": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": 2
+        },
+        "android.hardware.bluetooth.audio.IBluetoothAudioProviderFactory/default": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": 4
+        },
+        "android.hardware.light.ILights/default": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": 2
+        },
+        "android.hardware.thermal.IThermal/default": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": 2
+        },
+        "vendor.oplus.hardware.binaural_record.IBinauralRecordProviderFactory/default": {
+          "format": "aidl",
+          "partition": "odm",
+          "version": 1
+        },
+        "vendor.oplus.hardware.misc.IOplusMisc/default": {
+          "format": "aidl",
+          "partition": "odm",
+          "version": 1
+        },
+        "vendor.oplus.hardware.virtual_device.audio.IStatusProvider/default": {
+          "format": "aidl",
+          "partition": "odm",
+          "version": 1
+        },
+        "vendor.qti.hardware.ListenSoundModelAidl.IListenSoundModel/default": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": null
+        },
+        "vendor.qti.hardware.agm.IAGM/default": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": null
+        },
+        "vendor.qti.hardware.pal.IPAL/default": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": null
+        },
+        "vendor.qti.hardware.paleventnotifier.IPALEventNotifier/default": {
+          "format": "aidl",
+          "partition": "vendor",
+          "version": 2
+        }
+      },
+      "init": {
+        "thermal-engine": {
+          "class": "main",
+          "executable": "/vendor/bin/thermal-engine-v2",
+          "partition": "vendor"
+        },
+        "vendor.audio-hal-aidl": {
+          "class": "hal",
+          "executable": "/vendor/bin/hw/audiohalservice.qti",
+          "partition": "vendor"
+        },
+        "vendor.misc-aidl-1": {
+          "class": "hal",
+          "executable": "/odm/bin/hw/vendor-oplus-hardware-misc-V1-service",
+          "partition": "odm"
+        },
+        "vendor.thermal-hal": {
+          "class": "hal",
+          "executable": "/vendor/bin/hw/android.hardware.thermal-service.qti",
+          "partition": "vendor"
+        }
+      },
+      "sku_selection": {
+        "odm_main_files": {
+          "odm/etc": 0,
+          "odm/etc/vintf": 0
+        },
+        "soc_ids_for_tuna": [
+          655,
+          681,
+          694
+        ],
+        "source": "stock-qcv-soc-id",
+        "vendor_manifest": "vendor/etc/vintf/manifest_tuna.xml",
+        "vendor_sku": "tuna",
+        "vendor_target_level": "202404"
+      },
+      "standard_audio_instances": [
+        "binaural_record",
+        "bluetooth",
+        "default",
+        "r_submix",
+        "usb",
+        "virtual"
+      ]
+    },
+    "jar_declaration_partitions": {
+      "com.qualcomm.qti.audiosphere": [
+        "system_ext"
+      ],
+      "vendor.oplus.hardware.misc-V1": [
+        "system_ext",
+        "odm"
+      ]
+    },
+    "pinned_files": 73,
+    "public_manifest_metadata": {
+      "com.oplus.audio.effectcenter": {
+        "declared_audiox_service": true,
+        "partition": "my_product",
+        "related_names_in_manifest": [
+          "android.permission.MODIFY_AUDIO_SETTINGS",
+          "com.oplus.permission.ACCESS_DEVICE_LIGHTS"
+        ],
+        "system_shared_uid": true,
+        "version": "16.1.28",
+        "version_code": 16001028
+      },
+      "com.oplus.devicesettings": {
+        "fan_components": [
+          "FanTileService",
+          "FanAndBreathingLightActivity",
+          "FanSoundEffectActivity",
+          "FanRecoveryService",
+          "FanNotificationService",
+          "OplusFanInlineViewService"
+        ],
+        "partition": "my_product",
+        "related_names_in_manifest": [
+          "android.permission.SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE",
+          "com.oplus.devicesettings.permission.FAN_SETTINGS"
+        ],
+        "system_shared_uid": false,
+        "version": "16.500.010",
+        "version_code": 16500010
+      },
+      "com.oplus.exsystemservice": {
+        "optional_misc_v1": true,
+        "partition": "system_ext",
+        "related_names_in_manifest": [
+          "android.permission.DEVICE_POWER",
+          "android.permission.STATUS_BAR",
+          "android.permission.SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE"
+        ],
+        "selected_privapp_entries": [
+          "android.permission.STATUS_BAR",
+          "android.permission.SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE"
+        ],
+        "system_shared_uid": true,
+        "version": "1.4.5",
+        "version_code": 10049
+      }
+    },
+    "thermal": {
+      "control_sections": [
+        "globalPolicy",
+        "safetyTest",
+        "screenOff",
+        "specific",
+        "specificScene",
+        "scene",
+        "category",
+        "default",
+        "complexscene"
+      ],
+      "control_version": "2026052201",
+      "gear_entries": 1206,
+      "mentions_fan_in_three_odm_files": false,
+      "metrics_version": "2018101710",
+      "metrics_zone_index_literal": 84,
+      "odm_protection_profile_project": 24067,
+      "protection_version": "2020043017",
+      "vendor_engine_non_comment_lines": 0
+    }
+  }
+}

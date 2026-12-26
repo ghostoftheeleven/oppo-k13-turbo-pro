@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: BSD-3-Clause
+// Current resolution in microamps for channels 0 and 1 of PMXR2230.
+// Confirmed by the public SM8735 device tree revision e5fee0527780.
+// The other two channels and all current limits retain their source values.
+&pmxr2230_flash0 { qcom,ires-ua = <5000>; };
+&pmxr2230_flash1 { qcom,ires-ua = <5000>; };
+&pmxr2230_torch0 { qcom,ires-ua = <5000>; };
+&pmxr2230_torch1 { qcom,ires-ua = <5000>; };

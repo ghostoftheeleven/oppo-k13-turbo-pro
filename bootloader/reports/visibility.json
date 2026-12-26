@@ -1,0 +1,71 @@
+{
+  "analysis": "UI only, static",
+  "c58_policy": {
+    "actual_property_value_known": false,
+    "context": "u:object_r:system_prop:s0",
+    "oem_context": "u:object_r:oem_unlock_prop:s0",
+    "oem_denied_file_access": [
+      "getattr",
+      "open",
+      "read",
+      "map"
+    ],
+    "permitted_file_access": [
+      "getattr",
+      "open",
+      "read",
+      "map"
+    ],
+    "policy_sha256": "42d9cb9a5d018020ce66c41a6c90cd278beb8cd89de299ca920be0d6c1b051ba",
+    "query": "shell",
+    "separate_and_precompiled_agree": true
+  },
+  "device_tested": false,
+  "dexdump_sha256": "0944161e1e453ac40a16362ab42f4b1ee5e60eccf503cd87f4a6040c78247d02",
+  "format": "ple110-visibility-v1",
+  "oem_approval": null,
+  "samples": {
+    "a28": {
+      "settings_sha256": "32ed8a67ced700291859b4df6e701448c927e33dcbad28ca424726716e6ee70b",
+      "ui_sha256": {
+        "CustomizeFeatureUtils.isDisableOemUnlock": "adfcfcb01a8b3104e704a056a665a2448698325322e0c0500b3ec3b26ce4027d",
+        "DevelopmentSettingsDashboardFragment.buildPreferenceControllers": "b30e2522fa700521868844a68e2959b07248cd0f906fac7a5ad740af4537729e",
+        "DeviceInfoUtils.getFormattedSOTAVersion": "316a94e14f9ac7f211508a2077500c3d698dda827c7ac77bdddf3fcec7d2a104",
+        "DeviceVersionInfoFragment.buildPreferenceControllers": "b1a142228b1acfbc3fecdb43c6d8aee3cb8535fa238239c964db92e626fb6cde",
+        "OemUnlockPreferenceController.<init>": "53e6b99a4575603e0126787710be2e19f43b85dbf5b8e169a6247f853d82a542",
+        "OemUnlockPreferenceController.enableOemUnlockPreference": "0fce315319787d9ac592e46b1a04a25637146eb62befe0f5f52b28f6511c01e2",
+        "OemUnlockPreferenceController.isAvailable": "200b3327da0e325250ebec4bff89d669f0bf56f62d7021748000b37c80f4afae",
+        "OemUnlockPreferenceController.isOemUnlockAllowedByUserAndCarrier": "285d7ef49bc03e11a25233bb113d12a74f71018804e1bd43f669b635d2610b92",
+        "OplusOemUnlockPreferenceController.enableOemUnlockPreference": "fe1e24e85c8ce0639b2907cc04a16c998a02680f7294802e457b9cbf5502feff",
+        "OplusOemUnlockPreferenceController.isAvailable": "b4550c27f6e20893aa8f5b9232d33bf7a0700b706d5cfa8ca13344bf2dfefb36",
+        "OplusOemUnlockPreferenceController.showEnableOemUnlockPreference": "7715914865223778f2c4761cbfd42f00c637c6a1c85b7927d62a5a32cde6754e",
+        "SOTAVersionPreferenceController.<init>": "5b1cbd0f213352b5c2f2c3193d4b52fec66a9cad6598e28e1940ab49d1d63d6c",
+        "SOTAVersionPreferenceController.getAvailabilityStatus": "f281f195cf3d5090bbc0ed7f576bd08519976430edbbce61bbbd6407ec435a10",
+        "SOTAVersionPreferenceController.updateState": "f97ba0e147828a80eb4d26ee1a823fad2443dce6ad94bc47c213633928980837"
+      }
+    },
+    "c58": {
+      "settings_sha256": "6515f1e3d91b05fae329b1348d0690aed631175cdc87c078251e6dd1d67d427d",
+      "ui_sha256": {
+        "CustomizeFeatureUtils.isDisableOemUnlock": "adfcfcb01a8b3104e704a056a665a2448698325322e0c0500b3ec3b26ce4027d",
+        "DevelopmentSettingsDashboardFragment.buildPreferenceControllers": "9d83ae7597b6b8b3fc35515c24995acec60b9352b44a25399c141c60856b1a58",
+        "DeviceInfoUtils.getFormattedSOTAVersion": "316a94e14f9ac7f211508a2077500c3d698dda827c7ac77bdddf3fcec7d2a104",
+        "DeviceVersionInfoFragment.buildPreferenceControllers": "d678f53dc152774fb10be3078f1d33c41d21b60973d6a742755b17308d89d3e1",
+        "OemUnlockPreferenceController.<init>": "53e6b99a4575603e0126787710be2e19f43b85dbf5b8e169a6247f853d82a542",
+        "OemUnlockPreferenceController.enableOemUnlockPreference": "0fce315319787d9ac592e46b1a04a25637146eb62befe0f5f52b28f6511c01e2",
+        "OemUnlockPreferenceController.isAvailable": "200b3327da0e325250ebec4bff89d669f0bf56f62d7021748000b37c80f4afae",
+        "OemUnlockPreferenceController.isOemUnlockAllowedByUserAndCarrier": "285d7ef49bc03e11a25233bb113d12a74f71018804e1bd43f669b635d2610b92",
+        "OplusOemUnlockPreferenceController.enableOemUnlockPreference": "fe1e24e85c8ce0639b2907cc04a16c998a02680f7294802e457b9cbf5502feff",
+        "OplusOemUnlockPreferenceController.isAvailable": "b4550c27f6e20893aa8f5b9232d33bf7a0700b706d5cfa8ca13344bf2dfefb36",
+        "OplusOemUnlockPreferenceController.showEnableOemUnlockPreference": "7715914865223778f2c4761cbfd42f00c637c6a1c85b7927d62a5a32cde6754e",
+        "SOTAVersionPreferenceController.<init>": "cbd8614c32cfc83740b6790bd74096c9a8be67c743ea04293591bfbd226cb91d",
+        "SOTAVersionPreferenceController.getAvailabilityStatus": "f281f195cf3d5090bbc0ed7f576bd08519976430edbbce61bbbd6407ec435a10",
+        "SOTAVersionPreferenceController.updateState": "f97ba0e147828a80eb4d26ee1a823fad2443dce6ad94bc47c213633928980837"
+      }
+    }
+  },
+  "sota_property": "persist.sys.oplus.sota_ver_curr",
+  "sota_version": null,
+  "switch_enabled": null,
+  "switch_visible": null
+}

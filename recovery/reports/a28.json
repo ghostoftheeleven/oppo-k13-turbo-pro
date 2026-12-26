@@ -1,0 +1,53 @@
+{
+  "device_tested": false,
+  "images": {
+    "boot": {
+      "header": 4,
+      "kernel_size": 36452864,
+      "page_size": 4096,
+      "ramdisk_format": null,
+      "ramdisk_size": 0,
+      "signature_size": 0
+    },
+    "dtbo": {
+      "dtbo_count": 2,
+      "header": 0,
+      "page_size": 4096
+    },
+    "init_boot": {
+      "header": 4,
+      "kernel_size": 0,
+      "page_size": 4096,
+      "ramdisk_format": "lz4-legacy",
+      "ramdisk_size": 2723656,
+      "signature_size": 0
+    },
+    "recovery": {
+      "header": 4,
+      "kernel_size": 0,
+      "page_size": 4096,
+      "ramdisk_format": "lz4-legacy",
+      "ramdisk_size": 49698749,
+      "signature_size": 0
+    },
+    "vendor_boot": {
+      "bootconfig_size": 232,
+      "dtb_bytes": 6820631,
+      "dtb_count": 13,
+      "header": 4,
+      "page_size": 4096,
+      "ramdisk_format": "lz4-legacy",
+      "ramdisk_size": 17153938,
+      "ramdisk_type": "platform"
+    }
+  },
+  "matched_sha256": [
+    "boot",
+    "init_boot",
+    "vendor_boot",
+    "recovery",
+    "dtbo"
+  ],
+  "ota": "PLE110_11.A.28_0280_202509232209",
+  "signature_verification_performed": false
+}

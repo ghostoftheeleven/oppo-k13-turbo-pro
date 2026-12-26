@@ -1,0 +1,216 @@
+{
+  "bases": {
+    "oppo": [
+      "cc63dd097ae85111512148b55c31d5d429cb57f5",
+      "34f1edab4e3f8e0eaa2145d3ef09fa65fed3e36c"
+    ],
+    "realme": [
+      "f7b4b7bbea5fff74c53416b47fd7e6c2bf6ee273",
+      "693a25c3c53fb0101857309a319c84b241dd6803"
+    ],
+    "google": [
+      "c4127a25dcf3c8923daffa62632816f6acf0e135",
+      "f850cba53726565ac26288133debf5b3fee8b7ba"
+    ]
+  },
+  "conflicts": {
+    "kernel/Kconfig.preempt": 1,
+    "kernel/sched/sched.h": 1,
+    "kernel/fork.c": 1,
+    "kernel/sched/core.c": 8
+  },
+  "sources": {
+    "arch/arm64/configs/defconfig": {
+      "oppo_blob": "60af93c04b45a7397573af970c302826af850eda",
+      "realme_blob": "c2d5305359805c51e888afe5adba820c5344236b",
+      "ack_blob": "a4fc913d1e4943b01cfa23f315411772f0755848",
+      "merged_sha256": "e8c60532210157033cedcc9d9f81f420f6d1a63b4b6957099282b77daa733393"
+    },
+    "arch/arm64/configs/gki_defconfig": {
+      "oppo_blob": "0587a3186f57b8f294c43df7a55fa40f8874fde7",
+      "realme_blob": "6c1bb94f875d91cae528c3f2a7994835a983381f",
+      "ack_blob": "3a13197d578c762c33f982b1c1e6b5c946faa92d",
+      "merged_sha256": "7667775d4242c3c966edf2a377339866be4ebc04c1e320a6e5880e9e56f67ed8"
+    },
+    "drivers/gpu/drm/msm/msm_drv.c": {
+      "oppo_blob": "4bd028fa750065f1f7d20dc95fdcbd336be0985a",
+      "realme_blob": "5825ce9d6d7b523747873594959ae7694fc3b476",
+      "ack_blob": "4bd028fa750065f1f7d20dc95fdcbd336be0985a",
+      "merged_sha256": "a1269f60b95adbd71ee9fd3a4e83436a9ce125926e64b6bd639bb517c086d15b"
+    },
+    "include/asm-generic/vmlinux.lds.h": {
+      "oppo_blob": "cf3f8b9bf43f08e928ec3b80a91a275dff044035",
+      "realme_blob": "6c15659f874e8880cbef03edebfb8f5422c7c08f",
+      "ack_blob": "010ac18c05916ee4caeb90c68bf2bfe698a06357",
+      "merged_sha256": "e6f6bbfee62655199c7b51094c0e5685677678018cbb1eff30f6489f3694d7b8"
+    },
+    "include/linux/sched.h": {
+      "oppo_blob": "1299b4497d87990cf506c73f5e38889de87ac302",
+      "realme_blob": "dd6b1d58af0142d37e3a6826cecc4e316f12fd75",
+      "ack_blob": "568cf789c0fa9c4dfe0a4db90f0e17922d3ff848",
+      "merged_sha256": "838fe40ca7958da668d29a35cd9038d86aa6ce7b38c4c01267cc559293255127"
+    },
+    "include/linux/sched/hmbird.h": {
+      "oppo_blob": null,
+      "realme_blob": "a298ee6f64cca294b95ba53fe2ceecf423c78193",
+      "ack_blob": null,
+      "merged_sha256": "2573f411a73b07bfab3acf4a1981f41bc23d421e600edda8235a7504db7a3f22"
+    },
+    "include/linux/sched/hmbird_proc_val.h": {
+      "oppo_blob": null,
+      "realme_blob": "e59708b16ea3f6536c9f1934e83d3c20cf9b76bd",
+      "ack_blob": null,
+      "merged_sha256": "2e9ccffd152382a0fc1b1e7a124c97a162fa59bfa2b246e77fd0b0dcfed9bcbf"
+    },
+    "include/linux/sched/hmbird_version.h": {
+      "oppo_blob": null,
+      "realme_blob": "b2843881c26f2394f0c44e12b7827bb8e987cff8",
+      "ack_blob": null,
+      "merged_sha256": "ef32bbad31e880838760768e131814c5e469316e112c0e74dc10d63e4f8ad679"
+    },
+    "include/linux/sched/task.h": {
+      "oppo_blob": "a23af225c8983903b103e18c52520acb13e89407",
+      "realme_blob": "6a5f0c0d74bd4ea6f15b4c839e9e6b346b8cda7c",
+      "ack_blob": "46db42db96306676adcc9eff7173bd5999a85529",
+      "merged_sha256": "27a58832ffb39b75cea69d8cb3231f4fb187c2a59d653498ee8e51b2c95b94df"
+    },
+    "include/uapi/linux/sched.h": {
+      "oppo_blob": "3bac0a8ceab26ee78c37b425a76115aa21c20c06",
+      "realme_blob": "969716ab4320828b59e3d5e8d81ad025b4fe4d1f",
+      "ack_blob": "3bac0a8ceab26ee78c37b425a76115aa21c20c06",
+      "merged_sha256": "b0f036318ed60616b4428ee156045d83c62274b7040369cd291b8678b23f8626"
+    },
+    "kernel/Kconfig.preempt": {
+      "oppo_blob": "4ba4fd80581bb0fbd73d7855864bffacc0c6f1cb",
+      "realme_blob": "ca8de6eb1e168c673d07a1bc054a44167b6243ab",
+      "ack_blob": "c2f1fd95a8214759dcd2e62d416dfa4e73ca3daf",
+      "merged_sha256": "515b5479c4be574e5afdc1c3e0b6860cfed650c901d4319c3b0d9ae38e7b78b7"
+    },
+    "kernel/fork.c": {
+      "oppo_blob": "742aaaebd6d6b49d91587bd028faec6d3620666a",
+      "realme_blob": "7a91505b93781a0fbfa919d99a3b18a6ff2f3266",
+      "ack_blob": "fd3b4969be6f53ea0fe3c632da37c349c5a7d118",
+      "merged_sha256": "7d463e0d310bfc280cc371c67236f94cfdc5e6aa1ccf941bf8cfc36324cef988"
+    },
+    "kernel/sched/build_policy.c": {
+      "oppo_blob": "d9dc9ab3773f2b9935f26cdfbf890b84132d2d82",
+      "realme_blob": "c091539a0f609f22d34e53b3cef40117ba35e755",
+      "ack_blob": "d9dc9ab3773f2b9935f26cdfbf890b84132d2d82",
+      "merged_sha256": "f71282d2437ccce07fb1c9331e782cab7b17cb226277599cf08e2746ece37855"
+    },
+    "kernel/sched/core.c": {
+      "oppo_blob": "f7f13f49932c746ed6dd33cd27ae9d1d853bd45d",
+      "realme_blob": "b894417ce7dfad8e4e23318614e8e7d55560442d",
+      "ack_blob": "445dee03d70ab76e1ca05a6e72407ccd60da5c98",
+      "merged_sha256": "c6df33e88f2a0b3bf3b63aaa3c2ed840e4ac1bfd7275ac10db8a0b75c89997da"
+    },
+    "kernel/sched/debug.c": {
+      "oppo_blob": "2c1248e335730c29092cdd34d827d012cad8e87b",
+      "realme_blob": "e09904f4d6e574b6ed40dd11153d39783322a4f0",
+      "ack_blob": "2c1248e335730c29092cdd34d827d012cad8e87b",
+      "merged_sha256": "e8de850758d4457ad14148651d4296cd5136e39a9666b574425557a3086c3b28"
+    },
+    "kernel/sched/hmbird.h": {
+      "oppo_blob": null,
+      "realme_blob": "fa76c7f09977979a497f9703c290acb6be5a9c53",
+      "ack_blob": null,
+      "merged_sha256": "906e2a940eeda0b2e34dec1db20dc2ae7d7a46b1bfc1b46fd51ecd3f3fc3e14f"
+    },
+    "kernel/sched/hmbird/hmbird.c": {
+      "oppo_blob": null,
+      "realme_blob": "86f9fd092424257c95e82bc9124130c80e7f7ccf",
+      "ack_blob": null,
+      "merged_sha256": "a2c3942d844d7fb27c9dddb25ff8931ff7cd7c324f659984080de2b02714bfae"
+    },
+    "kernel/sched/hmbird/hmbird_misc.c": {
+      "oppo_blob": null,
+      "realme_blob": "895e8a29df33ce5c176cd1c9db4733d7ed97594a",
+      "ack_blob": null,
+      "merged_sha256": "d315542be376942fb1c769e677a584590ed1bd8f901e956d2edc1613eb06a848"
+    },
+    "kernel/sched/hmbird/hmbird_sched.h": {
+      "oppo_blob": null,
+      "realme_blob": "76acbe9685e49e0748832da10c77301e7d5471ea",
+      "ack_blob": null,
+      "merged_sha256": "a2f95df47a1463418f152b82ee80d159ecb2edc7bce9d5934f0bb62d5af0a7f1"
+    },
+    "kernel/sched/hmbird/hmbird_sched_proc.c": {
+      "oppo_blob": null,
+      "realme_blob": "295d45404608ecb305ac3fe3045eb2daab415c1c",
+      "ack_blob": null,
+      "merged_sha256": "c693be9037cfc2b17d82204dcb1b1849995b136facd05203bbe18146c3602092"
+    },
+    "kernel/sched/hmbird/hmbird_sched_proc.h": {
+      "oppo_blob": null,
+      "realme_blob": "e22bc75f1dd786ab68c592e1a49318a72d005306",
+      "ack_blob": null,
+      "merged_sha256": "93b75e53e878262c21b3e09804f3aa4c1bb802c7ca2b2352ca1153159ec4ab89"
+    },
+    "kernel/sched/hmbird/hmbird_shadow_tick.c": {
+      "oppo_blob": null,
+      "realme_blob": "2744cd42bbfdb69bd6e66af8fceafced130c4812",
+      "ack_blob": null,
+      "merged_sha256": "cfdf67ba83a0239c0324b605207caea07b5af68e249dce2042de5945f860f33a"
+    },
+    "kernel/sched/hmbird/hmbird_shadow_tick.h": {
+      "oppo_blob": null,
+      "realme_blob": "0c26fd984f0a029c269477c42a6bc701ee8b53e7",
+      "ack_blob": null,
+      "merged_sha256": "edf3f301baef228336152cefff5149e53ce1480574f25910907b78953f8f6db2"
+    },
+    "kernel/sched/hmbird/hmbird_trace.h": {
+      "oppo_blob": null,
+      "realme_blob": "8468b406f347e9e80d99faf22f6755ae8e7e7893",
+      "ack_blob": null,
+      "merged_sha256": "d74083782f4e7bd918fc39d31c230a86ceda1e46b7c2ebb2a7192dfbf3c5da9e"
+    },
+    "kernel/sched/hmbird/hmbird_util_track.c": {
+      "oppo_blob": null,
+      "realme_blob": "d520a84034018fabb98549423e6f244c3a6713a6",
+      "ack_blob": null,
+      "merged_sha256": "5d6cd1538ddee1e8bbf7c0f458e68e33b1db2cd93676d4bde21e610af09334e5"
+    },
+    "kernel/sched/hmbird/hmbird_util_track.h": {
+      "oppo_blob": null,
+      "realme_blob": "17b85df7f83b5c0ec73da690f315e32aa71337cb",
+      "ack_blob": null,
+      "merged_sha256": "220bc4cf515e511bd47e68744dadbc78c41b95b76521f9e7089e42c9c500c9a2"
+    },
+    "kernel/sched/hmbird/slim.h": {
+      "oppo_blob": null,
+      "realme_blob": "dffe6506658ef576036fb1ef75a006cbeb18bdcc",
+      "ack_blob": null,
+      "merged_sha256": "c694c30fbb0a0bcdecaa82a560b13848e533c571187596042543af5e6321bd36"
+    },
+    "kernel/sched/idle.c": {
+      "oppo_blob": "5007b25c5bc653a9ca0696af1f7136150cd6131e",
+      "realme_blob": "487255ac68321c2838631dbaf849b84a516c92b8",
+      "ack_blob": "5007b25c5bc653a9ca0696af1f7136150cd6131e",
+      "merged_sha256": "5952f4dc5afb4b66a89d24503576a7edf70da41ebd554b2d143c644d1d68b231"
+    },
+    "kernel/sched/sched.h": {
+      "oppo_blob": "a4bb8e7dd24742bce53a4ee83698a52580f12713",
+      "realme_blob": "a7e9caea1efe9060d2b3f894fbdc445aed587f7e",
+      "ack_blob": "0d6c0ea0731d776f05bc04b80fe0afbca80344cc",
+      "merged_sha256": "9caa60de267a5b6c74dc522773b15282bda1e5f42b8b67cf1fc876ca5bc30b1d"
+    },
+    "kernel/time/tick-sched.c": {
+      "oppo_blob": "254624e4bd431980ece3413a15f1b01ee444187a",
+      "realme_blob": "c13772ee823c32834b9d51b120a64b1e3a78344b",
+      "ack_blob": "254624e4bd431980ece3413a15f1b01ee444187a",
+      "merged_sha256": "aec4299854f42a91ca73515e858ba8feb94ec98be800fca99529503bdd71ff5d"
+    }
+  },
+  "ple110_cpufreq": {
+    "drivers/cpufreq/cpufreq.c": {
+      "oppo": "e8c98ab86084576db5626a153c8dfc3acedf87fa",
+      "ack": "d553a234bf32a1a055bf4d08ecc816607fa29cb2",
+      "merged_sha256": "4f7b6e5e544e69e220cd47be822ff578d8aa194ae67080c12481aaf0a2209c72"
+    },
+    "include/linux/cpufreq.h": {
+      "oppo": "3a2f906ed3ce8ee4493aeffe59daff8dac7cfb4e",
+      "ack": "3932cafbcdbd3b38a4f824b68f90f9222bc42672",
+      "merged_sha256": "c4dd8527f5118fde9d85fb48b420439cf476ec215fc28fc7e098cee83420a4c1"
+    }
+  }
+}

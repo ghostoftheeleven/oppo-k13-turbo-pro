@@ -1,0 +1,2244 @@
+{
+  "applied": {
+    "tuna": {
+      "aosp_libfdt": {
+        "fields": 24749,
+        "handles": 1895,
+        "labels": 1991,
+        "nodes": 4619
+      },
+      "aosp_libufdt": {
+        "fields": 24349,
+        "handles": 1895,
+        "labels": 1591,
+        "nodes": 4619
+      },
+      "checks": {
+        "memory": {
+          "alias": {
+            "bytes": 65536,
+            "nodes": [
+              "/reserved-memory/botloader_mem@0x81CE4000",
+              "/reserved-memory/uefi_log_region@81ce4000"
+            ],
+            "physical_start": "0x81ce4000"
+          },
+          "dram_is_placeholder": true,
+          "no_map_bytes": 491589632,
+          "references": {
+            "reserved-memory": 36,
+            "soc": 23
+          },
+          "requested_bytes": 434376704,
+          "requests": 12,
+          "static_entries": 47,
+          "unique_fixed_bytes": 721260544
+        },
+        "peripherals": {
+          "bluetooth_wlan": "WCN7750",
+          "fan": [
+            {
+              "duty_pct": [
+                20,
+                35,
+                50,
+                75,
+                85,
+                90
+              ],
+              "pulses": 2,
+              "variant": 0
+            },
+            {
+              "duty_pct": [
+                20,
+                50,
+                60,
+                70,
+                90,
+                100
+              ],
+              "pulses": 3,
+              "variant": 1
+            }
+          ],
+          "ipa": true,
+          "mmrm_test_status": "disable",
+          "panel_candidates": [
+            "dsi_panel_AA610_P_3_A0034_dsc_vid",
+            "dsi_panel_AA610_P_7_A0034_dsc_vid",
+            "dsi_panel_AC274_P_3_A0019_dsc_cmd_evb",
+            "dsi_panel_AC274_P_3_A0026_dsc_vid"
+          ],
+          "panel_fallback": "qcom,mdss_dsi_nt37801_wqhd_plus_cmd",
+          "pwm_period_ns": 40000,
+          "rgb_groups": 2,
+          "smem_mailbox": true
+        },
+        "power": {
+          "cpa_protocol_numbers": [
+            4,
+            80,
+            3,
+            80,
+            2,
+            33,
+            1,
+            18,
+            5,
+            18
+          ],
+          "led_step_ua": {
+            "flash": [
+              5000,
+              5000,
+              12500,
+              12500
+            ],
+            "torch": [
+              5000,
+              5000,
+              12500,
+              12500
+            ]
+          },
+          "named_regulators": 115,
+          "resolved_supplies": 218,
+          "target_disabled": [
+            {
+              "field": "reg-supply",
+              "from": "/soc/qcom,gdsc@3d68024",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@3d99080"
+            },
+            {
+              "field": "proxy-supply",
+              "from": "/soc/qcom,gdsc@3d99080",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@3d99080"
+            },
+            {
+              "field": "parent-supply",
+              "from": "/soc/qcom,gdsc@aaf808c",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@aaf8034"
+            },
+            {
+              "field": "proxy-supply",
+              "from": "/soc/qcom,gdsc@af09000",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@af09000"
+            },
+            {
+              "field": "depends-on-supply",
+              "from": "/soc/qcom,pmic_glink_log/qcom,pmic_glink_debug",
+              "source_status_enabled": true,
+              "to": "/soc/qcom,spmi@c432000"
+            }
+          ],
+          "voltage_pairs": 88
+        },
+        "thermal": {
+          "disabled_zones": 7,
+          "trips_including_disabled_zones": {
+            "critical": 16,
+            "hot": 54,
+            "passive": 189
+          },
+          "zones": 87
+        }
+      },
+      "non_symbol_mismatches": 0,
+      "references": {
+        "external_labels": 157,
+        "external_sites": 663,
+        "fragments": 163,
+        "local_sites": 394
+      },
+      "soc_id": 655
+    },
+    "tuna7": {
+      "aosp_libfdt": {
+        "fields": 24749,
+        "handles": 1895,
+        "labels": 1991,
+        "nodes": 4618
+      },
+      "aosp_libufdt": {
+        "fields": 24349,
+        "handles": 1895,
+        "labels": 1591,
+        "nodes": 4618
+      },
+      "checks": {
+        "memory": {
+          "alias": {
+            "bytes": 65536,
+            "nodes": [
+              "/reserved-memory/botloader_mem@0x81CE4000",
+              "/reserved-memory/uefi_log_region@81ce4000"
+            ],
+            "physical_start": "0x81ce4000"
+          },
+          "dram_is_placeholder": true,
+          "no_map_bytes": 491589632,
+          "references": {
+            "reserved-memory": 36,
+            "soc": 23
+          },
+          "requested_bytes": 434376704,
+          "requests": 12,
+          "static_entries": 47,
+          "unique_fixed_bytes": 721260544
+        },
+        "peripherals": {
+          "bluetooth_wlan": "WCN7750",
+          "fan": [
+            {
+              "duty_pct": [
+                20,
+                35,
+                50,
+                75,
+                85,
+                90
+              ],
+              "pulses": 2,
+              "variant": 0
+            },
+            {
+              "duty_pct": [
+                20,
+                50,
+                60,
+                70,
+                90,
+                100
+              ],
+              "pulses": 3,
+              "variant": 1
+            }
+          ],
+          "ipa": true,
+          "mmrm_test_status": "disable",
+          "panel_candidates": [
+            "dsi_panel_AA610_P_3_A0034_dsc_vid",
+            "dsi_panel_AA610_P_7_A0034_dsc_vid",
+            "dsi_panel_AC274_P_3_A0019_dsc_cmd_evb",
+            "dsi_panel_AC274_P_3_A0026_dsc_vid"
+          ],
+          "panel_fallback": "qcom,mdss_dsi_nt37801_wqhd_plus_cmd",
+          "pwm_period_ns": 40000,
+          "rgb_groups": 2,
+          "smem_mailbox": false
+        },
+        "power": {
+          "cpa_protocol_numbers": [
+            4,
+            80,
+            3,
+            80,
+            2,
+            33,
+            1,
+            18,
+            5,
+            18
+          ],
+          "led_step_ua": {
+            "flash": [
+              5000,
+              5000,
+              12500,
+              12500
+            ],
+            "torch": [
+              5000,
+              5000,
+              12500,
+              12500
+            ]
+          },
+          "named_regulators": 115,
+          "resolved_supplies": 218,
+          "target_disabled": [
+            {
+              "field": "reg-supply",
+              "from": "/soc/qcom,gdsc@3d68024",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@3d99080"
+            },
+            {
+              "field": "proxy-supply",
+              "from": "/soc/qcom,gdsc@3d99080",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@3d99080"
+            },
+            {
+              "field": "parent-supply",
+              "from": "/soc/qcom,gdsc@aaf808c",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@aaf8034"
+            },
+            {
+              "field": "proxy-supply",
+              "from": "/soc/qcom,gdsc@af09000",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@af09000"
+            },
+            {
+              "field": "depends-on-supply",
+              "from": "/soc/qcom,pmic_glink_log/qcom,pmic_glink_debug",
+              "source_status_enabled": true,
+              "to": "/soc/qcom,spmi@c432000"
+            }
+          ],
+          "voltage_pairs": 88
+        },
+        "thermal": {
+          "disabled_zones": 7,
+          "trips_including_disabled_zones": {
+            "critical": 16,
+            "hot": 54,
+            "passive": 189
+          },
+          "zones": 87
+        }
+      },
+      "non_symbol_mismatches": 0,
+      "references": {
+        "external_labels": 157,
+        "external_sites": 663,
+        "fragments": 163,
+        "local_sites": 394
+      },
+      "soc_id": 681
+    },
+    "tunap": {
+      "aosp_libfdt": {
+        "fields": 24637,
+        "handles": 1890,
+        "labels": 1986,
+        "nodes": 4608
+      },
+      "aosp_libufdt": {
+        "fields": 24237,
+        "handles": 1890,
+        "labels": 1586,
+        "nodes": 4608
+      },
+      "checks": {
+        "memory": {
+          "alias": {
+            "bytes": 65536,
+            "nodes": [
+              "/reserved-memory/botloader_mem@0x81CE4000",
+              "/reserved-memory/uefi_log_region@81ce4000"
+            ],
+            "physical_start": "0x81ce4000"
+          },
+          "dram_is_placeholder": true,
+          "no_map_bytes": 491589632,
+          "references": {
+            "reserved-memory": 36,
+            "soc": 23
+          },
+          "requested_bytes": 434376704,
+          "requests": 12,
+          "static_entries": 47,
+          "unique_fixed_bytes": 721260544
+        },
+        "peripherals": {
+          "bluetooth_wlan": "WCN7750",
+          "fan": [
+            {
+              "duty_pct": [
+                20,
+                35,
+                50,
+                75,
+                85,
+                90
+              ],
+              "pulses": 2,
+              "variant": 0
+            },
+            {
+              "duty_pct": [
+                20,
+                50,
+                60,
+                70,
+                90,
+                100
+              ],
+              "pulses": 3,
+              "variant": 1
+            }
+          ],
+          "ipa": false,
+          "mmrm_test_status": "disable",
+          "panel_candidates": [
+            "dsi_panel_AA610_P_3_A0034_dsc_vid",
+            "dsi_panel_AA610_P_7_A0034_dsc_vid",
+            "dsi_panel_AC274_P_3_A0019_dsc_cmd_evb",
+            "dsi_panel_AC274_P_3_A0026_dsc_vid"
+          ],
+          "panel_fallback": "qcom,mdss_dsi_nt37801_wqhd_plus_cmd",
+          "pwm_period_ns": 40000,
+          "rgb_groups": 2,
+          "smem_mailbox": false
+        },
+        "power": {
+          "cpa_protocol_numbers": [
+            4,
+            80,
+            3,
+            80,
+            2,
+            33,
+            1,
+            18,
+            5,
+            18
+          ],
+          "led_step_ua": {
+            "flash": [
+              5000,
+              5000,
+              12500,
+              12500
+            ],
+            "torch": [
+              5000,
+              5000,
+              12500,
+              12500
+            ]
+          },
+          "named_regulators": 115,
+          "resolved_supplies": 218,
+          "target_disabled": [
+            {
+              "field": "reg-supply",
+              "from": "/soc/qcom,gdsc@3d68024",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@3d99080"
+            },
+            {
+              "field": "proxy-supply",
+              "from": "/soc/qcom,gdsc@3d99080",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@3d99080"
+            },
+            {
+              "field": "parent-supply",
+              "from": "/soc/qcom,gdsc@aaf808c",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@aaf8034"
+            },
+            {
+              "field": "proxy-supply",
+              "from": "/soc/qcom,gdsc@af09000",
+              "source_status_enabled": false,
+              "to": "/soc/qcom,gdsc@af09000"
+            },
+            {
+              "field": "depends-on-supply",
+              "from": "/soc/qcom,pmic_glink_log/qcom,pmic_glink_debug",
+              "source_status_enabled": true,
+              "to": "/soc/qcom,spmi@c432000"
+            }
+          ],
+          "voltage_pairs": 88
+        },
+        "thermal": {
+          "disabled_zones": 7,
+          "trips_including_disabled_zones": {
+            "critical": 16,
+            "hot": 54,
+            "passive": 189
+          },
+          "zones": 87
+        }
+      },
+      "non_symbol_mismatches": 0,
+      "references": {
+        "external_labels": 157,
+        "external_sites": 663,
+        "fragments": 163,
+        "local_sites": 394
+      },
+      "soc_id": 694
+    }
+  },
+  "baseline_ufdt_sha256": {
+    "tuna-plain.dtb": "9fb022762b775e1ac9128d672c83e17f79a1d556c3ca3dbee29a2635154bc4aa",
+    "tuna7-plain.dtb": "05d987de3db7719f79df747142d6e9b8a30488fb198dc7987d1e5b3b7475791b",
+    "tunap-plain.dtb": "c02398f77ad7f51f31f2a1757257602039f701c21ec722e845bf910d6c8363fe"
+  },
+  "changes_from_unpatched": {
+    "actions": {
+      "add": 14,
+      "change": 41
+    },
+    "fields": [
+      {
+        "action": "add",
+        "node": "/soc/oplus,mms_gauge",
+        "property": "oplus,fcl_index"
+      },
+      {
+        "action": "add",
+        "node": "/soc/oplus,mms_gauge",
+        "property": "oplus,fcl_support"
+      },
+      {
+        "action": "add",
+        "node": "/soc/oplus,mms_gauge",
+        "property": "oplus,vb_offset"
+      },
+      {
+        "action": "add",
+        "node": "/soc/oplus,plc_charge",
+        "property": "oplus,plc_support_timeout"
+      },
+      {
+        "action": "add",
+        "node": "/soc/oplus,smart_charge",
+        "property": "oplus,smart_chg_soh_support"
+      },
+      {
+        "action": "add",
+        "node": "/soc/qcom,mdss_dsi_phy0@ae95500",
+        "property": "oplus,dsi-pll-ssc-disalbed"
+      },
+      {
+        "action": "add",
+        "node": "/soc/qcom,mdss_dsi_phy1@ae97500",
+        "property": "oplus,dsi-pll-ssc-disalbed"
+      },
+      {
+        "action": "add",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid",
+        "property": "oplus,color_vivid_status"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid",
+        "property": "oplus,panel-power-off-sequence"
+      },
+      {
+        "action": "add",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid",
+        "property": "oplus,ramless_aod_mode_cmd_switch_support"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid",
+        "property": "qcom,dsi-dfps-hfp-list"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid",
+        "property": "qcom,dsi-supported-dfps-list"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid",
+        "property": "qcom,mdss-pan-physical-width-dimension"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-fps-switch-144HZ-enter-120Hz-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-fps-switch-144HZ-enter-60Hz-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-fps-switch-144HZ-enter-90Hz-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-fps-switch-144Hz-enter-165Hz-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-fps-switch-165HZ-enter-120Hz-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-fps-switch-165HZ-enter-144Hz-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-fps-switch-165HZ-enter-60Hz-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-fps-switch-165HZ-enter-90Hz-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-fps-switch-enter-144Hz-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-fps-switch-enter-165Hz-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-lp1-command"
+      },
+      {
+        "action": "add",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-nolp-120hz-command"
+      },
+      {
+        "action": "add",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-nolp-144hz-command"
+      },
+      {
+        "action": "add",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-nolp-165hz-command"
+      },
+      {
+        "action": "add",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-nolp-60hz-command"
+      },
+      {
+        "action": "add",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-nolp-90hz-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-nolp-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-off-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-on-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-uir-loading-effect-1-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-uir-loading-effect-2-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-uir-loading-effect-3-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-uir-off-loading-effect-1-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-uir-off-loading-effect-2-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-uir-off-loading-effect-3-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-uir-on-loading-effect-1-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-uir-on-loading-effect-2-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-uir-on-loading-effect-3-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-vid-120hz-switch-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-vid-144hz-switch-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-vid-165hz-switch-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-vid-60hz-switch-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0",
+        "property": "qcom,mdss-dsi-vid-90hz-switch-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0/qcom,mdss-dsi-dfps-commands/fps@0",
+        "property": "qcom,mdss-dsi-fps-switch-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0/qcom,mdss-dsi-dfps-commands/fps@1",
+        "property": "qcom,mdss-dsi-fps-switch-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0/qcom,mdss-dsi-dfps-commands/fps@2",
+        "property": "qcom,mdss-dsi-fps-switch-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0/qcom,mdss-dsi-dfps-commands/fps@3",
+        "property": "qcom,mdss-dsi-fps-switch-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_panel_AA610_P_3_A0034_dsc_vid/qcom,mdss-dsi-display-timings/timing@0/qcom,mdss-dsi-dfps-commands/fps@4",
+        "property": "qcom,mdss-dsi-fps-switch-command"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,spmi@c42d000/qcom,pmxr2230@1/qcom,flash_led@ee00/qcom,flash_0",
+        "property": "qcom,ires-ua"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,spmi@c42d000/qcom,pmxr2230@1/qcom,flash_led@ee00/qcom,flash_1",
+        "property": "qcom,ires-ua"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,spmi@c42d000/qcom,pmxr2230@1/qcom,flash_led@ee00/qcom,torch_0",
+        "property": "qcom,ires-ua"
+      },
+      {
+        "action": "change",
+        "node": "/soc/qcom,spmi@c42d000/qcom,pmxr2230@1/qcom,flash_led@ee00/qcom,torch_1",
+        "property": "qcom,ires-ua"
+      }
+    ],
+    "groups": {
+      "AA610_P3": 44,
+      "DSI_PHY": 2,
+      "PMXR2230": 4,
+      "charger": 5
+    }
+  },
+  "combined_sha256": {
+    "tuna-aosp.dtb": "780cbb5550e642a3c8bdc212ed07528aca4bb9c186b843b0bbe88507e333b009",
+    "tuna-ufdt.dtb": "fd8d81dcbe972280a726aa6ef01645d359ae19a170ff059391a771411deaaedd",
+    "tuna7-aosp.dtb": "a537324512623115d51ee8a9ef96bc330840bdd54adca7421904b9c7a84904d8",
+    "tuna7-ufdt.dtb": "99c553b80f45a9ada585f0fa7e82b773c3d0e8f5e900ae5a0b4d79105ca728c2",
+    "tunap-aosp.dtb": "a9394e4280a45d8f415b07833ab0f560de27366d69fbf57365fca73156bc16d5",
+    "tunap-ufdt.dtb": "b00b78de338fec36364918911bfc7b767f32f40a53fe560a015223f7e08ca628"
+  },
+  "comparison": {
+    "base_indices": [
+      10,
+      11,
+      12
+    ],
+    "build": "PLE110_16.0.10.600(CN01) C.58",
+    "exact_files": 4,
+    "index_ids_all_zero": true,
+    "table_entry": 0,
+    "table_page_size": 4096,
+    "table_projects": [
+      24067,
+      24295
+    ],
+    "table_version": 0
+  },
+  "dtc": {
+    "kh-camera-overlay-evb1.dtbo": {
+      "classes": {
+        "avoid_unnecessary_addr_size": 1,
+        "simple_bus_reg": 19,
+        "unique_unit_address": 2,
+        "unit_address_vs_reg": 5
+      },
+      "warnings": 27
+    },
+    "knighth-24067-audio-tuna-overlay.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 6,
+        "avoid_unnecessary_addr_size": 1,
+        "gpios_property": 2,
+        "i2c_bus_reg": 1,
+        "interrupts_property": 4,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 3,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 2,
+        "unit_address_vs_reg": 5
+      },
+      "warnings": 29
+    },
+    "knighth-24067-sun-overlay.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 88,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 44,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 2,
+        "unit_address_vs_reg": 33
+      },
+      "warnings": 174
+    },
+    "original-knighth-24067-sun-overlay.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 88,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 44,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 2,
+        "unit_address_vs_reg": 33
+      },
+      "warnings": 174
+    },
+    "original-tuna-sde-display-mtp-overlay.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 4,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 2,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 1,
+        "unit_address_vs_reg": 124
+      },
+      "warnings": 138
+    },
+    "original-tuna.dtb": {
+      "classes": {
+        "avoid_default_addr_size": 54,
+        "avoid_unnecessary_addr_size": 1,
+        "clocks_property": 1,
+        "graph_child_address": 15,
+        "graph_endpoint": 2,
+        "graph_port": 52,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "ranges_format": 3,
+        "reg_format": 27,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 3,
+        "unit_address_vs_reg": 70
+      },
+      "warnings": 234
+    },
+    "original-tuna7.dtb": {
+      "classes": {
+        "avoid_default_addr_size": 54,
+        "avoid_unnecessary_addr_size": 1,
+        "clocks_property": 1,
+        "graph_child_address": 15,
+        "graph_endpoint": 2,
+        "graph_port": 52,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "ranges_format": 3,
+        "reg_format": 27,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 3,
+        "unit_address_vs_reg": 70
+      },
+      "warnings": 234
+    },
+    "original-tunap.dtb": {
+      "classes": {
+        "avoid_default_addr_size": 54,
+        "avoid_unnecessary_addr_size": 1,
+        "clocks_property": 1,
+        "graph_child_address": 15,
+        "graph_endpoint": 2,
+        "graph_port": 52,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "ranges_format": 3,
+        "reg_format": 27,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 3,
+        "unit_address_vs_reg": 70
+      },
+      "warnings": 234
+    },
+    "tuna-audio.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 10,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 5,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 1,
+        "unit_address_vs_reg": 9
+      },
+      "warnings": 32
+    },
+    "tuna-camera.dtbo": {
+      "classes": {
+        "avoid_unnecessary_addr_size": 1,
+        "simple_bus_reg": 13,
+        "unique_unit_address": 2
+      },
+      "warnings": 16
+    },
+    "tuna-dsp.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 36,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 18,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1
+      },
+      "warnings": 61
+    },
+    "tuna-ese-mtp.dtbo": {
+      "classes": {},
+      "warnings": 0
+    },
+    "tuna-eva.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 2,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "interrupts_property": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 1,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1
+      },
+      "warnings": 11
+    },
+    "tuna-gpu.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 6,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "interrupts_property": 2,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 3,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_vs_reg": 1
+      },
+      "warnings": 19
+    },
+    "tuna-ipa.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 2,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "interrupts_property": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 1,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1
+      },
+      "warnings": 11
+    },
+    "tuna-mmrm-test.dtbo": {
+      "classes": {},
+      "warnings": 0
+    },
+    "tuna-mmrm.dtbo": {
+      "classes": {},
+      "warnings": 0
+    },
+    "tuna-mtp-wcn7750.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 2,
+        "avoid_unnecessary_addr_size": 1,
+        "gpios_property": 8,
+        "i2c_bus_reg": 1,
+        "interrupts_property": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 1,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_vs_reg": 2
+      },
+      "warnings": 21
+    },
+    "tuna-sde-display-mtp-overlay.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 4,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 2,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 1,
+        "unit_address_vs_reg": 124
+      },
+      "warnings": 138
+    },
+    "tuna-sde.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 16,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "interrupts_property": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 2,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 2,
+        "unit_address_vs_reg": 6
+      },
+      "warnings": 34
+    },
+    "tuna-smem-mailbox.dtbo": {
+      "classes": {},
+      "warnings": 0
+    },
+    "tuna-synx.dtbo": {
+      "classes": {},
+      "warnings": 0
+    },
+    "tuna-vidc.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 2,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "interrupts_property": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 1,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1
+      },
+      "warnings": 11
+    },
+    "tuna-wcn7750-bt.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 2,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 1,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_vs_reg": 1
+      },
+      "warnings": 11
+    },
+    "tuna.dtb": {
+      "classes": {
+        "avoid_default_addr_size": 54,
+        "avoid_unnecessary_addr_size": 1,
+        "clocks_property": 1,
+        "graph_child_address": 15,
+        "graph_endpoint": 2,
+        "graph_port": 52,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "ranges_format": 3,
+        "reg_format": 27,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 3,
+        "unit_address_vs_reg": 70
+      },
+      "warnings": 234
+    },
+    "tuna7-gpu.dtbo": {
+      "classes": {
+        "avoid_default_addr_size": 6,
+        "avoid_unnecessary_addr_size": 1,
+        "i2c_bus_reg": 1,
+        "interrupts_property": 2,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "reg_format": 3,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_vs_reg": 1
+      },
+      "warnings": 19
+    },
+    "tuna7.dtb": {
+      "classes": {
+        "avoid_default_addr_size": 54,
+        "avoid_unnecessary_addr_size": 1,
+        "clocks_property": 1,
+        "graph_child_address": 15,
+        "graph_endpoint": 2,
+        "graph_port": 52,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "ranges_format": 3,
+        "reg_format": 27,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 3,
+        "unit_address_vs_reg": 70
+      },
+      "warnings": 234
+    },
+    "tunap.dtb": {
+      "classes": {
+        "avoid_default_addr_size": 54,
+        "avoid_unnecessary_addr_size": 1,
+        "clocks_property": 1,
+        "graph_child_address": 15,
+        "graph_endpoint": 2,
+        "graph_port": 52,
+        "i2c_bus_reg": 1,
+        "pci_device_bus_num": 1,
+        "pci_device_reg": 1,
+        "ranges_format": 3,
+        "reg_format": 27,
+        "simple_bus_reg": 1,
+        "spi_bus_reg": 1,
+        "unique_unit_address": 1,
+        "unit_address_format": 3,
+        "unit_address_vs_reg": 70
+      },
+      "warnings": 234
+    }
+  },
+  "experimental": true,
+  "inventory": {
+    "bases": {
+      "files": 101,
+      "spdx": {
+        "(GPL-2.0 OR BSD-2-Clause)": 1,
+        "(GPL-2.0-only OR BSD-2-Clause)": 9,
+        "BSD-3-Clause": 61,
+        "GPL-2.0": 6,
+        "GPL-2.0 OR MIT": 2,
+        "GPL-2.0-only": 21,
+        "GPL-2.0-only WITH Linux-syscall-note": 1
+      }
+    },
+    "dts_used": {
+      "files": 194,
+      "spdx": {
+        "(GPL-2.0 OR BSD-2-Clause)": 1,
+        "(GPL-2.0-only OR BSD-2-Clause)": 10,
+        "BSD-3-Clause": 122,
+        "GPL-2.0": 7,
+        "GPL-2.0 OR MIT": 2,
+        "GPL-2.0-only": 24,
+        "GPL-2.0-only WITH Linux-syscall-note": 1,
+        "NOASSERTION": 27
+      }
+    },
+    "dts_with_baseline": {
+      "files": 196,
+      "spdx": {
+        "(GPL-2.0 OR BSD-2-Clause)": 1,
+        "(GPL-2.0-only OR BSD-2-Clause)": 10,
+        "BSD-3-Clause": 122,
+        "GPL-2.0": 7,
+        "GPL-2.0 OR MIT": 2,
+        "GPL-2.0-only": 24,
+        "GPL-2.0-only WITH Linux-syscall-note": 1,
+        "NOASSERTION": 29
+      }
+    },
+    "host": {
+      "files": 68,
+      "spdx": {
+        "(GPL-2.0-or-later OR BSD-2-Clause)": 28,
+        "GPL-2.0-or-later": 19,
+        "NOASSERTION": 21
+      }
+    },
+    "needs_manual_review": [
+      "companion/vendor/qcom/opensource/display-devicetree/display/dsi-panel-AA610-P-3-A0034-common-effect.dtsi",
+      "companion/vendor/qcom/opensource/display-devicetree/display/dsi-panel-AA610-P-3-A0034-dsc-vid.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/knighth-24067-sun-overlay.dts",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/knighth_overlay_common.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/oplus_cam/aw37004.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/oplus_chg/knighth/oplus-chg-24067.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/oplus_chg/knighth/oplus-chg-knighth-common.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/oplus_chg/knighth/oplus-chg-qbg.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/oplus_chg/oplus-chg-8750.h.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/oplus_fp/oplus_fp_24067_24295.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/oplus_misc/oplus-misc-24067.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/oplus_nfc/kh_nfc.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/sensor/knighth-sensor-24067-24295.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/tp/knight-oplus-tp-24067.dtsi",
+      "modules/kernel_platform/qcom/opensource/devicetree/oplus/tuna_overlay_common.dtsi",
+      "modules/vendor/qcom/opensource/audio-devicetree/oplus/knighth-24067-audio-tuna-overlay.dts",
+      "modules/vendor/qcom/opensource/audio-devicetree/oplus/knighth-24067-audio-tuna-overlay.dtsi",
+      "modules/vendor/qcom/opensource/audio-devicetree/oplus/tuna-audio-overlay-common.dtsi",
+      "modules/vendor/qcom/opensource/camera-devicetree/oplus/ftm_camera_settings.dtsi",
+      "modules/vendor/qcom/opensource/camera-devicetree/oplus/kh-camera-overlay-evb1.dts",
+      "modules/vendor/qcom/opensource/camera-devicetree/oplus/kh_camera_overlay_common_evb1.dtsi",
+      "modules/vendor/qcom/opensource/camera-devicetree/oplus/regulator/aw37004.dtsi",
+      "modules/vendor/qcom/opensource/display-devicetree/display/dsi-panel-AA610-P-7-A0034-dsc-vid.dtsi",
+      "modules/vendor/qcom/opensource/display-devicetree/display/dsi-panel-AC274-P-3-A0019-common-evb.dtsi",
+      "modules/vendor/qcom/opensource/display-devicetree/display/dsi-panel-AC274-P-3-A0019-dsc-cmd-evb.dtsi",
+      "modules/vendor/qcom/opensource/display-devicetree/display/dsi-panel-AC274-P-3-A0026-common-effect.dtsi",
+      "modules/vendor/qcom/opensource/display-devicetree/display/dsi-panel-AC274-P-3-A0026-dsc-vid.dtsi"
+    ],
+    "overlay": {
+      "files": 115,
+      "spdx": {
+        "(GPL-2.0 OR BSD-2-Clause)": 1,
+        "(GPL-2.0-only OR BSD-2-Clause)": 4,
+        "BSD-3-Clause": 62,
+        "GPL-2.0": 4,
+        "GPL-2.0 OR MIT": 2,
+        "GPL-2.0-only": 14,
+        "GPL-2.0-only WITH Linux-syscall-note": 1,
+        "NOASSERTION": 27
+      }
+    }
+  },
+  "linkage": {
+    "external_labels": 157,
+    "external_sites": 663,
+    "fragments": 163,
+    "local_sites": 394
+  },
+  "local_files": {
+    "knighth-24067-sun-overlay.dtbo": {
+      "bytes": 965387,
+      "fields": 13173,
+      "handles": 567,
+      "labels": 568,
+      "model": "Qualcomm Technologies, Inc. Tuna MTP kiwi,knighth",
+      "nodes": 2162,
+      "selectors": {
+        "oplus,hw-id": [
+          40,
+          24,
+          8,
+          33,
+          16,
+          25,
+          32
+        ],
+        "oplus,project-id": [
+          24067
+        ],
+        "qcom,board-id": [
+          8,
+          0
+        ],
+        "qcom,msm-id": [
+          694,
+          65536,
+          681,
+          65536,
+          655,
+          65536
+        ],
+        "qcom,pmic-id": [
+          0,
+          0,
+          0,
+          0,
+          87,
+          0,
+          0,
+          76
+        ],
+        "qcom,pmic-id-size": [
+          8
+        ]
+      },
+      "sha256": "0cc905de200388ccb0b04ef765566f54206f3781090b039a6e9e7c6eb3747e7c"
+    },
+    "tuna.dtb": {
+      "bytes": 507529,
+      "fields": 14111,
+      "handles": 1495,
+      "labels": 1591,
+      "model": "Qualcomm Technologies, Inc. Tuna SoC",
+      "nodes": 3386,
+      "selectors": {
+        "qcom,board-id": [
+          0,
+          0
+        ],
+        "qcom,msm-id": [
+          655,
+          65536
+        ]
+      },
+      "sha256": "fba7da650705881dacaa4a4332484eeb55ec37314017bc6c01fd8c78cb01e268"
+    },
+    "tuna7.dtb": {
+      "bytes": 507369,
+      "fields": 14112,
+      "handles": 1495,
+      "labels": 1591,
+      "model": "Qualcomm Technologies, Inc. Tuna 7 SoC",
+      "nodes": 3385,
+      "selectors": {
+        "qcom,board-id": [
+          0,
+          0
+        ],
+        "qcom,msm-id": [
+          681,
+          65536
+        ]
+      },
+      "sha256": "5f96daaee10052eb0b8140aac6ee129997e268c9aad5d67f4aea1df83d11dba0"
+    },
+    "tunap.dtb": {
+      "bytes": 503285,
+      "fields": 13999,
+      "handles": 1490,
+      "labels": 1586,
+      "model": "Qualcomm Technologies, Inc. TunaP SoC",
+      "nodes": 3375,
+      "selectors": {
+        "qcom,board-id": [
+          0,
+          0
+        ],
+        "qcom,msm-id": [
+          694,
+          65536
+        ]
+      },
+      "sha256": "0bb23d24530e4710e6906cf4f6f5beac5e8d82c4fbe6283e3d38e9fb9ad6ff69"
+    }
+  },
+  "recipe": {
+    "knighth-24067-sun-overlay.dtbo": [
+      "knighth-24067-sun-overlay.dtbo",
+      "kh-camera-overlay-evb1.dtbo",
+      "tuna-ese-mtp.dtbo",
+      "tuna-wcn7750-bt.dtbo",
+      "tuna-sde-display-mtp-overlay.dtbo",
+      "tuna-mtp-wcn7750.dtbo",
+      "knighth-24067-audio-tuna-overlay.dtbo"
+    ],
+    "tuna.dtb": [
+      "tuna-mmrm.dtbo",
+      "tuna-vidc.dtbo",
+      "tuna-camera.dtbo",
+      "tuna-mmrm-test.dtbo",
+      "tuna-synx.dtbo",
+      "tuna-audio.dtbo",
+      "tuna-sde.dtbo",
+      "tuna-ipa.dtbo",
+      "tuna-smem-mailbox.dtbo",
+      "tuna-dsp.dtbo",
+      "tuna-gpu.dtbo",
+      "tuna-eva.dtbo"
+    ],
+    "tuna7.dtb": [
+      "tuna-mmrm.dtbo",
+      "tuna-vidc.dtbo",
+      "tuna-camera.dtbo",
+      "tuna-mmrm-test.dtbo",
+      "tuna-synx.dtbo",
+      "tuna-audio.dtbo",
+      "tuna-sde.dtbo",
+      "tuna-ipa.dtbo",
+      "tuna-dsp.dtbo",
+      "tuna7-gpu.dtbo",
+      "tuna-eva.dtbo"
+    ],
+    "tunap.dtb": [
+      "tuna-mmrm.dtbo",
+      "tuna-vidc.dtbo",
+      "tuna-camera.dtbo",
+      "tuna-mmrm-test.dtbo",
+      "tuna-synx.dtbo",
+      "tuna-audio.dtbo",
+      "tuna-sde.dtbo",
+      "tuna-dsp.dtbo",
+      "tuna-gpu.dtbo",
+      "tuna-eva.dtbo"
+    ]
+  },
+  "schema": "ple110.dts.validation.v1",
+  "selector_matrix": [
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 8,
+      "hw_name": "EVB1",
+      "model": "Tuna",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 655,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 16,
+      "hw_name": "T0",
+      "model": "Tuna",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 655,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 24,
+      "hw_name": "EVT1",
+      "model": "Tuna",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 655,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 25,
+      "hw_name": "EVT2",
+      "model": "Tuna",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 655,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 32,
+      "hw_name": "DVT1",
+      "model": "Tuna",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 655,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 33,
+      "hw_name": "DVT2",
+      "model": "Tuna",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 655,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 40,
+      "hw_name": "PVT1",
+      "model": "Tuna",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 655,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna7.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 8,
+      "hw_name": "EVB1",
+      "model": "Tuna 7",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 681,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna7.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 16,
+      "hw_name": "T0",
+      "model": "Tuna 7",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 681,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna7.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 24,
+      "hw_name": "EVT1",
+      "model": "Tuna 7",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 681,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna7.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 25,
+      "hw_name": "EVT2",
+      "model": "Tuna 7",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 681,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna7.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 32,
+      "hw_name": "DVT1",
+      "model": "Tuna 7",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 681,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna7.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 33,
+      "hw_name": "DVT2",
+      "model": "Tuna 7",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 681,
+      "soc_revision": 65536
+    },
+    {
+      "apq": false,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tuna7.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 40,
+      "hw_name": "PVT1",
+      "model": "Tuna 7",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 681,
+      "soc_revision": 65536
+    },
+    {
+      "apq": true,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tunap.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 8,
+      "hw_name": "EVB1",
+      "model": "TunaP",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 694,
+      "soc_revision": 65536
+    },
+    {
+      "apq": true,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tunap.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 16,
+      "hw_name": "T0",
+      "model": "TunaP",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 694,
+      "soc_revision": 65536
+    },
+    {
+      "apq": true,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tunap.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 24,
+      "hw_name": "EVT1",
+      "model": "TunaP",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 694,
+      "soc_revision": 65536
+    },
+    {
+      "apq": true,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tunap.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 25,
+      "hw_name": "EVT2",
+      "model": "TunaP",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 694,
+      "soc_revision": 65536
+    },
+    {
+      "apq": true,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tunap.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 32,
+      "hw_name": "DVT1",
+      "model": "TunaP",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 694,
+      "soc_revision": 65536
+    },
+    {
+      "apq": true,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tunap.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 33,
+      "hw_name": "DVT2",
+      "model": "TunaP",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 694,
+      "soc_revision": 65536
+    },
+    {
+      "apq": true,
+      "board": [
+        8,
+        0
+      ],
+      "dtb": "tunap.dtb",
+      "dtbo": "knighth-24067-sun-overlay.dtbo",
+      "hw_id": 40,
+      "hw_name": "PVT1",
+      "model": "TunaP",
+      "pmic": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        0,
+        0,
+        76
+      ],
+      "project_id": 24067,
+      "soc_id": 694,
+      "soc_revision": 65536
+    }
+  ],
+  "source_lock_sha256": "7fdc985d167e3aad00f1873ae301d896e32a475e09ca305328887d316c5616b9",
+  "tested_on_phone": false,
+  "video_panels": {
+    "AA610_P_3_A0034": {
+      "dcs_levels": [
+        1,
+        4094
+      ],
+      "dfps": [
+        {
+          "hbp": 16,
+          "hfp": 156,
+          "hpw": 16,
+          "hz": 120,
+          "vbp": 26,
+          "vfp": 80,
+          "vpw": 2
+        },
+        {
+          "hbp": 16,
+          "hfp": 68,
+          "hpw": 16,
+          "hz": 144,
+          "vbp": 26,
+          "vfp": 80,
+          "vpw": 2
+        },
+        {
+          "hbp": 16,
+          "hfp": 12,
+          "hpw": 16,
+          "hz": 165,
+          "vbp": 26,
+          "vfp": 80,
+          "vpw": 2
+        },
+        {
+          "hbp": 16,
+          "hfp": 164,
+          "hpw": 16,
+          "hz": 90,
+          "vbp": 26,
+          "vfp": 980,
+          "vpw": 2
+        },
+        {
+          "hbp": 16,
+          "hfp": 156,
+          "hpw": 16,
+          "hz": 60,
+          "vbp": 26,
+          "vfp": 2960,
+          "vpw": 2
+        },
+        {
+          "hbp": 560,
+          "hfp": 1196,
+          "hpw": 16,
+          "hz": 30,
+          "vbp": 26,
+          "vfp": 80,
+          "vpw": 2
+        }
+      ],
+      "dsc": {
+        "bpc": 10,
+        "bpp": 8,
+        "slice_pixels": [
+          636,
+          22
+        ],
+        "version": "1.2"
+      },
+      "initial_equals_dfps_120": true,
+      "initial_porches": {
+        "hbp": 16,
+        "hfp": 156,
+        "hpw": 16,
+        "vbp": 26,
+        "vfp": 80,
+        "vpw": 2
+      },
+      "lanes": 4,
+      "matches_ple110_geometry": false,
+      "normal_max": 3515,
+      "panel_clockrate": 1374576000,
+      "pixels": [
+        1272,
+        2772
+      ],
+      "size_mm": [
+        71,
+        157
+      ],
+      "timing_hz": 120
+    },
+    "AA610_P_7_A0034": {
+      "dcs_levels": [
+        1,
+        4094
+      ],
+      "dfps": [
+        {
+          "hbp": 16,
+          "hfp": 12,
+          "hpw": 16,
+          "hz": 165,
+          "vbp": 22,
+          "vfp": 84,
+          "vpw": 2
+        },
+        {
+          "hbp": 16,
+          "hfp": 64,
+          "hpw": 16,
+          "hz": 144,
+          "vbp": 22,
+          "vfp": 84,
+          "vpw": 2
+        },
+        {
+          "hbp": 16,
+          "hfp": 156,
+          "hpw": 16,
+          "hz": 120,
+          "vbp": 22,
+          "vfp": 84,
+          "vpw": 2
+        },
+        {
+          "hbp": 16,
+          "hfp": 156,
+          "hpw": 16,
+          "hz": 90,
+          "vbp": 22,
+          "vfp": 1044,
+          "vpw": 2
+        },
+        {
+          "hbp": 16,
+          "hfp": 156,
+          "hpw": 16,
+          "hz": 60,
+          "vbp": 22,
+          "vfp": 2964,
+          "vpw": 2
+        },
+        {
+          "hbp": 560,
+          "hfp": 1196,
+          "hpw": 16,
+          "hz": 30,
+          "vbp": 22,
+          "vfp": 84,
+          "vpw": 2
+        }
+      ],
+      "dsc": {
+        "bpc": 10,
+        "bpp": 8,
+        "slice_pixels": [
+          636,
+          22
+        ],
+        "version": "1.2"
+      },
+      "initial_equals_dfps_120": false,
+      "initial_porches": {
+        "hbp": 16,
+        "hfp": 156,
+        "hpw": 16,
+        "vbp": 26,
+        "vfp": 80,
+        "vpw": 2
+      },
+      "lanes": 4,
+      "matches_ple110_geometry": false,
+      "normal_max": 3001,
+      "panel_clockrate": 1368576000,
+      "pixels": [
+        1272,
+        2772
+      ],
+      "size_mm": [
+        72,
+        157
+      ],
+      "timing_hz": 120
+    },
+    "AC274_P_3_A0026": {
+      "dcs_levels": [
+        1,
+        4094
+      ],
+      "dfps": [
+        {
+          "hbp": 16,
+          "hfp": 58,
+          "hpw": 16,
+          "hz": 120,
+          "vbp": 26,
+          "vfp": 84,
+          "vpw": 2
+        },
+        {
+          "hbp": 16,
+          "hfp": 58,
+          "hpw": 16,
+          "hz": 90,
+          "vbp": 26,
+          "vfp": 1036,
+          "vpw": 2
+        },
+        {
+          "hbp": 16,
+          "hfp": 58,
+          "hpw": 16,
+          "hz": 60,
+          "vbp": 26,
+          "vfp": 2996,
+          "vpw": 2
+        },
+        {
+          "hbp": 16,
+          "hfp": 1354,
+          "hpw": 16,
+          "hz": 30,
+          "vbp": 26,
+          "vfp": 84,
+          "vpw": 2
+        }
+      ],
+      "dsc": {
+        "bpc": 10,
+        "bpp": 8,
+        "slice_pixels": [
+          640,
+          40
+        ],
+        "version": "1.2"
+      },
+      "initial_equals_dfps_120": true,
+      "initial_porches": {
+        "hbp": 16,
+        "hfp": 58,
+        "hpw": 16,
+        "vbp": 26,
+        "vfp": 84,
+        "vpw": 2
+      },
+      "lanes": 4,
+      "matches_ple110_geometry": true,
+      "normal_max": 3001,
+      "panel_clockrate": 1139626272,
+      "pixels": [
+        1280,
+        2800
+      ],
+      "size_mm": [
+        72,
+        157
+      ],
+      "timing_hz": 120
+    }
+  }
+}

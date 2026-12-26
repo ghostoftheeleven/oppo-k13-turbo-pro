@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: LGPL-2.1-only OR BSD-2-Clause
+# Retain constness in the build-host path scan.
+--- a/tools/lib/bpf/libbpf.c
++++ b/tools/lib/bpf/libbpf.c
+@@ -11250 +11250 @@
+-			char *next_path;
++			const char *next_path;
