@@ -17,6 +17,7 @@ android:
 
 recovery:
 	$(PYTHON) -IB recovery/test_recovery.py
+	$(PYTHON) -IB recovery/test_inventory.py
 
 kernel:
 	for script in kernel/*.sh; do bash -n "$$script"; done
