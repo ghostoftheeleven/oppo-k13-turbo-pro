@@ -1,0 +1,39 @@
+{
+  "aapt2_sha256": "1a6a396b9cd071f7040071fdd108718cb98c3c9f4960044f373b288993d19eb7",
+  "analysis": "manifest-only",
+  "build": "a28",
+  "inputs_sha256": {
+    "Settings.apk": "32ed8a67ced700291859b4df6e701448c927e33dcbad28ca424726716e6ee70b",
+    "Shell.apk": "342b83ce4ea71e17b81be374866e1a12d59095621ec088f9546880be337087ee",
+    "framework-res.apk": "27f7c3ea2cd4b4aee32484dba0ed7276fb919075ad0c7b9c1e2c5c35087a435e"
+  },
+  "oppo_approval": null,
+  "packages": {
+    "android": {
+      "declared_levels": {
+        "MANAGE_CARRIER_OEM_UNLOCK_STATE": 18,
+        "MANAGE_USER_OEM_UNLOCK_STATE": 18,
+        "OEM_UNLOCK_STATE": 2,
+        "READ_OEM_UNLOCK_STATE": 18
+      },
+      "requested": [],
+      "uses_permission_entries": 32
+    },
+    "com.android.settings": {
+      "declared_levels": {},
+      "requested": [
+        "MANAGE_USER_OEM_UNLOCK_STATE",
+        "OEM_UNLOCK_STATE"
+      ],
+      "uses_permission_entries": 183
+    },
+    "com.android.shell": {
+      "declared_levels": {},
+      "requested": [],
+      "uses_permission_entries": 531
+    }
+  },
+  "runtime_grants": null,
+  "schema": "ple110.oemlock.permissions.v1",
+  "tested_on_phone": false
+}
