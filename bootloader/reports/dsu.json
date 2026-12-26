@@ -1,0 +1,178 @@
+{
+  "actual_boot_support": null,
+  "device_inspected": false,
+  "format": "ple110-dsu-v1",
+  "locked_developer_gsi_boot_confirmed": false,
+  "normal_boot_partitions_only": true,
+  "samples": {
+    "a28": {
+      "boot_has_ramdisk": false,
+      "early_fstab_sha256": "e738b98de2bf328f3a83ddf1d6b0fa823abedd750932220df55a91dd584b127a",
+      "filesystem": {
+        "service_declared_disabled_oneshot": true,
+        "system_components": {
+          "/system/bin/gsi_tool": {
+            "sha256": "6fd29fe62f55509ccd7aae6e1b2b5ae87d82c91e516e0c071a294ee85f34b444",
+            "size": 53056
+          },
+          "/system/bin/gsid": {
+            "sha256": "83d6de3e27c147ecaac6c34549378a1152e3de3b97baa7316820521103c62bec",
+            "size": 937760
+          },
+          "/system/etc/init/gsid.rc": {
+            "sha256": "891aa13d00c847784594e2f24ed25763a1778a3a57fae8fff5d25cd81759992f",
+            "size": 800
+          },
+          "/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk": {
+            "sha256": "950ed52872641b2c1b2e7b5b35833a2811139a5a91a72a1b47a8741b1fc27de3",
+            "size": 82427
+          }
+        },
+        "vendor_fstab_matches_early_refs": true,
+        "vendor_props_in_file": {
+          "ro.boot.dynamic_partitions": "true",
+          "ro.oem_unlock_supported": "1"
+        }
+      },
+      "first_stage_mounts": [
+        {
+          "fs": "erofs",
+          "key_refs": [
+            "/avb/q-gsi.avbpubkey",
+            "/avb/r-gsi.avbpubkey",
+            "/avb/s-gsi.avbpubkey"
+          ],
+          "mount": "/system"
+        },
+        {
+          "fs": "ext4",
+          "key_refs": [
+            "/avb/q-gsi.avbpubkey",
+            "/avb/r-gsi.avbpubkey",
+            "/avb/s-gsi.avbpubkey"
+          ],
+          "mount": "/system"
+        },
+        {
+          "fs": "erofs",
+          "key_refs": [
+            "/avb/q-gsi.avbpubkey",
+            "/avb/r-gsi.avbpubkey",
+            "/avb/s-gsi.avbpubkey"
+          ],
+          "mount": "/system_dlkm"
+        },
+        {
+          "fs": "ext4",
+          "key_refs": [
+            "/avb/q-gsi.avbpubkey",
+            "/avb/r-gsi.avbpubkey",
+            "/avb/s-gsi.avbpubkey"
+          ],
+          "mount": "/system_dlkm"
+        }
+      ],
+      "init_boot": {
+        "distinct_paths": 20,
+        "key_candidates": [],
+        "partition_sha256": "57c2fca7fad95e119d4f85ef10aea59497a8c0334f974a78d6a969971590d12b",
+        "records": 21,
+        "unpacked_bytes": 5101824,
+        "unpacked_sha256": "9f74f7e17b966eb0f4adbc6328f95beffcd6d69fee90353187d81df3656e762a"
+      },
+      "vendor_boot": {
+        "distinct_paths": 502,
+        "key_candidates": [],
+        "partition_sha256": "2cca69948e0fee01469fc2eba4bd2874ee900ea11f685f4837ec91bd6cfec0fe",
+        "records": 502,
+        "unpacked_bytes": 58792960,
+        "unpacked_sha256": "f8a144c92cd96a4ccc9d037532ba96629acfa0d632f77145c7f9e36375cc7832"
+      }
+    },
+    "c58": {
+      "boot_has_ramdisk": false,
+      "early_fstab_sha256": "ae9448064898d1b25e7c2835dd6b76e4854cba265cdb89a502ca6d1ad412df6c",
+      "filesystem": {
+        "service_declared_disabled_oneshot": true,
+        "system_components": {
+          "/system/bin/gsi_tool": {
+            "sha256": "2f54e7452591649693005ed750813af5b243315ded2659419b19e6562db21eff",
+            "size": 52952
+          },
+          "/system/bin/gsid": {
+            "sha256": "c09961e6de10be9fb46f82012937b79a3387ea34ebe570ea02370d283b809648",
+            "size": 957096
+          },
+          "/system/etc/init/gsid.rc": {
+            "sha256": "891aa13d00c847784594e2f24ed25763a1778a3a57fae8fff5d25cd81759992f",
+            "size": 800
+          },
+          "/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk": {
+            "sha256": "b6c3d0ae62171e8301039baa0f37ca2b73160c26b76ddd6976b37ad5e33299ed",
+            "size": 82427
+          }
+        },
+        "vendor_fstab_matches_early_refs": true,
+        "vendor_props_in_file": {
+          "ro.boot.dynamic_partitions": "true",
+          "ro.oem_unlock_supported": "1"
+        }
+      },
+      "first_stage_mounts": [
+        {
+          "fs": "erofs",
+          "key_refs": [
+            "/avb/q-gsi.avbpubkey",
+            "/avb/r-gsi.avbpubkey",
+            "/avb/s-gsi.avbpubkey"
+          ],
+          "mount": "/system"
+        },
+        {
+          "fs": "ext4",
+          "key_refs": [
+            "/avb/q-gsi.avbpubkey",
+            "/avb/r-gsi.avbpubkey",
+            "/avb/s-gsi.avbpubkey"
+          ],
+          "mount": "/system"
+        },
+        {
+          "fs": "erofs",
+          "key_refs": [
+            "/avb/q-gsi.avbpubkey",
+            "/avb/r-gsi.avbpubkey",
+            "/avb/s-gsi.avbpubkey"
+          ],
+          "mount": "/system_dlkm"
+        },
+        {
+          "fs": "ext4",
+          "key_refs": [
+            "/avb/q-gsi.avbpubkey",
+            "/avb/r-gsi.avbpubkey",
+            "/avb/s-gsi.avbpubkey"
+          ],
+          "mount": "/system_dlkm"
+        }
+      ],
+      "init_boot": {
+        "distinct_paths": 20,
+        "key_candidates": [],
+        "partition_sha256": "b9b8bd8338af4dbf3cf6ff16a56c4a69ba88e3746cb1e0e06853c18822ad5aba",
+        "records": 21,
+        "unpacked_bytes": 5101568,
+        "unpacked_sha256": "90859bdaf8ac2e7ad7dcbe7e7d38a682e5e755d1958783f65953f7b251dd9827"
+      },
+      "vendor_boot": {
+        "distinct_paths": 524,
+        "key_candidates": [],
+        "partition_sha256": "56c2a171b7e705721e7772c3a8f8c17c4e9b6fe1ec13b300b80fd70ebafdaaa7",
+        "records": 524,
+        "unpacked_bytes": 63333888,
+        "unpacked_sha256": "093c576baa0bb88cbec5350eb4970611b9e4e6ee1b1452c707b0ef009860f74c"
+      }
+    }
+  },
+  "sota_inspected": false
+}

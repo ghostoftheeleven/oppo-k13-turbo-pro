@@ -1,0 +1,121 @@
+{
+  "avb_rev": "1119a81aa94fc4f6d9fc22ec19cb58808f9a63f2",
+  "format": "ple110-vbmeta-v1",
+  "libavb_tree_content": "c8ce5741ae473a163e12153859245b21735912dddac94db978e2d9ce7426edbe",
+  "mode": "stock reference only",
+  "oem_unlock_allowed": null,
+  "real_device_inspected": false,
+  "root_key_source": "pinned OTA, not hardware",
+  "samples": {
+    "a28": {
+      "counters_from_sample": [
+        0,
+        1,
+        1759276800,
+        0,
+        0,
+        1759276800
+      ],
+      "hashed": [
+        "boot",
+        "dtbo",
+        "recovery",
+        "init_boot",
+        "vendor_boot",
+        "pvmfw"
+      ],
+      "hashtrees_verified": [
+        "system",
+        "system_ext",
+        "product",
+        "vendor",
+        "system_dlkm",
+        "vendor_dlkm"
+      ],
+      "libavb_slot_result": "OK",
+      "rollback_locations": {
+        "boot": 4,
+        "dtbo": 3,
+        "recovery": 1,
+        "vbmeta_system": 2,
+        "vbmeta_vendor": 5
+      },
+      "sources_sha256": {
+        "boot": "a6e786583a9595880ef458aaba0749cd6bb338143914e45d2d7229683f7dbe1e",
+        "dtbo": "884095b4201dd6c886d210a39b7446e017933ae0d0e0d93eaa62b570684cbb2f",
+        "init_boot": "57c2fca7fad95e119d4f85ef10aea59497a8c0334f974a78d6a969971590d12b",
+        "product": "55676b165e0e6d6e8708536946ec215742caa72e1ecfbdbe26fd3a60bf62a7fc",
+        "pvmfw": "387a08983d77ea329987baf548d4bafbbaf733579cf96d912b6b06624a4f4bb5",
+        "recovery": "d9ae59d2b0e1f57fa6f30f3bce022a46c3447abb21693edb8c4b94d7f34da2c1",
+        "system": "11cca5fa8cb0fba617fc7e9f3bd50bbc0eddb4f05902dbe5338e57f79bc609ef",
+        "system_dlkm": "3b53cd8d569230ae0dc19e6e4c81308a245bf44440de8b6a19234c75475fa6c0",
+        "system_ext": "4662dde2a447bbd272e9298db68adc3a77ac65d87fafd4cbd115e155ffdc3bad",
+        "vbmeta": "8b9583b52520ec64555610f0797f44cf5badb5427d60af1674f0ccabffbdabec",
+        "vbmeta_system": "2a97e7fd6981c73a0df6e1cf5327ee56e6dc11e6d34e383ea9f7c183c4257a29",
+        "vbmeta_vendor": "eb6c71f8873445722b223b92801767675e3df6936b9713ed03d6f3897097b144",
+        "vendor": "b0c1444d5c8094e6acf1e321968d4921aa160e5ae2e6df4cc1e8d6019d600f60",
+        "vendor_boot": "2cca69948e0fee01469fc2eba4bd2874ee900ea11f685f4837ec91bd6cfec0fe",
+        "vendor_dlkm": "4e4d59c33f45832b1fdd936a7b3c7042ec78083ec3bfc85513fdc289e7ac031b"
+      },
+      "vbmeta_bytes": 19712,
+      "vbmeta_count": 6,
+      "vbmeta_sha256": "22d8e7d90930d3c3bdf15fbd32c3e4f470f9436746919d6c9481ae671bf26abd"
+    },
+    "c58": {
+      "counters_from_sample": [
+        0,
+        1,
+        1788220800,
+        0,
+        0,
+        1788220800
+      ],
+      "hashed": [
+        "boot",
+        "dtbo",
+        "recovery",
+        "init_boot",
+        "vendor_boot",
+        "pvmfw"
+      ],
+      "hashtrees_verified": [
+        "system",
+        "system_ext",
+        "product",
+        "vendor",
+        "system_dlkm",
+        "vendor_dlkm"
+      ],
+      "libavb_slot_result": "OK",
+      "rollback_locations": {
+        "boot": 4,
+        "dtbo": 3,
+        "recovery": 1,
+        "vbmeta_system": 2,
+        "vbmeta_vendor": 5
+      },
+      "sources_sha256": {
+        "boot": "98db66abd22a951042b4c33306bcf9e5c7cc1b2d863a347a6b0893942bc39b3d",
+        "dtbo": "2ac7036810307dd5b14b3dd88952f4d9fe98af81d5a9773428d8f2f87c54dd89",
+        "init_boot": "b9b8bd8338af4dbf3cf6ff16a56c4a69ba88e3746cb1e0e06853c18822ad5aba",
+        "product": "6d0dd2202d0e5c42aad058e809caa2832ea762afbc3dafb8fa8723252b51ca04",
+        "pvmfw": "b2d41bb999b68fa6ac0583037fb921334de0fe13140c5afd90cfdb6cb1c7b8f5",
+        "recovery": "1975a27acebce1bd7ae51f9f4c6c3c48b5ddd86a0957065e68017caa1e10494b",
+        "system": "0858a6457e1b1ef4b42bfbbf0bc7c61a3d9597e2e2826bdcd226dc753076be58",
+        "system_dlkm": "73901ca149c0912236c859710980d1edb1c63c4d6181c02223ffa5a3c450bba7",
+        "system_ext": "aedebaecfbaa856118b92d377de0176062700f95991473153a77c7076d953f96",
+        "vbmeta": "5792bf9f7e19426434bc096a57dd545046426da88ef44250d3ea5404892f5424",
+        "vbmeta_system": "6711fb536205d9d33b56210210a8ea3dcb11eb8f466511d47452791d662fdffa",
+        "vbmeta_vendor": "3b3374df2a6583f264fa2be37e2f0d72ecf3ad9f34543c9724634ab397cfbd74",
+        "vendor": "6052f90e7afa26d46bd98eeb1d037ce9552bc1ac975d1e4f6521a1356cfabef7",
+        "vendor_boot": "56c2a171b7e705721e7772c3a8f8c17c4e9b6fe1ec13b300b80fd70ebafdaaa7",
+        "vendor_dlkm": "50541004de9a689dcce461521e2a2022f982209ddfaf1ff04651145abd514b4a"
+      },
+      "vbmeta_bytes": 19712,
+      "vbmeta_count": 6,
+      "vbmeta_sha256": "db5cf93c44eda31ad2a8b0e5f077be492b8259fd8944d0054f9cdbb77d8c24ed"
+    }
+  },
+  "sota_confirmed": false,
+  "state_and_counters_simulated": true
+}
