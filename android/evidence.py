@@ -14,6 +14,15 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from stage import FLAVORS, VARIANTS, contents, hashes, require, sha
 
+PROPERTY_VARS = (
+    "PRODUCT_SYSTEM_PROPERTIES",
+    "PRODUCT_SYSTEM_EXT_PROPERTIES",
+    "PRODUCT_ODM_PROPERTIES",
+    "PRODUCT_PRODUCT_PROPERTIES",
+    "PRODUCT_VENDOR_PROPERTIES",
+    "PRODUCT_PROPERTY_OVERRIDES",
+    "PRODUCT_DEFAULT_PROPERTY_OVERRIDES",
+)
 SPECIAL = [
     "ple110_framework_matrix",
     "ple110_audio_matrix_202504",
@@ -97,11 +106,25 @@ def validate(log, variant, flavor):
     product, release = VARIANTS[variant]
     is_los = variant == "lineage"
     line = f"CHECKED_TARGET {product} {release} {flavor} " + ("OP5E03L1" if is_los else "-")
-    require(log.splitlines().count(line) == 1, "Отсутствует результат выбора цели lunch")
+    finish = f"CHECKED_DUMPVARS {product}-{release}-{flavor}"
+    lines = log.splitlines()
+    markers = [
+        row.strip() for row in lines if row.strip().startswith(("CHECKED_TARGET", "CHECKED_DUMPVARS"))
+    ]
+    require(
+        markers == [line, finish] and lines[-1] == finish and line in lines,
+        "Нужны уникальные и согласованные метки выбора и окончания dumpvars",
+    )
+    require(not any(row.startswith("mv: bad ") for row in lines), "Конфликт записи файла при сборке")
     require(not re.search(r"(?im)(^error:|: error:|dumpvars failed|^FAILED:)", log), "Есть ошибки Kati")
-    records = re.findall(r"^([A-Z][A-Z_0-9]*)='([^'\n]*)'$", log.split(line, 1)[1], re.M)
+    records = re.findall(
+        r"^([A-Z][A-Z_0-9]*)='([^'\n]*)'$", "\n".join(lines[lines.index(line) + 1 : -1]), re.M
+    )
     values = dict(records)
     require(len(records) == len(values), "Повтор значения dumpvars")
+    # These two platform revisions leave TARGET_RELEASE empty in Kati.
+    # The shell also checks the selected release before writing both markers.
+    require(values.get("TARGET_RELEASE") in ("", release), "Не совпадает TARGET_RELEASE")
     expected = dict(COMMON, TARGET_PRODUCT=product, PRODUCT_NAME=product, TARGET_BUILD_VARIANT=flavor)
     build_id, security = RELEASES[variant]
     expected.update(
@@ -135,9 +158,18 @@ def validate(log, variant, flavor):
     )
     packages = values["PRODUCT_PACKAGES"].split()
     required_packages = [*SPECIAL, "Settings", "Launcher3QuickStep", "init.zygote64.rc"]
+    zygotes = [
+        (k, p)
+        for k in PROPERTY_VARS
+        for p in values[k].split()
+        if p.startswith(("ro.zygote=", "ro.zygote?="))
+    ]
+    # AOSP base_system.mk contributes one known optional assignment in the same partition.
+    # post_process_props.override_optional_props removes it if the mandatory assignment is present.
+    match = [("PRODUCT_VENDOR_PROPERTIES", "ro.zygote=zygote64")]
+    optional = ("PRODUCT_VENDOR_PROPERTIES", "ro.zygote?=zygote32")
     require(
-        [p for p in values["PRODUCT_VENDOR_PROPERTIES"].split() if p.startswith("ro.zygote=")]
-        == ["ro.zygote=zygote64"],
+        zygotes == match or (not is_los and zygotes == match + [optional]),
         "Цель должна соответствовать zygote64 на PLE110",
     )
     if is_los:
@@ -146,7 +178,7 @@ def validate(log, variant, flavor):
         require(package in packages, f"Модуль {package} отсутствует в списке продукта")
     props = [
         v
-        for k in ("PRODUCT_SYSTEM_PROPERTIES", "PRODUCT_PRODUCT_PROPERTIES", "PRODUCT_VENDOR_PROPERTIES")
+        for k in PROPERTY_VARS
         for v in values[k].split()
         if v.startswith(("ro.sf.lcd_density=", "ro.sf.lcd_density?="))
     ]
@@ -200,7 +232,9 @@ def main():
             args.logs, args.prefix, args.profile, VARIANTS if args.variant == "both" else [args.variant]
         )
         print(json.dumps(data, indent=2, ensure_ascii=False, sort_keys=True))
-    except (OSError, ValueError, KeyError) as error:
+    except OSError as error:
+        parser.exit(1, f"Не удалось прочитать файлы проверки · {type(error).__name__}\n")
+    except (ValueError, KeyError) as error:
         parser.exit(1, f"Ошибка · {error}\n")
 
 

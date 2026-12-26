@@ -162,7 +162,9 @@ def analyze(directory, build):
                 )
                 with mmap.mmap(stream.fileno(), 0, access=mmap.ACCESS_READ) as raw:
                     results[name] = inspect(raw, name, expect)
-        except (ValueError, OSError, struct.error) as exc:
+        except OSError as exc:
+            raise ValueError(name + ".img · " + type(exc).__name__) from None
+        except (ValueError, struct.error) as exc:
             raise ValueError(name + ".img · " + str(exc)) from exc
     return {
         "ota": reference["ota"],
@@ -180,7 +182,9 @@ def main():
     args = parser.parse_args()
     try:
         report = analyze(args.stock, args.build)
-    except (OSError, ValueError) as exc:
+    except OSError as exc:
+        parser.exit(1, f"Ошибка доступа к образу · {type(exc).__name__}\n")
+    except ValueError as exc:
         parser.exit(1, f"Ошибка · {exc}\n")
     print(json.dumps(report, indent=2, sort_keys=True))
 

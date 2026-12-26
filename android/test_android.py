@@ -124,6 +124,8 @@ class Tree(unittest.TestCase):
     def log(self, variant, flavor):
         item = DATA["targets"][variant]["evaluated"][flavor]
         settings = item["values"].copy()
+        settings.update(dict.fromkeys(evidence.PROPERTY_VARS, ""))
+        settings["TARGET_RELEASE"] = ""
         settings.update(
             PRODUCT_PACKAGES=" ".join(item["selected_modules"]),
             PRODUCT_LOCALES="ru_RU en_US zh_CN",
@@ -134,8 +136,10 @@ class Tree(unittest.TestCase):
         )
         prod, release = stage.VARIANTS[variant]
         code = "OP5E03L1" if variant == "lineage" else "-"
-        return f"CHECKED_TARGET {prod} {release} {flavor} {code}\n" + "".join(
-            f"{k}='{v}'\n" for k, v in settings.items()
+        return (
+            f"CHECKED_TARGET {prod} {release} {flavor} {code}\n"
+            + "".join(f"{k}='{v}'\n" for k, v in settings.items())
+            + f"CHECKED_DUMPVARS {prod}-{release}-{flavor}\n"
         )
 
     def test_all_four_products(self):
@@ -145,6 +149,48 @@ class Tree(unittest.TestCase):
                 expected = DATA["targets"][variant]["evaluated"][flavor]
                 self.assertEqual(result["target"], expected["target"])
                 self.assertEqual(result["values"], expected["values"])
+
+    def test_mixed_or_incomplete_log(self):
+        good = self.log("lineage", "user")
+        for bad in (
+            good.replace("TARGET_RELEASE=''", "TARGET_RELEASE='bp2a'"),
+            good.replace("TARGET_RELEASE=''\n", ""),
+            good.split("CHECKED_DUMPVARS")[0],
+            "CHECKED_TARGET k13_ple110 bp2a user -\n" + good,
+            good + "CHECKED_TARGET k13_ple110 bp2a user -\n",
+            "mv: bad test\n" + good,
+        ):
+            with self.assertRaises(ValueError):
+                evidence.validate(bad, "lineage", "user")
+        self.assertTrue(
+            evidence.validate(
+                good.replace("TARGET_RELEASE=''", "TARGET_RELEASE='bp4a'"), "lineage", "user"
+            )
+        )
+
+    def test_only_known_aosp_fallback(self):
+        for variant in ("aosp", "lineage"):
+            log = self.log(variant, "user").replace(
+                "ro.zygote=zygote64", "ro.zygote=zygote64 ro.zygote?=zygote32"
+            )
+            if variant == "aosp":
+                self.assertTrue(evidence.validate(log, variant, "user"))
+            else:
+                with self.assertRaises(ValueError):
+                    evidence.validate(log, variant, "user")
+            for bad in (log.replace("ro.zygote=zygote64 ", ""), log.replace("ro.zygote?=", "ro.zygote=")):
+                with self.assertRaises(ValueError):
+                    evidence.validate(bad, variant, "user")
+
+    def test_conflicting_zygote(self):
+        good = self.log("lineage", "user")
+        for key in evidence.PROPERTY_VARS:
+            if key == "PRODUCT_VENDOR_PROPERTIES":
+                continue
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                evidence.validate(
+                    good.replace(key + "='", key + "='ro.zygote?=zygote64_32 "), "lineage", "user"
+                )
 
     def test_strict_product(self):
         original = self.log("lineage", "user")

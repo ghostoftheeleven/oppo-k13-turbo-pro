@@ -78,15 +78,24 @@ download() {
 }
 if [[ ! -d tools/$CLANG_DIR ]]; then
     archive=cache/$CLANG_DIR.tar.gz
+    candidate=$archive
     if [[ ! -f $archive ]]; then
         network "$archive"
         base=https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86
-        download "$base/+archive/$CLANG_REV/$CLANG_DIR.tar.gz" -o "$archive.part"
-        mv "$archive.part" "$archive"
+        candidate="$temp/clang.tar.gz"
+        download "$base/+archive/$CLANG_REV/$CLANG_DIR.tar.gz" -o "$candidate"
     fi
     mkdir "$temp/clang"
-    nice -n 15 bsdtar --no-same-owner -xzf "$archive" -C "$temp/clang"
-    verify_tree "$temp/clang" "$CLANG_TREE"
+    if ! nice -n 15 bsdtar --no-same-owner -xzf "$candidate" -C "$temp/clang" ||
+       ! verify_tree "$temp/clang" "$CLANG_TREE"; then
+        if [[ $candidate == "$archive" ]]; then
+            echo "Invalid cached Clang. Move $archive aside before retrying online." >&2
+        else
+            echo 'Downloaded Clang failed verification. Cache unchanged.' >&2
+        fi
+        exit 1
+    fi
+    [[ $candidate == "$archive" ]] || mv "$candidate" "$archive"
     mv "$temp/clang" "tools/$CLANG_DIR"
 else
     verify_tree "tools/$CLANG_DIR" "$CLANG_TREE"

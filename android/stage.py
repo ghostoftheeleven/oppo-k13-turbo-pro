@@ -189,7 +189,9 @@ def main():
     args = parser.parse_args()
     try:
         result = stage(args.variant, args.out, args.profile, args.check)
-    except (ValueError, KeyError, OSError, ET.ParseError) as exc:
+    except OSError as exc:
+        parser.exit(1, f"Ошибка доступа к дереву Android · {type(exc).__name__}\n")
+    except (ValueError, KeyError, ET.ParseError) as exc:
         parser.exit(1, f"Ошибка · {exc}\n")
     print(json.dumps(result, indent=2, ensure_ascii=False, sort_keys=True))
 

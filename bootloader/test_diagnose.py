@@ -127,6 +127,18 @@ class Android(unittest.TestCase):
         call.assert_not_called()
         self.assertEqual(json.loads(out.getvalue())["mode"], "demo")
 
+    def test_extra_args_are_never_echoed(self):
+        for args in (["--adb", "-s", PRIVATE], ["--demo", "--serial=" + PRIVATE], ["--ad"]):
+            with (
+                patch("subprocess.run") as call,
+                redirect_stderr(io.StringIO()) as err,
+                self.assertRaises(SystemExit) as failure,
+            ):
+                d.main(args)
+            self.assertEqual(failure.exception.code, 2)
+            call.assert_not_called()
+            self.assertNotIn(PRIVATE, err.getvalue())
+
     def test_private_errors(self):
         for failure in (
             subprocess.TimeoutExpired([PRIVATE], 1),
@@ -203,6 +215,30 @@ class Bootloader(unittest.TestCase):
         ):
             info, _ = self.probe([DEVICE, "is-userspace: no", "product: PLE110", reply])
             self.assertEqual(info["unlock_ability"], "unknown")
+
+    def test_unsupported_or_mixed_reports(self):
+        for extra in ("is-userspace: yes (fastbootd)", "(bootloader) unsupported", "timeout", "READY"):
+            info, calls = self.probe([DEVICE, "is-userspace: no\n" + extra])
+            self.assertEqual(info["transport"], "unknown")
+            self.assertEqual(len(calls), 2)
+        for extra in ("get_unlock_ability: 0 (denied)", "unsupported", "unimplemented", "aborted"):
+            info, _ = self.probe(
+                [DEVICE, "is-userspace: no", "product: PLE110", "get_unlock_ability: 1\n" + extra]
+            )
+            self.assertEqual(info["unlock_ability"], "unknown")
+
+    def test_only_usb_topology_is_reused(self):
+        for suffix in (
+            PRIVATE,
+            "1-3:" + PRIVATE,
+            "1-3.2:" + PRIVATE,
+            "1-3." + PRIVATE,
+            "1-3.0",
+            "2-",
+            "1-3.9.",
+        ):
+            with self.subTest(suffix=suffix), self.assertRaises(d.Problem):
+                self.probe([PRIVATE + " fastboot usb:" + suffix])
 
     def test_fastboot_stderr(self):
         fake = subprocess.CompletedProcess([], 0, b"", b"(bootloader) get_unlock_ability: 1\n")

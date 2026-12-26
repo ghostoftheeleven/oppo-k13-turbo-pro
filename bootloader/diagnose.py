@@ -144,17 +144,27 @@ def demo():
 
 def response(text, key, values):
     pattern = r"^\s*(?:\(bootloader\)\s*)?" + re.escape(key) + r"\s*:\s*(\S+)\s*$"
-    rows = [m[1] for line in text.splitlines() if (m := re.fullmatch(pattern, line, re.I))]
-    if len(rows) != 1:
-        return UNKNOWN
-    return choice(rows[0], *values)
+    final = re.compile(r"(?:OKAY(?:\s+\[\s*\d+(?:\.\d+)?s\])?|Finished\. Total time: \d+(?:\.\d+)?s)")
+    found = None
+    for line in text.splitlines():
+        line = line.strip()
+        if not line or final.fullmatch(line):
+            continue
+        match = re.fullmatch(pattern, line, re.I)
+        if not match or found is not None:
+            return UNKNOWN
+        found = match[1]
+    return choice(found, *values)
 
 
 def fastboot_status(run):
     # Narrow whitelist. No reboot, boot, partition writes, lock state change or network target.
     lines = [s.strip() for s in run(("fastboot", "devices", "-l")).splitlines() if s.strip()]
     match = (
-        re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,99}\s+(?i:fastboot)\s+(usb:[A-Za-z0-9_.:-]+)", lines[0])
+        re.fullmatch(
+            r"[A-Za-z0-9][A-Za-z0-9_.-]{0,99}\s+(?i:fastboot)\s+(usb:[1-9]\d{0,2}-[1-9]\d{0,2}(?:\.[1-9]\d{0,2}){0,6})",
+            lines[0],
+        )
         if len(lines) == 1
         else None
     )
@@ -231,7 +241,16 @@ def render(info):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Проверка PLE110 без перезагрузки и изменения настроек.")
+    class SafeParser(argparse.ArgumentParser):
+        def error(self, message):
+            self.exit(
+                2,
+                "Проверьте аргументы. Выберите один режим из --demo, --adb и --fastboot. Справка доступна по --help.\n",
+            )
+
+    parser = SafeParser(
+        allow_abbrev=False, description="Проверка PLE110 без перезагрузки и изменения настроек."
+    )
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument("--demo", action="store_true", help="Пример, без вызова внешних команд")
     group.add_argument("--adb", action="store_true", help="Чтение свойств через авторизованный USB ADB")

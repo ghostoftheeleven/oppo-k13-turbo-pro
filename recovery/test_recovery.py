@@ -110,6 +110,15 @@ class Layout(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "обычный файл"):
                 image.analyze(root, "c58")
 
+    def test_no_private_path_in_failure(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d).resolve() / "private-serial"
+            root.mkdir()
+            with self.assertRaises(ValueError) as error:
+                image.analyze(root, "c58")
+            self.assertNotIn("private-serial", str(error.exception))
+            self.assertIn("boot.img", str(error.exception))
+
     def test_reference_reports(self):
         self.assertEqual(set(image.PROFILES), {"a28", "c58"})
         for key, profile in image.PROFILES.items():

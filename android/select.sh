@@ -130,6 +130,8 @@ k13_vars=(
     TARGET_RELEASE
     TARGET_SCREEN_DENSITY
     PRODUCT_PRODUCT_PROPERTIES
+    PRODUCT_SYSTEM_EXT_PROPERTIES
+    PRODUCT_ODM_PROPERTIES
     PRODUCT_SYSTEM_PROPERTIES
     PRODUCT_VENDOR_PROPERTIES
     PRODUCT_AAPT_CONFIG
@@ -149,4 +151,5 @@ k13_vars=(
     VSR_VENDOR_API_LEVEL
     WITH_DEXPREOPT
 )
-build/soong/soong_ui.bash --dumpvars-mode --vars="${k13_vars[*]}"
+build/soong/soong_ui.bash --dumpvars-mode --vars="${k13_vars[*]}" || exit 1
+printf 'CHECKED_DUMPVARS %s\n' "$k13_goal"

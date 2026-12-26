@@ -65,6 +65,10 @@ python3 -IB android/evidence.py --variant "$FLAVOR" --logs "$PRIVATE" \
 
 В LineageOS при подключении папки вручную `roomservice.py` может вывести `Trying dependencies-only mode on a non-existing device tree?`. При успешном выборе продукта [envsetup.sh](https://github.com/LineageOS/android_build/blob/e5aaa62172df0f321e68133fa30f42316376bfe8/envsetup.sh#L612-L628) отдельно запрашивает зависимости из манифеста Repo. Локально добавленной папки в манифесте нет. Сверяйте код возврата, `CHECKED_TARGET` и результат проверки `dumpvars`.
 
+После успешного завершения `dumpvars` скрипт записывает `CHECKED_DUMPVARS`. Если вывод прерван или содержит метки разных целей, анализатор отклонит журнал. На проверенных ревизиях переменная `TARGET_RELEASE` в самом выводе Kati пустая. Сценарий отдельно сверяет её в окружении `lunch`.
+
+У AOSP в `PRODUCT_VENDOR_PROPERTIES` есть обязательное `ro.zygote=zygote64` и резервное `ro.zygote?=zygote32`. [Штатный обработчик свойств](https://android.googlesource.com/platform/build/+/874fa586c48ae230ebfcff0df1b9c1b004fa8f7c/tools/post_process_props.py#97) оставляет обязательное значение. На каждой из четырёх целей это правило проверено с реальным списком свойств. Наличие дополнительной записи в другом разделе считается расхождением.
+
 ### Версии в эталонном прогоне
 
 | Компонент | LineageOS | AOSP |
