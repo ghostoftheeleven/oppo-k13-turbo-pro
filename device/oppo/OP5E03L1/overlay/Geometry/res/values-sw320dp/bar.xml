@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Independent scaling of the 40dp design at 360dp smallest width. -->
+<resources>
+    <dimen name="ple110_bar_default">35.56dp</dimen>
+    <dimen name="ple110_bar_portrait">35.56dp</dimen>
+    <dimen name="ple110_bar_landscape">35.56dp</dimen>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <!-- Top-centred reserved area, in pixels at 1280 by 2800. No camera silhouette. -->
+    <string name="ple110_camera_bounds" translatable="false">M-40,0 h80 v142 h-80 Z</string>
+    <string name="ple110_camera_rect" translatable="false">M-40,0 h80 v142 h-80 Z</string>
+    <bool name="ple110_paint_cutout">false</bool>
+    <!-- DisplayShape.fromResources() uses actual dimensions for an empty path.
+         Avoid inheriting the generic vendor 1080 by 2400 outline. -->
+    <string name="ple110_use_display_size" translatable="false"></string>
+    <dimen name="ple110_corner">106px</dimen>
+    <!-- LOS reads height_default directly, while C.58 refers to the portrait resource. -->
+    <dimen name="ple110_bar_default">40dp</dimen>
+    <dimen name="ple110_bar_portrait">40dp</dimen>
+    <dimen name="ple110_bar_landscape">40dp</dimen>
+</resources>

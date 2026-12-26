@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<overlay>
+    <item target="integer/config_defaultRefreshRate" value="@integer/ple110_default_rate" />
+    <item target="integer/config_defaultPeakRefreshRate" value="@integer/ple110_peak_rate" />
+</overlay>

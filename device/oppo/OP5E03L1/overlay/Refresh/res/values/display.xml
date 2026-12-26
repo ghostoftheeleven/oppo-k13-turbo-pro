@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <!-- C.58 project 24067 specifies zero, removing the separate default render vote.
+         There must be a non-zero peak. Real mode selection belongs to Android and HWC. -->
+    <integer name="ple110_default_rate">0</integer>
+    <integer name="ple110_peak_rate">120</integer>
+</resources>

@@ -1,0 +1,12 @@
+// Additional device declarations only. Both inputs are generated locally.
+vintf_compatibility_matrix {
+    name: "ple110_framework_matrix",
+    stem: "compatibility_matrix.ple110.xml",
+    srcs: ["device.xml"],
+}
+
+vintf_compatibility_matrix {
+    name: "ple110_audio_matrix_202504",
+    stem: "compatibility_matrix.ple110.202504.xml",
+    srcs: ["audio_202504.xml"],
+}
