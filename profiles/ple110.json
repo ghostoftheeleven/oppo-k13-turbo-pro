@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "model": "PLE110",
+  "device": "OP5E03L1",
+  "project": "24067",
+  "builds": {
+    "a28": {
+      "ota": "PLE110_11.A.28_0280_202509232209",
+      "android": "15",
+      "display": "PLE110_15.0.2.701(CN01)",
+      "security_patch": "2025-10-01",
+      "vbmeta_sha256": "22d8e7d90930d3c3bdf15fbd32c3e4f470f9436746919d6c9481ae671bf26abd",
+      "vbmeta_bytes": 19712,
+      "images": {
+        "boot": {
+          "size": 100663296,
+          "sha256": "a6e786583a9595880ef458aaba0749cd6bb338143914e45d2d7229683f7dbe1e"
+        },
+        "init_boot": {
+          "size": 8388608,
+          "sha256": "57c2fca7fad95e119d4f85ef10aea59497a8c0334f974a78d6a969971590d12b"
+        },
+        "vendor_boot": {
+          "size": 100663296,
+          "sha256": "2cca69948e0fee01469fc2eba4bd2874ee900ea11f685f4837ec91bd6cfec0fe"
+        },
+        "recovery": {
+          "size": 104857600,
+          "sha256": "d9ae59d2b0e1f57fa6f30f3bce022a46c3447abb21693edb8c4b94d7f34da2c1"
+        },
+        "dtbo": {
+          "size": 25165824,
+          "sha256": "884095b4201dd6c886d210a39b7446e017933ae0d0e0d93eaa62b570684cbb2f"
+        }
+      },
+      "reference_is_downgrade": false,
+      "reference_wipe": false
+    },
+    "c58": {
+      "ota": "PLE110_11.C.58_1580_202609030035",
+      "android": "16",
+      "display": "PLE110_16.0.10.600(CN01)",
+      "security_patch": "2026-09-01",
+      "vbmeta_sha256": "db5cf93c44eda31ad2a8b0e5f077be492b8259fd8944d0054f9cdbb77d8c24ed",
+      "vbmeta_bytes": 19712,
+      "images": {
+        "boot": {
+          "size": 100663296,
+          "sha256": "98db66abd22a951042b4c33306bcf9e5c7cc1b2d863a347a6b0893942bc39b3d"
+        },
+        "init_boot": {
+          "size": 8388608,
+          "sha256": "b9b8bd8338af4dbf3cf6ff16a56c4a69ba88e3746cb1e0e06853c18822ad5aba"
+        },
+        "vendor_boot": {
+          "size": 100663296,
+          "sha256": "56c2a171b7e705721e7772c3a8f8c17c4e9b6fe1ec13b300b80fd70ebafdaaa7"
+        },
+        "recovery": {
+          "size": 104857600,
+          "sha256": "1975a27acebce1bd7ae51f9f4c6c3c48b5ddd86a0957065e68017caa1e10494b"
+        },
+        "dtbo": {
+          "size": 25165824,
+          "sha256": "2ac7036810307dd5b14b3dd88952f4d9fe98af81d5a9773428d8f2f87c54dd89"
+        }
+      },
+      "reference_is_downgrade": true,
+      "reference_wipe": true
+    }
+  }
+}
