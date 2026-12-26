@@ -1,0 +1,49 @@
+diff --git a/core/Makefile b/core/Makefile
+index 832a155..f93cd36 100644
+--- a/core/Makefile
++++ b/core/Makefile
+@@ -1068,2 +1068,22 @@ endif
+ INSTALLED_FILES_OUTSIDE_IMAGES := $(filter-out $(TARGET_RAMDISK_OUT)/%, $(INSTALLED_FILES_OUTSIDE_IMAGES))
++# Compression settings are also needed for recovery when the boot ramdisk image is disabled.
++ifeq ($(BOARD_RAMDISK_USE_LZ4),true)
++# -l enables the legacy format used by the Linux kernel
++COMPRESSION_COMMAND_DEPS := $(LZ4)
++COMPRESSION_COMMAND := $(LZ4) -l -12 --favor-decSpeed
++RAMDISK_EXT := .lz4
++else ifeq ($(BOARD_RAMDISK_USE_XZ),true)
++COMPRESSION_COMMAND_DEPS := $(XZ)
++COMPRESSION_COMMAND := $(XZ) -f -c --check=crc32 --lzma2=dict=32MiB
++RAMDISK_EXT := .xz
++else ifeq ($(BOARD_RAMDISK_USE_LZMA),true)
++COMPRESSION_COMMAND_DEPS := $(LZMA)
++COMPRESSION_COMMAND := $(LZMA) -f -c
++RAMDISK_EXT := .lz
++else
++COMPRESSION_COMMAND_DEPS := $(GZIP)
++COMPRESSION_COMMAND := $(GZIP)
++RAMDISK_EXT := .gz
++endif
++
+ ifdef BUILDING_RAMDISK_IMAGE
+@@ -1200,21 +1220,2 @@ endif
+
+-ifeq ($(BOARD_RAMDISK_USE_LZ4),true)
+-# -l enables the legacy format used by the Linux kernel
+-COMPRESSION_COMMAND_DEPS := $(LZ4)
+-COMPRESSION_COMMAND := $(LZ4) -l -12 --favor-decSpeed
+-RAMDISK_EXT := .lz4
+-else ifeq ($(BOARD_RAMDISK_USE_XZ),true)
+-COMPRESSION_COMMAND_DEPS := $(XZ)
+-COMPRESSION_COMMAND := $(XZ) -f -c --check=crc32 --lzma2=dict=32MiB
+-RAMDISK_EXT := .xz
+-else ifeq ($(BOARD_RAMDISK_USE_LZMA),true)
+-COMPRESSION_COMMAND_DEPS := $(LZMA)
+-COMPRESSION_COMMAND := $(LZMA) -f -c
+-RAMDISK_EXT := .lz
+-else
+-COMPRESSION_COMMAND_DEPS := $(GZIP)
+-COMPRESSION_COMMAND := $(GZIP)
+-RAMDISK_EXT := .gz
+-endif
+-
+ # This file contains /dev nodes description added to the generic ramdisk

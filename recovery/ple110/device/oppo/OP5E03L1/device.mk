@@ -1,5 +1,5 @@
-# Match the first Android version shipped on PLE110. TeamWin's own platform is AP2A.
-PRODUCT_SHIPPING_API_LEVEL := 35
+# AP2A in the twrp-14.1 tree supports system SDK versions only through 34.
+PRODUCT_SHIPPING_API_LEVEL := 34
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 PRODUCT_USE_DYNAMIC_PARTITION_SIZE := true
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/vabc_features.mk)

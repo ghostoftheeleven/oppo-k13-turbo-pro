@@ -27,7 +27,17 @@ BOARD_AVB_RECOVERY_ADD_HASH_FOOTER_ARGS += --hash_algorithm sha256
 
 AB_OTA_UPDATER := true
 AB_OTA_PARTITIONS := recovery
+
+# Match the real separate logical partitions without building their images here.
+TARGET_COPY_OUT_VENDOR := vendor
+BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := erofs
+TARGET_COPY_OUT_PRODUCT := product
+BOARD_PRODUCTIMAGE_FILE_SYSTEM_TYPE := erofs
+TARGET_COPY_OUT_SYSTEM_EXT := system_ext
+BOARD_SYSTEM_EXTIMAGE_FILE_SYSTEM_TYPE := erofs
 TARGET_RECOVERY_FSTAB := device/oppo/OP5E03L1/recovery.fstab
+# TWRP copies this into the ramdisk even when crypto support is disabled.
+TARGET_RECOVERY_DEVICE_MODULES := task_profiles.json
 BOARD_HAS_NO_REAL_SDCARD := true
 
 # Conservative lab UI. No storage, OEM touch services or crypto modules are supplied.
