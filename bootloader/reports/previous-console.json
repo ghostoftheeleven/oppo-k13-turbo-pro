@@ -1,0 +1,616 @@
+{
+  "bootloader_executed": false,
+  "cause_of_return": null,
+  "device_accessed": false,
+  "format": "ple110-previous-console-qemu-1",
+  "metadata_and_properties_synthetic": true,
+  "pstore_from_previous_guest_boot": true,
+  "real_android_boot": false,
+  "samples": {
+    "a28": {
+      "bootstat_rc_sha256": "fddcd823ddcde967e358a8412eb6ea8ce66a0051e608fc5939dd03075338a55d",
+      "cases": {
+        "both_retained": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": "reboot,fastboot"
+            },
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "both_retained"
+        },
+        "early_fastboot": {
+          "bootstat": {
+            "boot_reason_id": 196,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "reboot,fastboot",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "reboot,fastboot",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "early_fastboot"
+        },
+        "early_generic": {
+          "bootstat": {
+            "boot_reason_id": 4,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "reboot",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "ro_after_record": "reboot",
+            "ro_after_set": "reboot",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "early_generic"
+        },
+        "history_only": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "",
+              "persistent": ""
+            },
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "history_only"
+        },
+        "ordinary_exit": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "reboot,from_fastboot",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "ro_after_record": "reboot,from_fastboot",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "reboot,from_fastboot",
+            "system_boot_reason_id": 1
+          },
+          "kernel_argument": "from_fastboot",
+          "previous_console_last_64_kib": [
+            "kernel_from_fastboot",
+            "kernel_restart_seen",
+            "ordinary_fastbootd_exit"
+          ],
+          "recovery_case": "ordinary_exit",
+          "second_boot_fixture": "retained_file"
+        },
+        "retained_file": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "retained_file"
+        },
+        "retained_property": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "",
+              "persistent": "reboot,fastboot"
+            },
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "retained_property"
+        },
+        "updated_file": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "bootloader",
+              "persistent": "reboot,fastboot"
+            },
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "updated_file"
+        },
+        "userspace": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "recovery",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "ro_after_record": "recovery",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "recovery",
+            "system_boot_reason_id": 3
+          },
+          "kernel_argument": "recovery",
+          "previous_console_last_64_kib": [
+            "kernel_recovery",
+            "kernel_restart_seen",
+            "request_fastboot"
+          ],
+          "recovery_case": "userspace",
+          "second_boot_fixture": "retained_file"
+        }
+      },
+      "kernel_sha256": "898121f1adabb7a2982d070747c05184d45057ac263192037f0b8190f214b222",
+      "system_files_sha256": {
+        "system/bin/bootstat": "59553a9fe8214d82f9398d509f9d0386b262712e6e0b2d907e7cf3242c4c1d40",
+        "system/lib64/bs-libs/libbase.so": "04d1c291f1f2a696b4a8149ef4a0645a3a6053b4ed2e12370b2a3a2db18e75a4",
+        "system/lib64/libstatslog.so": "b5a222cdef999ba73bdb78e99a9c2c86b1b147830e01246c96c2e0dda37599c9",
+        "system/lib64/libstatspull.so": "6b76b736451aa7d2cc1d6fb607e6a959ad88c400dc2ab71d6292cb37b590af61",
+        "system/lib64/libstatssocket.so": "e62a86bdbf8adb3414eae9ba2806f8b7767c2d69212f80554c4c72809c782e15"
+      }
+    },
+    "c58": {
+      "bootstat_rc_sha256": "fddcd823ddcde967e358a8412eb6ea8ce66a0051e608fc5939dd03075338a55d",
+      "cases": {
+        "both_retained": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": "reboot,fastboot"
+            },
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "both_retained"
+        },
+        "early_fastboot": {
+          "bootstat": {
+            "boot_reason_id": 196,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "reboot,fastboot",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "reboot,fastboot",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "early_fastboot"
+        },
+        "early_generic": {
+          "bootstat": {
+            "boot_reason_id": 4,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "reboot",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "ro_after_record": "reboot",
+            "ro_after_set": "reboot",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "early_generic"
+        },
+        "history_only": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "",
+              "persistent": ""
+            },
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "history_only"
+        },
+        "ordinary_exit": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "reboot,from_fastboot",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "ro_after_record": "reboot,from_fastboot",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "reboot,from_fastboot",
+            "system_boot_reason_id": 1
+          },
+          "kernel_argument": "from_fastboot",
+          "previous_console_last_64_kib": [
+            "kernel_from_fastboot",
+            "kernel_restart_seen",
+            "ordinary_fastbootd_exit"
+          ],
+          "recovery_case": "ordinary_exit",
+          "second_boot_fixture": "retained_file"
+        },
+        "retained_file": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "retained_file"
+        },
+        "retained_property": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "",
+              "persistent": "reboot,fastboot"
+            },
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "retained_property"
+        },
+        "updated_file": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "bootloader",
+              "persistent": "reboot,fastboot"
+            },
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "kernel_argument": "bootloader",
+          "previous_console_last_64_kib": [
+            "bcb_attempt",
+            "init_bootloader_target",
+            "init_dispatch",
+            "kernel_bootloader",
+            "kernel_restart_seen",
+            "property_request",
+            "sender_fastbootd"
+          ],
+          "recovery_case": "via_recovery",
+          "second_boot_fixture": "updated_file"
+        },
+        "userspace": {
+          "bootstat": {
+            "boot_reason_id": 0,
+            "history": [
+              "recovery",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "console_target": "",
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "ro_after_record": "recovery",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "recovery",
+            "system_boot_reason_id": 3
+          },
+          "kernel_argument": "recovery",
+          "previous_console_last_64_kib": [
+            "kernel_recovery",
+            "kernel_restart_seen",
+            "request_fastboot"
+          ],
+          "recovery_case": "userspace",
+          "second_boot_fixture": "retained_file"
+        }
+      },
+      "kernel_sha256": "ee5ee448d2985eeeb7a8b5ad2e1efc34eeb410a8beae0ab484504d739124d613",
+      "system_files_sha256": {
+        "system/bin/bootstat": "f6972db26a237864923594005c9862dfe8d8040c9ddea2cce9bba742ece32ee4",
+        "system/lib64/bs-libs/libbase.so": "75be12ee5ead47c929dabe23ea5572c755f8ec15245f43fa729c30b93584c0f7",
+        "system/lib64/libstatslog.so": "3daf45f78bd7195a4b656607c33b26f74687876279f60c48b84d21c0c0c583c0",
+        "system/lib64/libstatspull.so": "5734dc2228f804acd03d70e2da60152e3bb56a9558bfe09c27174e94df42385b",
+        "system/lib64/libstatssocket.so": "26acec2bdf278ea886606b34b5fa4906da26355a53fbe6fbeb2ed97fd020244f"
+      }
+    }
+  },
+  "test_sink_sha256": "aebb7efcf0914655fa80f2da6e6ed22f167d2d59df2ac9cfea18f634691e4018"
+}

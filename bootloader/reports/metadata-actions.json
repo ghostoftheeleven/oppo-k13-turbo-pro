@@ -1,0 +1,615 @@
+{
+  "bootloader_executed": false,
+  "cause_of_return": null,
+  "device_accessed": false,
+  "device_metadata_mounted": null,
+  "format": "ple110-metadata-actions-1",
+  "full_oem_startup": false,
+  "observer_sha256": "bdf1dbf6a661defff2dfb49b7c7d587a3afe4c8f7bf75f499e5a966b2ad6e1ff",
+  "persistence_after_reset_tested": false,
+  "physical_storage_attached": false,
+  "samples": {
+    "a28": {
+      "cases": {
+        "available_only": {
+          "f2fs_mounts_observed": 0,
+          "first_stage_skipped": true,
+          "mount_and_seed_visible": {
+            "before_fastbootd": false,
+            "shutdown": false,
+            "start": false
+          },
+          "preconnected_by_test": false,
+          "raw_seed_matches_at_shutdown": true,
+          "seed_verified_in_guest": true,
+          "shutdown": {
+            "fixture": {
+              "metadata": "absent",
+              "path": "via_recovery",
+              "props": false
+            },
+            "guest_enforcing_marker": true,
+            "guest_labels_before_request": {
+              "meta_dir": "missing",
+              "meta_file": "missing",
+              "prop_dir": "missing",
+              "prop_file": "missing"
+            },
+            "guest_permissive_marker": true,
+            "guest_response": "OKAYRebooting bootloader",
+            "kernel_argument": "bootloader",
+            "metadata_after_close": null,
+            "metadata_open_enoent": true,
+            "observations": [
+              {
+                "metadata": "missing",
+                "oplus": "missing",
+                "persistent": "missing",
+                "stage": "start",
+                "sw": "missing"
+              },
+              {
+                "metadata": "missing",
+                "oplus": "missing",
+                "persistent": "missing",
+                "stage": "shutdown",
+                "sw": "missing"
+              }
+            ],
+            "powerctl": "reboot,bootloader",
+            "property_rename_denied": false,
+            "property_temp_file_missing": true,
+            "readback_status": "open_enoent",
+            "sender_pid_matches_service": true,
+            "sender_uids": {
+              "effective": 0,
+              "filesystem": 0,
+              "real": 0,
+              "saved": 0
+            },
+            "snapshot_print_after_kernel_message": null,
+            "temporary_data_mount": true
+          },
+          "stock_actions": {
+            "binder_services_complete": false,
+            "default_services_missing": [
+              "hwservicemanager",
+              "irsc_util",
+              "vndservicemanager"
+            ],
+            "guest_bootdevice_property_missing": true,
+            "parsed_additional_scripts": [
+              "init.recovery.qcom.rc",
+              "system/etc/init.aging.rc",
+              "system/etc/init/snapuserd.rc"
+            ],
+            "phoenix_recovery_pid_matched_until_shutdown": true,
+            "stock_lines_retained": true,
+            "test_receiver": "bootloader"
+          }
+        },
+        "mounted_control": {
+          "f2fs_mounts_observed": 1,
+          "first_stage_skipped": true,
+          "mount_and_seed_visible": {
+            "before_fastbootd": true,
+            "shutdown": true,
+            "start": true
+          },
+          "preconnected_by_test": true,
+          "raw_seed_matches_at_shutdown": null,
+          "seed_verified_in_guest": true,
+          "shutdown": {
+            "fixture": {
+              "metadata": "old",
+              "path": "via_recovery",
+              "props": false
+            },
+            "guest_enforcing_marker": true,
+            "guest_labels_before_request": {
+              "meta_dir": "different",
+              "meta_file": "different",
+              "prop_dir": "missing",
+              "prop_file": "missing"
+            },
+            "guest_permissive_marker": true,
+            "guest_response": "OKAYRebooting bootloader",
+            "kernel_argument": "bootloader",
+            "metadata_after_close": "bootloader",
+            "metadata_open_enoent": false,
+            "observations": [
+              {
+                "metadata": "reboot,fastboot",
+                "oplus": "missing",
+                "persistent": "missing",
+                "stage": "start",
+                "sw": "missing"
+              },
+              {
+                "metadata": "reboot,fastboot",
+                "oplus": "missing",
+                "persistent": "missing",
+                "stage": "shutdown",
+                "sw": "missing"
+              },
+              {
+                "metadata": "bootloader",
+                "oplus": "missing",
+                "persistent": "missing",
+                "stage": "metadata",
+                "sw": "missing"
+              }
+            ],
+            "powerctl": "reboot,bootloader",
+            "property_rename_denied": false,
+            "property_temp_file_missing": true,
+            "readback_status": "observed",
+            "sender_pid_matches_service": true,
+            "sender_uids": {
+              "effective": 0,
+              "filesystem": 0,
+              "real": 0,
+              "saved": 0
+            },
+            "snapshot_print_after_kernel_message": false,
+            "temporary_data_mount": true
+          },
+          "stock_actions": {
+            "binder_services_complete": false,
+            "default_services_missing": [
+              "hwservicemanager",
+              "irsc_util",
+              "vndservicemanager"
+            ],
+            "guest_bootdevice_property_missing": true,
+            "parsed_additional_scripts": [
+              "init.recovery.qcom.rc",
+              "system/etc/init.aging.rc",
+              "system/etc/init/snapuserd.rc"
+            ],
+            "phoenix_recovery_pid_matched_until_shutdown": true,
+            "stock_lines_retained": true,
+            "test_receiver": "bootloader"
+          }
+        }
+      },
+      "kernel_sha256": "898121f1adabb7a2982d070747c05184d45057ac263192037f0b8190f214b222",
+      "phoenix_recovery_sha256": "39ac2d666039a523142d33e39a2c4c5006312442567aa9d676dbbb3250e1bffc",
+      "recovery_sha256": {
+        "sepolicy": "422353569acabbbb87e16b6d985ab97e055a711b996f677ebfde4be14c1300b1",
+        "system/bin/fastbootd": "8c9d20392f40a002eb20f173d8e5d883104db1ba41bc533a5b8d258513d7250c",
+        "system/bin/init": "a3d01a65d5e5ca65ec9c5fb7437d11b1e1ceb34925305c596ccd2de094d4c33c",
+        "system/bin/recovery": "47852a869396683d58add205e42250ea02d32682d2a282c71e60dbed047c4988"
+      },
+      "stock_sources": {
+        "init_boot": {
+          "directories": [
+            "metadata"
+          ],
+          "ramdisk_sha256": "9f74f7e17b966eb0f4adbc6328f95beffcd6d69fee90353187d81df3656e762a",
+          "scripts": {
+            "system/etc/init/snapuserd.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "3a6966f87823b2726a231e7244adf78ad91d581bf4e8b1580630ebb82cc6c498"
+            }
+          },
+          "tables": {}
+        },
+        "recovery": {
+          "directories": [
+            "metadata"
+          ],
+          "ramdisk_sha256": "29047a44b159db93c1043dc4a14f6b1430fc80daa59c6279862a8ee828a71198",
+          "scripts": {
+            "etc/init.aging.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "80a9b2012a4ab0806cdaddbad52c7019754b5b4cf55cffb4bb152e5b6da7d18f"
+            },
+            "init.recovery.qcom.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "d546b0cac17a7b00e63d4a2e24d6dfe99fe4cf517551e64016ae55c53312ae60"
+            },
+            "sbin/check_file_contexts.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "ff6419cc2d73f1ff18c1558187a038bb1973e26858e452162ba98a220d1f4605"
+            },
+            "sbin/get_system_md5.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "47e80d909cb1b3b30cb7571f48fee6150ee814ff7707f796b407ba580fdf240d"
+            },
+            "sbin/oplus_operate_data.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "57f4c571993f818c3f4578f07d0a21bcdd86ada8c8fdbc6f360788cef9a56e95"
+            },
+            "sbin/oplus_update_script.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "9090c0beee426baba956e992d4ff5a2af7c9419d2fb81fbbe1164ca3c1285d47"
+            },
+            "sbin/release_root.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "66aaab881908cbf530ad2edf9213d845023faa76d4d8ffaa860f873e5f32ad1f"
+            },
+            "system/bin/init.oplus.bsp_cpu_dvfs.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "f983110323655a66b1e6df53a3444c263afbc1a9742ba8229c2a6845e5d04710"
+            },
+            "system/bin/init.oplus.bsp_ddr_freq_check.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "a890a5b83217ab6e03496a3422c49aae4dac50c48b474690e8798d0b9410523f"
+            },
+            "system/bin/init.oplus.bsp_ddr_vcorefs.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "3b6ec664d5b5f7c1e39437f5ea7d295295547a9ea06c2edf51bb3be60b047576"
+            },
+            "system/etc/init.aging.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "80a9b2012a4ab0806cdaddbad52c7019754b5b4cf55cffb4bb152e5b6da7d18f"
+            },
+            "system/etc/init/hw/init.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "6fa3ea75e863c3d42ac54f62e3f5546d9bd069bc764949f365dcf4286b62bbd4"
+            },
+            "system/etc/ueventd.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "014148b4e8fc6073590cbcceea41cbcc9202f9b5087e393f85952063ad9f6746"
+            },
+            "ueventd.qcom.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "06baecc132017c1fa429e439d7700acfa399ac5363d23e7c2397178986f0f203"
+            },
+            "vendor/bin/init.qti.qcv.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "8ef855eb3c24676028fdb613ebbff60e18c0dfd73262bfefc376ffd1e6d87110"
+            }
+          },
+          "tables": {
+            "etc/recovery.fstab": {
+              "first_stage_mount": true,
+              "fstype": "f2fs",
+              "sha256": "ee6b5eb2c3bc23296ab5fc9cef8e6889fcd0ad1ad5028da19e443503bded987c"
+            },
+            "system/etc/recovery.fstab": {
+              "first_stage_mount": true,
+              "fstype": "f2fs",
+              "sha256": "ee6b5eb2c3bc23296ab5fc9cef8e6889fcd0ad1ad5028da19e443503bded987c"
+            }
+          }
+        },
+        "vendor_boot": {
+          "directories": [],
+          "ramdisk_sha256": "f8a144c92cd96a4ccc9d037532ba96629acfa0d632f77145c7f9e36375cc7832",
+          "scripts": {},
+          "tables": {
+            "first_stage_ramdisk/fstab.qcom": {
+              "first_stage_mount": true,
+              "fstype": "f2fs",
+              "sha256": "e738b98de2bf328f3a83ddf1d6b0fa823abedd750932220df55a91dd584b127a"
+            }
+          }
+        }
+      },
+      "toybox_sha256": "e1de1c73f24e053055cf648613efd5f9e7c184dc38ed3c2cff48de622eb61a75"
+    },
+    "c58": {
+      "cases": {
+        "available_only": {
+          "f2fs_mounts_observed": 0,
+          "first_stage_skipped": true,
+          "mount_and_seed_visible": {
+            "before_fastbootd": false,
+            "shutdown": false,
+            "start": false
+          },
+          "preconnected_by_test": false,
+          "raw_seed_matches_at_shutdown": true,
+          "seed_verified_in_guest": true,
+          "shutdown": {
+            "fixture": {
+              "metadata": "absent",
+              "path": "via_recovery",
+              "props": false
+            },
+            "guest_enforcing_marker": true,
+            "guest_labels_before_request": {
+              "meta_dir": "missing",
+              "meta_file": "missing",
+              "prop_dir": "missing",
+              "prop_file": "missing"
+            },
+            "guest_permissive_marker": true,
+            "guest_response": "OKAYRebooting bootloader",
+            "kernel_argument": "bootloader",
+            "metadata_after_close": null,
+            "metadata_open_enoent": true,
+            "observations": [
+              {
+                "metadata": "missing",
+                "oplus": "missing",
+                "persistent": "missing",
+                "stage": "start",
+                "sw": "missing"
+              },
+              {
+                "metadata": "missing",
+                "oplus": "missing",
+                "persistent": "missing",
+                "stage": "shutdown",
+                "sw": "missing"
+              }
+            ],
+            "powerctl": "reboot,bootloader",
+            "property_rename_denied": false,
+            "property_temp_file_missing": true,
+            "readback_status": "open_enoent",
+            "sender_pid_matches_service": true,
+            "sender_uids": {
+              "effective": 0,
+              "filesystem": 0,
+              "real": 0,
+              "saved": 0
+            },
+            "snapshot_print_after_kernel_message": null,
+            "temporary_data_mount": true
+          },
+          "stock_actions": {
+            "binder_services_complete": false,
+            "default_services_missing": [
+              "hwservicemanager",
+              "irsc_util",
+              "vndservicemanager"
+            ],
+            "guest_bootdevice_property_missing": true,
+            "parsed_additional_scripts": [
+              "init.recovery.qcom.rc",
+              "system/etc/init.aging.rc",
+              "system/etc/init/snapuserd.rc"
+            ],
+            "phoenix_recovery_pid_matched_until_shutdown": true,
+            "stock_lines_retained": true,
+            "test_receiver": "bootloader"
+          }
+        },
+        "mounted_control": {
+          "f2fs_mounts_observed": 1,
+          "first_stage_skipped": true,
+          "mount_and_seed_visible": {
+            "before_fastbootd": true,
+            "shutdown": true,
+            "start": true
+          },
+          "preconnected_by_test": true,
+          "raw_seed_matches_at_shutdown": null,
+          "seed_verified_in_guest": true,
+          "shutdown": {
+            "fixture": {
+              "metadata": "old",
+              "path": "via_recovery",
+              "props": false
+            },
+            "guest_enforcing_marker": true,
+            "guest_labels_before_request": {
+              "meta_dir": "different",
+              "meta_file": "different",
+              "prop_dir": "missing",
+              "prop_file": "missing"
+            },
+            "guest_permissive_marker": true,
+            "guest_response": "OKAYRebooting bootloader",
+            "kernel_argument": "bootloader",
+            "metadata_after_close": "bootloader",
+            "metadata_open_enoent": false,
+            "observations": [
+              {
+                "metadata": "reboot,fastboot",
+                "oplus": "missing",
+                "persistent": "missing",
+                "stage": "start",
+                "sw": "missing"
+              },
+              {
+                "metadata": "reboot,fastboot",
+                "oplus": "missing",
+                "persistent": "missing",
+                "stage": "shutdown",
+                "sw": "missing"
+              },
+              {
+                "metadata": "bootloader",
+                "oplus": "missing",
+                "persistent": "missing",
+                "stage": "metadata",
+                "sw": "missing"
+              }
+            ],
+            "powerctl": "reboot,bootloader",
+            "property_rename_denied": false,
+            "property_temp_file_missing": true,
+            "readback_status": "observed",
+            "sender_pid_matches_service": true,
+            "sender_uids": {
+              "effective": 0,
+              "filesystem": 0,
+              "real": 0,
+              "saved": 0
+            },
+            "snapshot_print_after_kernel_message": false,
+            "temporary_data_mount": true
+          },
+          "stock_actions": {
+            "binder_services_complete": false,
+            "default_services_missing": [
+              "hwservicemanager",
+              "irsc_util",
+              "vndservicemanager"
+            ],
+            "guest_bootdevice_property_missing": true,
+            "parsed_additional_scripts": [
+              "init.recovery.qcom.rc",
+              "system/etc/init.aging.rc",
+              "system/etc/init/snapuserd.rc"
+            ],
+            "phoenix_recovery_pid_matched_until_shutdown": true,
+            "stock_lines_retained": true,
+            "test_receiver": "bootloader"
+          }
+        }
+      },
+      "kernel_sha256": "ee5ee448d2985eeeb7a8b5ad2e1efc34eeb410a8beae0ab484504d739124d613",
+      "phoenix_recovery_sha256": "39ac2d666039a523142d33e39a2c4c5006312442567aa9d676dbbb3250e1bffc",
+      "recovery_sha256": {
+        "sepolicy": "eacfd7eb7b8d1be85be2cc1b48c805237745d802d9afb56eb7e099d838a3073d",
+        "system/bin/fastbootd": "76fddfbe195ed8181b3096349eddc38a776c9c755f626e66f38e60551fc6aa9e",
+        "system/bin/init": "2fc9748dbfc90b4995dde3ff59a02bc96019b11e9bd55a8c5bd19e6583d406ef",
+        "system/bin/recovery": "d0d0aacbd57e8c7f37e45f9b5758a1d89df15c9a59ab50930f847a7ca2de019b"
+      },
+      "stock_sources": {
+        "init_boot": {
+          "directories": [
+            "metadata"
+          ],
+          "ramdisk_sha256": "90859bdaf8ac2e7ad7dcbe7e7d38a682e5e755d1958783f65953f7b251dd9827",
+          "scripts": {
+            "system/etc/init/snapuserd.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "3a6966f87823b2726a231e7244adf78ad91d581bf4e8b1580630ebb82cc6c498"
+            }
+          },
+          "tables": {}
+        },
+        "recovery": {
+          "directories": [
+            "metadata"
+          ],
+          "ramdisk_sha256": "c7e68a590f6fcb316d26cf26e48ad7dad1dfd7d96f0216e28b24fe46609260fe",
+          "scripts": {
+            "etc/init.aging.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "80a9b2012a4ab0806cdaddbad52c7019754b5b4cf55cffb4bb152e5b6da7d18f"
+            },
+            "init.recovery.qcom.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "d546b0cac17a7b00e63d4a2e24d6dfe99fe4cf517551e64016ae55c53312ae60"
+            },
+            "sbin/check_file_contexts.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "ff6419cc2d73f1ff18c1558187a038bb1973e26858e452162ba98a220d1f4605"
+            },
+            "sbin/get_system_md5.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "47e80d909cb1b3b30cb7571f48fee6150ee814ff7707f796b407ba580fdf240d"
+            },
+            "sbin/oplus_operate_data.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "57f4c571993f818c3f4578f07d0a21bcdd86ada8c8fdbc6f360788cef9a56e95"
+            },
+            "sbin/oplus_update_script.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "9090c0beee426baba956e992d4ff5a2af7c9419d2fb81fbbe1164ca3c1285d47"
+            },
+            "sbin/release_root.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "66aaab881908cbf530ad2edf9213d845023faa76d4d8ffaa860f873e5f32ad1f"
+            },
+            "system/bin/init.oplus.bsp_cpu_dvfs.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "f983110323655a66b1e6df53a3444c263afbc1a9742ba8229c2a6845e5d04710"
+            },
+            "system/bin/init.oplus.bsp_ddr_freq_check.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "a890a5b83217ab6e03496a3422c49aae4dac50c48b474690e8798d0b9410523f"
+            },
+            "system/bin/init.oplus.bsp_ddr_vcorefs.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "3b6ec664d5b5f7c1e39437f5ea7d295295547a9ea06c2edf51bb3be60b047576"
+            },
+            "system/etc/init.aging.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "80a9b2012a4ab0806cdaddbad52c7019754b5b4cf55cffb4bb152e5b6da7d18f"
+            },
+            "system/etc/init/hw/init.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "72eba5332f40ecabde94bf66f685009a6efe12dc80d0229a5d09d42d7517b9af"
+            },
+            "system/etc/ueventd.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "014148b4e8fc6073590cbcceea41cbcc9202f9b5087e393f85952063ad9f6746"
+            },
+            "ueventd.qcom.rc": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "06baecc132017c1fa429e439d7700acfa399ac5363d23e7c2397178986f0f203"
+            },
+            "vendor/bin/init.qti.qcv.sh": {
+              "metadata_lines": 0,
+              "mount_all": 0,
+              "sha256": "8ef855eb3c24676028fdb613ebbff60e18c0dfd73262bfefc376ffd1e6d87110"
+            }
+          },
+          "tables": {
+            "etc/recovery.fstab": {
+              "first_stage_mount": true,
+              "fstype": "f2fs",
+              "sha256": "ee6b5eb2c3bc23296ab5fc9cef8e6889fcd0ad1ad5028da19e443503bded987c"
+            },
+            "system/etc/recovery.fstab": {
+              "first_stage_mount": true,
+              "fstype": "f2fs",
+              "sha256": "ee6b5eb2c3bc23296ab5fc9cef8e6889fcd0ad1ad5028da19e443503bded987c"
+            }
+          }
+        },
+        "vendor_boot": {
+          "directories": [],
+          "ramdisk_sha256": "093c576baa0bb88cbec5350eb4970611b9e4e6ee1b1452c707b0ef009860f74c",
+          "scripts": {},
+          "tables": {
+            "first_stage_ramdisk/fstab.qcom": {
+              "first_stage_mount": true,
+              "fstype": "f2fs",
+              "sha256": "ae9448064898d1b25e7c2835dd6b76e4854cba265cdb89a502ca6d1ad412df6c"
+            }
+          }
+        }
+      },
+      "toybox_sha256": "e1de1c73f24e053055cf648613efd5f9e7c184dc38ed3c2cff48de622eb61a75"
+    }
+  },
+  "sink_sha256": "aebb7efcf0914655fa80f2da6e6ed22f167d2d59df2ac9cfea18f634691e4018",
+  "synthetic_inputs_only": true,
+  "volume": {
+    "bytes": 67108864,
+    "filesystem": "f2fs",
+    "initial_reason": "reboot,fastboot",
+    "one_seed_for_all_guests": true
+  }
+}

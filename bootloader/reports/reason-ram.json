@@ -1,0 +1,366 @@
+{
+  "bootloader_executed": false,
+  "cause_of_return": null,
+  "device_accessed": false,
+  "device_metadata_writable": null,
+  "format": "ple110-recovery-reason-ram-1",
+  "observer_sha256": "57cb18165ea1345d0a09d002ef37e2206e228dde12f1559df960c9906ecbf06b",
+  "persistence_after_reset_tested": false,
+  "real_data_or_metadata_mounted": false,
+  "samples": {
+    "a28": {
+      "cases": {
+        "ordinary_control": {
+          "fixture": {
+            "metadata": "old",
+            "path": "ordinary_exit",
+            "props": false
+          },
+          "guest_enforcing_marker": true,
+          "guest_labels_before_request": {
+            "meta_dir": "ram-root",
+            "meta_file": "ram-root",
+            "prop_dir": "missing",
+            "prop_file": "missing"
+          },
+          "guest_permissive_marker": true,
+          "guest_response": "OKAYRebooting",
+          "kernel_argument": "from_fastboot",
+          "metadata_after_close": "reboot,from_fastboot",
+          "metadata_open_enoent": false,
+          "observations": [
+            {
+              "metadata": "reboot,fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "start",
+              "sw": "missing"
+            },
+            {
+              "metadata": "reboot,fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "shutdown",
+              "sw": "missing"
+            },
+            {
+              "metadata": "reboot,from_fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "metadata",
+              "sw": "missing"
+            }
+          ],
+          "powerctl": "reboot,from_fastboot",
+          "property_rename_denied": false,
+          "property_temp_file_missing": true,
+          "readback_status": "observed",
+          "sender_pid_matches_service": true,
+          "sender_uids": {
+            "effective": 0,
+            "filesystem": 0,
+            "real": 0,
+            "saved": 0
+          },
+          "snapshot_print_after_kernel_message": false,
+          "temporary_data_mount": true
+        },
+        "recovery_replace": {
+          "fixture": {
+            "metadata": "old",
+            "path": "via_recovery",
+            "props": false
+          },
+          "guest_enforcing_marker": true,
+          "guest_labels_before_request": {
+            "meta_dir": "ram-root",
+            "meta_file": "ram-root",
+            "prop_dir": "missing",
+            "prop_file": "missing"
+          },
+          "guest_permissive_marker": true,
+          "guest_response": "OKAYRebooting bootloader",
+          "kernel_argument": "bootloader",
+          "metadata_after_close": "bootloader",
+          "metadata_open_enoent": false,
+          "observations": [
+            {
+              "metadata": "reboot,fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "start",
+              "sw": "missing"
+            },
+            {
+              "metadata": "reboot,fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "shutdown",
+              "sw": "missing"
+            },
+            {
+              "metadata": "bootloader",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "metadata",
+              "sw": "missing"
+            }
+          ],
+          "powerctl": "reboot,bootloader",
+          "property_rename_denied": false,
+          "property_temp_file_missing": true,
+          "readback_status": "observed",
+          "sender_pid_matches_service": true,
+          "sender_uids": {
+            "effective": 0,
+            "filesystem": 0,
+            "real": 0,
+            "saved": 0
+          },
+          "snapshot_print_after_kernel_message": false,
+          "temporary_data_mount": true
+        },
+        "userspace_control": {
+          "fixture": {
+            "metadata": "directory",
+            "path": "userspace",
+            "props": false
+          },
+          "guest_enforcing_marker": true,
+          "guest_labels_before_request": {
+            "meta_dir": "ram-root",
+            "meta_file": "missing",
+            "prop_dir": "missing",
+            "prop_file": "missing"
+          },
+          "guest_permissive_marker": true,
+          "guest_response": "OKAYRebooting fastboot",
+          "kernel_argument": "recovery",
+          "metadata_after_close": "reboot,fastboot",
+          "metadata_open_enoent": false,
+          "observations": [
+            {
+              "metadata": "missing",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "start",
+              "sw": "missing"
+            },
+            {
+              "metadata": "missing",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "shutdown",
+              "sw": "missing"
+            },
+            {
+              "metadata": "reboot,fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "metadata",
+              "sw": "missing"
+            }
+          ],
+          "powerctl": "reboot,fastboot",
+          "property_rename_denied": false,
+          "property_temp_file_missing": true,
+          "readback_status": "observed",
+          "sender_pid_matches_service": true,
+          "sender_uids": {
+            "effective": 0,
+            "filesystem": 0,
+            "real": 0,
+            "saved": 0
+          },
+          "snapshot_print_after_kernel_message": false,
+          "temporary_data_mount": true
+        }
+      },
+      "kernel_sha256": "898121f1adabb7a2982d070747c05184d45057ac263192037f0b8190f214b222",
+      "recovery_sha256": {
+        "sepolicy": "422353569acabbbb87e16b6d985ab97e055a711b996f677ebfde4be14c1300b1",
+        "system/bin/fastbootd": "8c9d20392f40a002eb20f173d8e5d883104db1ba41bc533a5b8d258513d7250c",
+        "system/bin/init": "a3d01a65d5e5ca65ec9c5fb7437d11b1e1ceb34925305c596ccd2de094d4c33c",
+        "system/bin/recovery": "47852a869396683d58add205e42250ea02d32682d2a282c71e60dbed047c4988"
+      }
+    },
+    "c58": {
+      "cases": {
+        "ordinary_control": {
+          "fixture": {
+            "metadata": "old",
+            "path": "ordinary_exit",
+            "props": false
+          },
+          "guest_enforcing_marker": true,
+          "guest_labels_before_request": {
+            "meta_dir": "ram-root",
+            "meta_file": "ram-root",
+            "prop_dir": "missing",
+            "prop_file": "missing"
+          },
+          "guest_permissive_marker": true,
+          "guest_response": "OKAYRebooting",
+          "kernel_argument": "from_fastboot",
+          "metadata_after_close": "reboot,from_fastboot",
+          "metadata_open_enoent": false,
+          "observations": [
+            {
+              "metadata": "reboot,fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "start",
+              "sw": "missing"
+            },
+            {
+              "metadata": "reboot,fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "shutdown",
+              "sw": "missing"
+            },
+            {
+              "metadata": "reboot,from_fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "metadata",
+              "sw": "missing"
+            }
+          ],
+          "powerctl": "reboot,from_fastboot",
+          "property_rename_denied": false,
+          "property_temp_file_missing": true,
+          "readback_status": "observed",
+          "sender_pid_matches_service": true,
+          "sender_uids": {
+            "effective": 0,
+            "filesystem": 0,
+            "real": 0,
+            "saved": 0
+          },
+          "snapshot_print_after_kernel_message": false,
+          "temporary_data_mount": true
+        },
+        "recovery_replace": {
+          "fixture": {
+            "metadata": "old",
+            "path": "via_recovery",
+            "props": false
+          },
+          "guest_enforcing_marker": true,
+          "guest_labels_before_request": {
+            "meta_dir": "ram-root",
+            "meta_file": "ram-root",
+            "prop_dir": "missing",
+            "prop_file": "missing"
+          },
+          "guest_permissive_marker": true,
+          "guest_response": "OKAYRebooting bootloader",
+          "kernel_argument": "bootloader",
+          "metadata_after_close": "bootloader",
+          "metadata_open_enoent": false,
+          "observations": [
+            {
+              "metadata": "reboot,fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "start",
+              "sw": "missing"
+            },
+            {
+              "metadata": "reboot,fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "shutdown",
+              "sw": "missing"
+            },
+            {
+              "metadata": "bootloader",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "metadata",
+              "sw": "missing"
+            }
+          ],
+          "powerctl": "reboot,bootloader",
+          "property_rename_denied": false,
+          "property_temp_file_missing": true,
+          "readback_status": "observed",
+          "sender_pid_matches_service": true,
+          "sender_uids": {
+            "effective": 0,
+            "filesystem": 0,
+            "real": 0,
+            "saved": 0
+          },
+          "snapshot_print_after_kernel_message": false,
+          "temporary_data_mount": true
+        },
+        "userspace_control": {
+          "fixture": {
+            "metadata": "directory",
+            "path": "userspace",
+            "props": false
+          },
+          "guest_enforcing_marker": true,
+          "guest_labels_before_request": {
+            "meta_dir": "ram-root",
+            "meta_file": "missing",
+            "prop_dir": "missing",
+            "prop_file": "missing"
+          },
+          "guest_permissive_marker": true,
+          "guest_response": "OKAYRebooting fastboot",
+          "kernel_argument": "recovery",
+          "metadata_after_close": "reboot,fastboot",
+          "metadata_open_enoent": false,
+          "observations": [
+            {
+              "metadata": "missing",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "start",
+              "sw": "missing"
+            },
+            {
+              "metadata": "missing",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "shutdown",
+              "sw": "missing"
+            },
+            {
+              "metadata": "reboot,fastboot",
+              "oplus": "missing",
+              "persistent": "missing",
+              "stage": "metadata",
+              "sw": "missing"
+            }
+          ],
+          "powerctl": "reboot,fastboot",
+          "property_rename_denied": false,
+          "property_temp_file_missing": true,
+          "readback_status": "observed",
+          "sender_pid_matches_service": true,
+          "sender_uids": {
+            "effective": 0,
+            "filesystem": 0,
+            "real": 0,
+            "saved": 0
+          },
+          "snapshot_print_after_kernel_message": false,
+          "temporary_data_mount": true
+        }
+      },
+      "kernel_sha256": "ee5ee448d2985eeeb7a8b5ad2e1efc34eeb410a8beae0ab484504d739124d613",
+      "recovery_sha256": {
+        "sepolicy": "eacfd7eb7b8d1be85be2cc1b48c805237745d802d9afb56eb7e099d838a3073d",
+        "system/bin/fastbootd": "76fddfbe195ed8181b3096349eddc38a776c9c755f626e66f38e60551fc6aa9e",
+        "system/bin/init": "2fc9748dbfc90b4995dde3ff59a02bc96019b11e9bd55a8c5bd19e6583d406ef",
+        "system/bin/recovery": "d0d0aacbd57e8c7f37e45f9b5758a1d89df15c9a59ab50930f847a7ca2de019b"
+      }
+    }
+  },
+  "sink_sha256": "aebb7efcf0914655fa80f2da6e6ed22f167d2d59df2ac9cfea18f634691e4018",
+  "synthetic_inputs_only": true
+}
