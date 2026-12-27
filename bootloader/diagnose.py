@@ -162,8 +162,10 @@ def fastboot_status(run):
     lines = [s.strip() for s in run(("fastboot", "devices", "-l")).splitlines() if s.strip()]
     match = (
         re.fullmatch(
-            r"[A-Za-z0-9][A-Za-z0-9_.-]{0,99}\s+(?i:fastboot)\s+(usb:[1-9]\d{0,2}-[1-9]\d{0,2}(?:\.[1-9]\d{0,2}){0,6})",
+            r"[A-Za-z0-9][A-Za-z0-9_.-]{0,99}[ \t]+(?P<label>(?i:fastbootd?))[ \t]+"
+            r"(?P<usb>usb:[1-9]\d{0,2}-[1-9]\d{0,2}(?:\.[1-9]\d{0,2}){0,6})",
             lines[0],
+            re.ASCII,
         )
         if len(lines) == 1
         else None
@@ -171,7 +173,7 @@ def fastboot_status(run):
     if not match:
         raise Problem("Нужен ровно один локальный fastboot с USB-путём. Телефон не перезагружался.")
     # Use the enumerated USB path, so the serial never appears in a command line.
-    prefix = ("fastboot", "-s", match[1])
+    prefix = ("fastboot", "-s", match["usb"])
     result = {
         "mode": "fastboot",
         "transport": UNKNOWN,
@@ -184,7 +186,8 @@ def fastboot_status(run):
     if userspace == "yes":
         result["transport"] = "fastbootd"
         return result
-    if userspace != "no":
+    # Never promote a fastbootd listing to bootloader on a conflicting reply.
+    if userspace != "no" or match["label"].lower() == "fastbootd":
         return result
     result["transport"] = "bootloader"
     device = response(run(prefix + ("getvar", "product")), "product", {PHONE["model"], PHONE["device"]})
@@ -228,6 +231,8 @@ def render(info):
         lines.append(f"{labels[key]} — {display.get(value, value)}")
     if info.get("transport") == "fastbootd":
         lines.append("Отвечает пользовательский fastbootd. Допуск загрузчика не проверялся.")
+    elif info.get("transport") == UNKNOWN:
+        lines.append("Режим не подтверждён. Проверка остановлена до запроса модели и допуска.")
     if info.get("lock") == "conflict":
         lines.append("Два признака расходятся. Делать вывод о состоянии загрузчика нельзя.")
     if info.get("unlock_ability") == "1":

@@ -1,6 +1,7 @@
 /.work/
 /.local/
 /out/
+/graphify-out/
 /dist/
 **/__pycache__/
 *.py[cod]

@@ -1,0 +1,74 @@
+{
+  "adbd_executed": false,
+  "android_init_executed": false,
+  "arguments": [
+    "bootloader",
+    "fastboot",
+    null
+  ],
+  "bootloader_entry": null,
+  "bootloader_executed": false,
+  "device_accessed": false,
+  "format": "ple110-stock-reboot-client-2",
+  "guest_selinux_policy_loaded": false,
+  "property_service_simulated": true,
+  "protocol": 2,
+  "root_obtained_on_device": false,
+  "samples": {
+    "a28": {
+      "files_sha256": {
+        "system/bin/linker64": "080efe97019b23980e2d82548ea0e5ea7013e4dec4348bed646599756ff28b67",
+        "system/bin/reboot": "2427bc4e183d401cecdd489d38e562274805b8c7087b26b4777b534862d770b3",
+        "system/lib64/ld-android.so": "a94d4df28aedcb23f6c20b0c4b256fa69280c83e3b518936a58e0b2f73c5ed2a",
+        "system/lib64/libbase.so": "04d1c291f1f2a696b4a8149ef4a0645a3a6053b4ed2e12370b2a3a2db18e75a4",
+        "system/lib64/libc++.so": "794eb8fafd7be35da3725e9ec0b15189c6f4f2544f5b78afd8a647dde5b69195",
+        "system/lib64/libc.so": "b5fa6b2e140e0594ef67cd5fb575a3c042c8fd1b142addb8ba097ce7384f8544",
+        "system/lib64/libcutils.so": "44dad6aaa7806f9f2dd6899046453c4a1d5cb0842973cab412bd6e42ac2664a9",
+        "system/lib64/libdl.so": "7486cbe8ec4bc2aec8f878233d44f1f8cd122afd76528b88729ae8f665e51f5d",
+        "system/lib64/liblog.so": "90ee9c1a13a3c18919c5650553eff3aceba90e3c23f6cae4553da032c4910f3f",
+        "system/lib64/libm.so": "a1c76b5c5648af807f8fd0a3cd229605d0602f53febbe8826307d0d2c19124a4"
+      },
+      "generated_linker_config_missing": true,
+      "kernel_sha256": "898121f1adabb7a2982d070747c05184d45057ac263192037f0b8190f214b222",
+      "powerctl_values": [
+        "reboot,bootloader",
+        "reboot,fastboot",
+        "reboot,shell"
+      ],
+      "uid_0_powerctl_values": [
+        "reboot,bootloader",
+        "reboot,fastboot",
+        "reboot,shell"
+      ]
+    },
+    "c58": {
+      "files_sha256": {
+        "system/bin/linker64": "48b1b212bd6910c2829d7f57394c93e8a01b1012f440da78892e5228fb8d82b6",
+        "system/bin/reboot": "5a9ebe872686d36657093b6e2d0aa13887061323144e40cb2a90045b69f3b605",
+        "system/lib64/ld-android.so": "57b94c03cf5bc41dc33debe8be991ba2467cb857e4e3b95f1512bed3060b6cea",
+        "system/lib64/libbase.so": "75be12ee5ead47c929dabe23ea5572c755f8ec15245f43fa729c30b93584c0f7",
+        "system/lib64/libc++.so": "2267f93b8b3c9d1967f1833d5f71c7312213c43bb291250cf772800763037fb9",
+        "system/lib64/libc.so": "f2101fa7efbb961394dd387a6ed67a480cdcc7871681ccc32e1f2436f1fa7009",
+        "system/lib64/libcutils.so": "4670542c3ca1be9ba7f321643e31aa0ead1b9222d16cc2f0dd2c00bd01d4e0b0",
+        "system/lib64/libdl.so": "40e95b949b6a5125f1c3f7b087b05d108261b52136190a98e039a774163b7c5c",
+        "system/lib64/liblog.so": "c37420a93ede63dded5440abec029a5234067cb113bf0a14ee00cacd1936733c",
+        "system/lib64/libm.so": "1dc887192630fe9b1440a1fecbe0e39bba2f3f0f77ecd93c0cc942b281c0a50d"
+      },
+      "generated_linker_config_missing": true,
+      "kernel_sha256": "ee5ee448d2985eeeb7a8b5ad2e1efc34eeb410a8beae0ab484504d739124d613",
+      "powerctl_values": [
+        "reboot,bootloader",
+        "reboot,fastboot",
+        "reboot,shell"
+      ],
+      "uid_0_powerctl_values": [
+        "reboot,bootloader",
+        "reboot,fastboot",
+        "reboot,shell"
+      ]
+    }
+  },
+  "shell_uid": 2000,
+  "socket": "property_service",
+  "uid_0_socket": "property_service"
+}

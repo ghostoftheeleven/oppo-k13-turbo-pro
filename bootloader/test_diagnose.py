@@ -176,6 +176,38 @@ class Bootloader(unittest.TestCase):
             self.assertEqual(result["transport"], transport)
             self.assertEqual(calls, [("fastboot", "devices", "-l"), PREFIX + ("getvar", "is-userspace")])
 
+    def test_explicit_fastbootd_listing_cannot_identify_bootloader(self):
+        for label in ("fastbootd", "FastbootD"):
+            listing = f"{PRIVATE}\t{label} usb:1-3.2\r\n"
+            for reply, expected in (
+                ("is-userspace: yes\r\nFinished. Total time: 0.001s\r\n", "fastbootd"),
+                ("is-userspace: no", "unknown"),
+                ("is-userspace: yes\nis-userspace: no", "unknown"),
+                ("unsupported", "unknown"),
+                ("", "unknown"),
+            ):
+                with self.subTest(label=label, reply=reply):
+                    result, calls = self.probe([listing, reply])
+                    self.assertEqual(result["transport"], expected)
+                    self.assertEqual(result["model"], "unknown")
+                    self.assertEqual(result["unlock_ability"], "unknown")
+                    self.assertNotIn(PRIVATE, d.render(result))
+                    self.assertEqual(
+                        calls, [("fastboot", "devices", "-l"), PREFIX + ("getvar", "is-userspace")]
+                    )
+
+    def test_fastbootd_requires_one_exact_local_listing(self):
+        for text in (
+            DEVICE + DEVICE.replace("fastboot ", "fastbootd "),
+            PRIVATE + " fastbootd tcp:example",
+            PRIVATE + " fastbootdd usb:1-3.2",
+            PRIVATE + " fastbootd usb:1-3.2 extra",
+            PRIVATE + " fastbootd usb:1-3.0",
+            PRIVATE + " fastbootd",
+        ):
+            with self.subTest(text=text), self.assertRaises(d.Problem):
+                self.probe([text])
+
     def test_no_known_phone(self):
         for devices in (
             "",

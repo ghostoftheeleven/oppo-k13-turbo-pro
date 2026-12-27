@@ -10,6 +10,8 @@ test: bootloader android recovery kernel hardware verify
 
 bootloader:
 	$(PYTHON) -IB bootloader/test_diagnose.py
+	$(PYTHON) -IB bootloader/test_return.py
+	$(PYTHON) -IB -m unittest discover -s bootloader/oemlock -p 'test_*.py'
 
 android:
 	bash -n android/select.sh

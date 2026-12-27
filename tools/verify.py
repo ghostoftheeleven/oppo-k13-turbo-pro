@@ -25,6 +25,7 @@ FORBIDDEN_DIRS = {
     ".local",
     ".cache",
     "out",
+    "graphify-out",
     "dist",
     "vendor",
     "__pycache__",
