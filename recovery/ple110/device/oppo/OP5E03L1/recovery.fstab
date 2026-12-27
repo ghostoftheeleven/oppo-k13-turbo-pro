@@ -1,0 +1,7 @@
+# PLE110 lab only. Five confirmed EROFS volumes from the active slot.
+# No personal, raw, removable or OEM reserve partitions.
+system /system erofs ro wait,logical,slotselect,first_stage_mount
+system_ext /system_ext erofs ro wait,logical,slotselect,first_stage_mount
+product /product erofs ro wait,logical,slotselect,first_stage_mount
+vendor /vendor erofs ro wait,logical,slotselect,first_stage_mount
+odm /odm erofs ro wait,logical,slotselect,first_stage_mount

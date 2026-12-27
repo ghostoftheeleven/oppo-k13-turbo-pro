@@ -1,0 +1,556 @@
+{
+  "build": "a28",
+  "fstab": {
+    "charger_rows": 1,
+    "duplicates_match": true,
+    "files": {
+      "charger": {
+        "bytes": 2100,
+        "sha256": "ea20ec5865dbfc2d877fcd7cc407f2eb58a1e7c89f3b9ed2389dc7f996dade33"
+      },
+      "first_stage": {
+        "bytes": 12074,
+        "sha256": "e738b98de2bf328f3a83ddf1d6b0fa823abedd750932220df55a91dd584b127a"
+      },
+      "recovery_etc": {
+        "bytes": 12644,
+        "sha256": "ee6b5eb2c3bc23296ab5fc9cef8e6889fcd0ad1ad5028da19e443503bded987c"
+      },
+      "recovery_system_etc": {
+        "bytes": 12644,
+        "sha256": "ee6b5eb2c3bc23296ab5fc9cef8e6889fcd0ad1ad5028da19e443503bded987c"
+      },
+      "vendor_etc": {
+        "bytes": 12074,
+        "sha256": "e738b98de2bf328f3a83ddf1d6b0fa823abedd750932220df55a91dd584b127a"
+      }
+    },
+    "first_stage": {
+      "active_rows": 61,
+      "filesystems": {
+        "emmc": 6,
+        "erofs": 17,
+        "ext4": 20,
+        "f2fs": 2,
+        "none": 10,
+        "vfat": 6
+      },
+      "logical": {
+        "/odm": {
+          "avb": false,
+          "avb_keys": true,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "odm",
+          "wait": true
+        },
+        "/product": {
+          "avb": true,
+          "avb_keys": false,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "product",
+          "wait": true
+        },
+        "/system": {
+          "avb": true,
+          "avb_keys": true,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "system",
+          "wait": true
+        },
+        "/system_dlkm": {
+          "avb": true,
+          "avb_keys": true,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "system_dlkm",
+          "wait": true
+        },
+        "/system_ext": {
+          "avb": true,
+          "avb_keys": false,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "system_ext",
+          "wait": true
+        },
+        "/vendor": {
+          "avb": true,
+          "avb_keys": false,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "vendor",
+          "wait": true
+        },
+        "/vendor_dlkm": {
+          "avb": true,
+          "avb_keys": false,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "vendor_dlkm",
+          "wait": true
+        }
+      },
+      "raw_avb": {
+        "/boot": true,
+        "/dtbo": true,
+        "/init_boot": true,
+        "/misc": false,
+        "/recovery": true,
+        "/vendor_boot": true
+      },
+      "raw_by_prefix": {
+        "/dev/block/bootdevice/by-name/": [
+          "/misc"
+        ],
+        "/dev/block/by-name/": [
+          "/boot",
+          "/init_boot",
+          "/vendor_boot",
+          "/dtbo",
+          "/recovery"
+        ]
+      },
+      "raw_slotselect": {
+        "/boot": true,
+        "/dtbo": true,
+        "/init_boot": true,
+        "/misc": false,
+        "/recovery": true,
+        "/vendor_boot": true
+      },
+      "reserve_aliases": 1,
+      "storage": {
+        "/data": {
+          "checkpoint_fs": true,
+          "file_encryption_v2": true,
+          "filesystem": "f2fs",
+          "first_stage_mount": false,
+          "inlinecrypt": true,
+          "latemount": true,
+          "metadata_encryption": true,
+          "slotselect": false,
+          "source": "/dev/block/bootdevice/by-name/userdata",
+          "wrappedkey_v0_both": true
+        },
+        "/metadata": {
+          "filesystem": "f2fs",
+          "first_stage_mount": true,
+          "slotselect": false,
+          "source": "/dev/block/by-name/metadata"
+        }
+      },
+      "vm_mounts": []
+    },
+    "recovery": {
+      "active_rows": 70,
+      "filesystems": {
+        "emmc": 31,
+        "erofs": 15,
+        "ext4": 19,
+        "f2fs": 2,
+        "vfat": 3
+      },
+      "logical": {
+        "/odm": {
+          "avb": false,
+          "avb_keys": false,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "odm",
+          "wait": true
+        },
+        "/product": {
+          "avb": false,
+          "avb_keys": false,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "product",
+          "wait": true
+        },
+        "/system": {
+          "avb": false,
+          "avb_keys": false,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "system",
+          "wait": true
+        },
+        "/system_ext": {
+          "avb": false,
+          "avb_keys": false,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "system_ext",
+          "wait": true
+        },
+        "/vendor": {
+          "avb": false,
+          "avb_keys": false,
+          "filesystems": [
+            "ext4",
+            "erofs"
+          ],
+          "first_stage_mount": true,
+          "logical": true,
+          "read_only": true,
+          "slotselect": true,
+          "source": "vendor",
+          "wait": true
+        }
+      },
+      "raw_avb": {
+        "/boot": false,
+        "/misc": false,
+        "/recovery": false
+      },
+      "raw_by_prefix": {
+        "/dev/block/bootdevice/by-name/": [
+          "/boot",
+          "/recovery",
+          "/misc"
+        ]
+      },
+      "raw_slotselect": {
+        "/boot": false,
+        "/misc": false,
+        "/recovery": false
+      },
+      "reserve_aliases": 2,
+      "storage": {
+        "/cache": {
+          "filesystem": "ext4",
+          "first_stage_mount": true,
+          "slotselect": false,
+          "source": "/dev/block/by-name/oplusreserve2"
+        },
+        "/data": {
+          "checkpoint_fs": true,
+          "file_encryption_v2": true,
+          "filesystem": "f2fs",
+          "first_stage_mount": false,
+          "inlinecrypt": true,
+          "latemount": true,
+          "metadata_encryption": true,
+          "slotselect": false,
+          "source": "/dev/block/bootdevice/by-name/userdata",
+          "wrappedkey_v0_both": true
+        },
+        "/external_sd": {
+          "filesystem": "vfat",
+          "first_stage_mount": false,
+          "slotselect": false,
+          "source": "/dev/block/mmcblk1p1"
+        },
+        "/metadata": {
+          "filesystem": "f2fs",
+          "first_stage_mount": true,
+          "slotselect": false,
+          "source": "/dev/block/by-name/metadata"
+        },
+        "/usb_otg": {
+          "filesystem": "vfat",
+          "first_stage_mount": false,
+          "slotselect": false,
+          "source": "/dev/block/sdg1"
+        }
+      },
+      "vm_mounts": []
+    }
+  },
+  "interfaces": {
+    "board_init_rc": {
+      "bytes": 2175,
+      "sha256": "d546b0cac17a7b00e63d4a2e24d6dfe99fe4cf517551e64016ae55c53312ae60"
+    },
+    "device_aidl": {
+      "boot": {
+        "bytes": 252,
+        "explicit_versions": [],
+        "interface": "IBootControl/default",
+        "package": "android.hardware.boot",
+        "sha256": "93b5e4a57557f16420107605dc93620fae2f2026cc84e31f3de093a38f791a1c"
+      },
+      "fastboot": {
+        "bytes": 292,
+        "explicit_versions": [],
+        "interface": "IFastboot/default",
+        "package": "android.hardware.fastboot",
+        "sha256": "f211201e928d8ea2a8bce8dee35361259820563c4fd46409691d1483aac9ff1d"
+      },
+      "health": {
+        "bytes": 309,
+        "explicit_versions": [
+          3
+        ],
+        "interface": "IHealth/default",
+        "package": "android.hardware.health",
+        "sha256": "7114ad85b010f8f8b89fcc0685dd3671806f74d8db1bbd3111b61f8d6006b367"
+      },
+      "touch": {
+        "bytes": 248,
+        "explicit_versions": [
+          2
+        ],
+        "interface": "IOplusTouch/default",
+        "package": "vendor.oplus.hardware.touch",
+        "sha256": "126b45cba5cbbb0a247025dfa270dc0d4591b836f49fb0666407943d84eb3a5e"
+      }
+    },
+    "init_rc": {
+      "bytes": 18522,
+      "sha256": "6fa3ea75e863c3d42ac54f62e3f5546d9bd069bc764949f365dcf4286b62bbd4"
+    },
+    "prop_default": {
+      "bytes": 27396,
+      "sha256": "3cd174a1f942ae6c7c2148f2d965f4412f158e4e995c7e2213a3b5b0241002c3"
+    },
+    "services": {
+      "adbd": {
+        "declared": true,
+        "file": {
+          "bytes": 2105992,
+          "sha256": "dc98e1329165527674dc1ae21613442130f7c4777e82aff5580f6147f8d38c38"
+        },
+        "regular_file_at_exact_path": true,
+        "start_reference": true
+      },
+      "fastbootd": {
+        "declared": true,
+        "file": {
+          "bytes": 1894736,
+          "sha256": "8c9d20392f40a002eb20f173d8e5d883104db1ba41bc533a5b8d258513d7250c"
+        },
+        "regular_file_at_exact_path": true,
+        "start_reference": true
+      },
+      "recovery": {
+        "declared": true,
+        "file": {
+          "bytes": 3030864,
+          "sha256": "47852a869396683d58add205e42250ea02d32682d2a282c71e60dbed047c4988"
+        },
+        "regular_file_at_exact_path": true,
+        "start_reference": false
+      },
+      "snapuserd": {
+        "declared": false,
+        "file": null,
+        "regular_file_at_exact_path": false,
+        "start_reference": false
+      },
+      "touchDaemon": {
+        "declared": true,
+        "file": {
+          "bytes": 1671688,
+          "sha256": "da53f66b55545cb1015e6344272d00ca5191e2cf8a7122363bda4a80471dd940"
+        },
+        "regular_file_at_exact_path": true,
+        "start_reference": true
+      },
+      "vendor.boot-qti": {
+        "declared": true,
+        "file": {
+          "bytes": 52712,
+          "sha256": "11048dc02fe5416bb74a5c136cc1c4e83715c056d6c1623b5f5e002a80e085f8"
+        },
+        "regular_file_at_exact_path": true,
+        "start_reference": true
+      },
+      "vendor.fastboot-default": {
+        "declared": true,
+        "file": {
+          "bytes": 52632,
+          "sha256": "6f6acb009ba9eed1e0eeeec0e83ebcc4924f332625c8ef7a4fe848646aad637c"
+        },
+        "regular_file_at_exact_path": true,
+        "start_reference": true
+      },
+      "vendor.health-recovery": {
+        "declared": true,
+        "file": {
+          "bytes": 119776,
+          "sha256": "6a63a1a0c349f79b622d27d5db98212ad4fab5193219454ffacd8a064859c57e"
+        },
+        "regular_file_at_exact_path": true,
+        "start_reference": true
+      },
+      "vendor.touch-aidl-1": {
+        "declared": true,
+        "file": null,
+        "regular_file_at_exact_path": false,
+        "start_reference": true
+      },
+      "vendor.touch-aidl-2": {
+        "declared": true,
+        "file": {
+          "bytes": 3629664,
+          "sha256": "c0a23eea4b8853859e76f4552be86fc66e3a26945b9c30074e263c11c6a5df98"
+        },
+        "regular_file_at_exact_path": true,
+        "start_reference": true
+      }
+    },
+    "update_engine_sideload": {
+      "bytes": 3057400,
+      "sha256": "140223730d63a507b7b466c1a14d6f2e783e1bd6c8d88016c04601e13f1099a5"
+    }
+  },
+  "modules": {
+    "in_recovery_list_and_archive": {
+      "msm_drm": true,
+      "oplus_bsp_synaptics_tcm2": true,
+      "oplus_bsp_tp_hbp_goodix_gt99x6": false,
+      "oplus_bsp_tp_hbp_syna_s3910": true,
+      "oplus_hbp_core": true
+    },
+    "normal": {
+      "bytes": 2565,
+      "entries": 151,
+      "missing_files": 0,
+      "sha256": "67104f08f3d7c100ec1671e81eff96b38782ad80b830c869c79e97977e3b9498",
+      "unique": 151
+    },
+    "recovery": {
+      "bytes": 9385,
+      "entries": 485,
+      "missing_files": 0,
+      "sha256": "8cc3d48bc641fd7053b7affb2c8fb6adaa93ca069ef58ea60004171f3ac68492",
+      "unique": 484
+    },
+    "recovery_only_names": 333,
+    "regular_ko_in_vendor_boot": 492
+  },
+  "partitions": {
+    "recovery": {
+      "cpio": {
+        "bytes": 99312896,
+        "directories": 101,
+        "entries": 962,
+        "files": 635,
+        "symlinks": 226
+      },
+      "header_size": 1584,
+      "header_version": 4,
+      "image_bytes": 104857600,
+      "image_sha256": "d9ae59d2b0e1f57fa6f30f3bce022a46c3447abb21693edb8c4b94d7f34da2c1",
+      "kernel_size": 0,
+      "page_size": 4096,
+      "ramdisk_format": "lz4-legacy",
+      "ramdisk_size": 49698749
+    },
+    "vendor": {
+      "filesystem": "erofs",
+      "image_bytes": 771457024,
+      "image_sha256": "b0c1444d5c8094e6acf1e321968d4921aa160e5ae2e6df4cc1e8d6019d600f60"
+    },
+    "vendor_boot": {
+      "bootconfig_size": 232,
+      "cpio": {
+        "bytes": 58792960,
+        "directories": 3,
+        "entries": 502,
+        "files": 499
+      },
+      "dtb_size": 6820631,
+      "fragment_type": "platform",
+      "header_size": 2128,
+      "header_version": 4,
+      "image_bytes": 100663296,
+      "image_sha256": "2cca69948e0fee01469fc2eba4bd2874ee900ea11f685f4837ec91bd6cfec0fe",
+      "page_size": 4096,
+      "ramdisk_format": "lz4-legacy",
+      "ramdisk_fragments": 1,
+      "ramdisk_size": 17153938,
+      "ramdisk_table_size": 108
+    }
+  },
+  "recovery_properties": {
+    "ro.board.platform": "sun",
+    "ro.build.ab_update": "true",
+    "ro.product.cpu.abi": "arm64-v8a",
+    "ro.product.first_api_level": "35",
+    "ro.virtual_ab.compression.enabled": "true",
+    "ro.virtual_ab.enabled": "true"
+  },
+  "schema": "ple110.recovery.inventory.v1",
+  "scope": {
+    "active_slot_observed": false,
+    "avb_status_determined": false,
+    "bootloader_state_inferred": false,
+    "c30p01_verified": false,
+    "drivers_or_services_run": false,
+    "factory_images_only": true,
+    "gpt_or_runtime_paths_verified": false,
+    "hardware_tested": false,
+    "mounts_or_decryption_tested": false
+  }
+}
