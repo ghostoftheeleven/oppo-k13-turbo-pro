@@ -4,6 +4,7 @@
 
 | Компонент | Где смотреть условия |
 | --- | --- |
+| Стенд `bootloader/console_lab` и его автономные тесты | [GPL-2.0-only](kernel/COPYING), пометки SPDX и [описание входов](bootloader/console_lab/README.md). Программы и модули заводских выпусков загружаются из локальных образов владельца и не распространяются. |
 | Рецепт сборки ядра и инструменты переноса | [GPL-2.0-only](kernel/COPYING) и пометки SPDX. Для [точечной правки libbpf](kernel/libbpf-host-const.patch) указаны LGPL-2.1-only или BSD-2-Clause |
 | Генератор и проверка DTB/DTBO | [GPL-2.0-only](hardware/boards/COPYING), для собственных фрагментов DTS [BSD-3-Clause](hardware/boards/COPYING-BSD-3-Clause). [Подробности](hardware/boards/VERIFICATION.md#лицензии) |
 | Проверки аудиосервисов | [Apache-2.0](hardware/audio/LICENSE), [происхождение и условия внешних файлов](hardware/audio/SOURCES.md) |

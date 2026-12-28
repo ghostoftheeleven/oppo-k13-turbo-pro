@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: GPL-2.0-only
+# Minimal recovery userspace in a diskless QEMU virt guest. No ADB or fastbootd.
+on early-init
+    copy /system/etc/ld.config.txt /linkerconfig/ld.config.txt
+    chmod 444 /linkerconfig/ld.config.txt
+    start ueventd
+
+on init
+    export PATH /system/bin
+    export ANDROID_ROOT /system
+    export ANDROID_DATA /data
+    mount pstore pstore /sys/fs/pstore ro nodev noexec nosuid
+    exec u:r:recovery:s0 -- /system/bin/sh /console-lab.sh
+
+service ueventd /system/bin/ueventd
+    critical
+    user root
+    seclabel u:r:recovery:s0

@@ -1,0 +1,28 @@
+// SPDX-License-Identifier: GPL-2.0-only
+// QEMU virt only. Allocate a 256 KiB console in the guest's own RAM.
+/dts-v1/;
+/plugin/;
+/ {
+    fragment@0 {
+        target-path = "/";
+        __overlay__ {
+            reserved-memory {
+                #address-cells = <2>;
+                #size-cells = <2>;
+                ranges;
+                lab_ram: console-region {
+                    size = <0x0 0x240000>;
+                    alloc-ranges = <0x0 0x70000000 0x0 0x1000000>;
+                    no-map;
+                };
+            };
+            qcom_ramoops {
+                compatible = "qcom,ramoops";
+                memory-region = <&lab_ram>;
+                pmsg-size = <0x200000>;
+                console-size = <0x40000>;
+                mem-type = <2>;
+            };
+        };
+    };
+};
