@@ -1,0 +1,13 @@
+{
+  "build": "c58",
+  "lock": "locked",
+  "mode": "adb",
+  "model": "PLE110",
+  "oem_support_property": "unknown",
+  "oppo_approval": "unknown",
+  "switch_position": "unknown",
+  "unlock_ability": "unknown",
+  "vbmeta_reference": "match",
+  "verified_boot": "green",
+  "verity": "enforcing"
+}

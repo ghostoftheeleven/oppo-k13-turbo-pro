@@ -127,6 +127,21 @@ class Android(unittest.TestCase):
         call.assert_not_called()
         self.assertEqual(json.loads(out.getvalue())["mode"], "demo")
 
+    def test_c58_usb_summary_matches_offline_replay(self):
+        # Compare the complete public JSON shape, without keeping any raw device output.
+        summary = Path(__file__).with_name("reports") / "adb-c58.json"
+        with (
+            patch.object(d, "execute", return_value=inputs("c58")) as fake,
+            redirect_stdout(io.StringIO()) as out,
+        ):
+            self.assertEqual(d.main(["--adb", "--json"]), 0)
+        fake.assert_called_once_with(d.ADB)
+        self.assertEqual(out.getvalue(), summary.read_text(encoding="utf-8"))
+        info = json.loads(out.getvalue())
+        self.assertEqual(info["mode"], "adb")
+        for field in ("switch_position", "oem_support_property", "unlock_ability", "oppo_approval"):
+            self.assertEqual(info[field], "unknown")
+
     def test_extra_args_are_never_echoed(self):
         for args in (["--adb", "-s", PRIVATE], ["--demo", "--serial=" + PRIVATE], ["--ad"]):
             with (
