@@ -1,0 +1,799 @@
+{
+  "bootloader_entry": null,
+  "bootloader_executed": false,
+  "cause_of_return": null,
+  "device_accessed": false,
+  "disk_attached": false,
+  "format": "ple110-intermediate-kernel-1",
+  "intermediate_kernel_on_phone": null,
+  "oppo_approval": null,
+  "real_android_boot": false,
+  "reason_inputs_synthetic": true,
+  "samples": {
+    "a28": {
+      "cases": {
+        "early_fastboot": {
+          "direct": {
+            "boot_reason_id": 196,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "reboot,fastboot",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 1,
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "reboot,fastboot",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "intermediate": {
+            "boot_reason_id": 196,
+            "guest_starts": 3,
+            "history": [
+              "reboot,fastboot",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "reboot,fastboot",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": false,
+            "previous_consoles": [
+              "origin",
+              "intermediate"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "reboot,fastboot",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "reboot,fastboot",
+            "system_boot_reason_id": 196
+          },
+          "paused_reset": {
+            "boot_reason_id": 196,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "reboot,fastboot",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "reboot,fastboot",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          }
+        },
+        "history_only": {
+          "direct": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 1,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "intermediate": {
+            "boot_reason_id": 0,
+            "guest_starts": 3,
+            "history": [
+              "reboot",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": ""
+            },
+            "last_console_has_target": false,
+            "previous_consoles": [
+              "origin",
+              "intermediate"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "reboot",
+            "ro_after_set": "",
+            "sys_last": "reboot",
+            "sys_reason": "reboot",
+            "system_boot_reason_id": 4
+          },
+          "paused_reset": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          }
+        },
+        "retained_file": {
+          "direct": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 1,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "intermediate": {
+            "boot_reason_id": 0,
+            "guest_starts": 3,
+            "history": [
+              "reboot,fastboot",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": false,
+            "previous_consoles": [
+              "origin",
+              "intermediate"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "reboot,fastboot",
+            "system_boot_reason_id": 196
+          },
+          "paused_reset": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          }
+        },
+        "retained_property": {
+          "direct": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 1,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "intermediate": {
+            "boot_reason_id": 0,
+            "guest_starts": 3,
+            "history": [
+              "reboot,fastboot",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": false,
+            "previous_consoles": [
+              "origin",
+              "intermediate"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "reboot,fastboot",
+            "system_boot_reason_id": 196
+          },
+          "paused_reset": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          }
+        },
+        "updated_file": {
+          "direct": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "bootloader",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 1,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "intermediate": {
+            "boot_reason_id": 0,
+            "guest_starts": 3,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "bootloader",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": false,
+            "previous_consoles": [
+              "origin",
+              "intermediate"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "paused_reset": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "bootloader",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          }
+        }
+      },
+      "console_module_sha256": "2eea2276fa3190f16ddb5fd6983b60e640c89e915cdb05eeae7ab1e942dcc314",
+      "kernel_sha256": "898121f1adabb7a2982d070747c05184d45057ac263192037f0b8190f214b222",
+      "system_files_sha256": {
+        "system/bin/bootstat": "59553a9fe8214d82f9398d509f9d0386b262712e6e0b2d907e7cf3242c4c1d40",
+        "system/lib64/bs-libs/libbase.so": "04d1c291f1f2a696b4a8149ef4a0645a3a6053b4ed2e12370b2a3a2db18e75a4",
+        "system/lib64/libstatslog.so": "b5a222cdef999ba73bdb78e99a9c2c86b1b147830e01246c96c2e0dda37599c9",
+        "system/lib64/libstatspull.so": "6b76b736451aa7d2cc1d6fb607e6a959ad88c400dc2ab71d6292cb37b590af61",
+        "system/lib64/libstatssocket.so": "e62a86bdbf8adb3414eae9ba2806f8b7767c2d69212f80554c4c72809c782e15"
+      },
+      "warnings": {
+        "btf_mismatch": false,
+        "permissive_audit": true
+      }
+    },
+    "c58": {
+      "cases": {
+        "early_fastboot": {
+          "direct": {
+            "boot_reason_id": 196,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "reboot,fastboot",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 1,
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "reboot,fastboot",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "intermediate": {
+            "boot_reason_id": 196,
+            "guest_starts": 3,
+            "history": [
+              "reboot,fastboot",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "reboot,fastboot",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": false,
+            "previous_consoles": [
+              "origin",
+              "intermediate"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "reboot,fastboot",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "reboot,fastboot",
+            "system_boot_reason_id": 196
+          },
+          "paused_reset": {
+            "boot_reason_id": 196,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "reboot,fastboot",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "reboot,fastboot",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          }
+        },
+        "history_only": {
+          "direct": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 1,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "intermediate": {
+            "boot_reason_id": 0,
+            "guest_starts": 3,
+            "history": [
+              "reboot",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": ""
+            },
+            "last_console_has_target": false,
+            "previous_consoles": [
+              "origin",
+              "intermediate"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "reboot",
+            "ro_after_set": "",
+            "sys_last": "reboot",
+            "sys_reason": "reboot",
+            "system_boot_reason_id": 4
+          },
+          "paused_reset": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          }
+        },
+        "retained_file": {
+          "direct": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 1,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "intermediate": {
+            "boot_reason_id": 0,
+            "guest_starts": 3,
+            "history": [
+              "reboot,fastboot",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": false,
+            "previous_consoles": [
+              "origin",
+              "intermediate"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "reboot,fastboot",
+            "system_boot_reason_id": 196
+          },
+          "paused_reset": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "reboot,fastboot",
+              "persistent": ""
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          }
+        },
+        "retained_property": {
+          "direct": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 1,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "intermediate": {
+            "boot_reason_id": 0,
+            "guest_starts": 3,
+            "history": [
+              "reboot,fastboot",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": false,
+            "previous_consoles": [
+              "origin",
+              "intermediate"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "reboot,fastboot",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "reboot,fastboot",
+            "system_boot_reason_id": 196
+          },
+          "paused_reset": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "reboot,fastboot",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          }
+        },
+        "updated_file": {
+          "direct": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "bootloader",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 1,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "intermediate": {
+            "boot_reason_id": 0,
+            "guest_starts": 3,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "bootloader",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": false,
+            "previous_consoles": [
+              "origin",
+              "intermediate"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          },
+          "paused_reset": {
+            "boot_reason_id": 0,
+            "guest_starts": 2,
+            "history": [
+              "bootloader",
+              "reboot,fastboot",
+              "reboot,fastboot"
+            ],
+            "input": {
+              "early": "",
+              "metadata": "bootloader",
+              "persistent": "reboot,fastboot"
+            },
+            "last_console_has_target": true,
+            "previous_consoles": [
+              "origin"
+            ],
+            "qmp_resets": 2,
+            "ro_after_record": "bootloader",
+            "ro_after_set": "",
+            "sys_last": "bootloader",
+            "sys_reason": "bootloader",
+            "system_boot_reason_id": 55
+          }
+        }
+      },
+      "console_module_sha256": "0d0acd050aee5b44e03ebb2dfe84698f0a026ec7c5bb302b6ea8f0ebd70b7eb4",
+      "kernel_sha256": "ee5ee448d2985eeeb7a8b5ad2e1efc34eeb410a8beae0ab484504d739124d613",
+      "system_files_sha256": {
+        "system/bin/bootstat": "f6972db26a237864923594005c9862dfe8d8040c9ddea2cce9bba742ece32ee4",
+        "system/lib64/bs-libs/libbase.so": "75be12ee5ead47c929dabe23ea5572c755f8ec15245f43fa729c30b93584c0f7",
+        "system/lib64/libstatslog.so": "3daf45f78bd7195a4b656607c33b26f74687876279f60c48b84d21c0c0c583c0",
+        "system/lib64/libstatspull.so": "5734dc2228f804acd03d70e2da60152e3bb56a9558bfe09c27174e94df42385b",
+        "system/lib64/libstatssocket.so": "26acec2bdf278ea886606b34b5fa4906da26355a53fbe6fbeb2ed97fd020244f"
+      },
+      "warnings": {
+        "btf_mismatch": true,
+        "permissive_audit": true
+      }
+    }
+  },
+  "unlock_ability": null
+}
